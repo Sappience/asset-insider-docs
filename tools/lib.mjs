@@ -1,0 +1,115 @@
+// Shared helpers for the docs tools. No dependencies.
+import fs from 'node:fs';
+import path from 'node:path';
+import crypto from 'node:crypto';
+import { fileURLToPath } from 'node:url';
+
+export const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
+export const CONFIG = JSON.parse(fs.readFileSync(path.join(ROOT, 'docs.json'), 'utf8'));
+export const ID_RE = /^[a-z0-9][a-z0-9-]*$/;
+
+/** All files under dir, as paths relative to dir with forward slashes. */
+export function walk(dir, base = dir) {
+  if (!fs.existsSync(dir)) return [];
+  const out = [];
+  for (const e of fs.readdirSync(dir, { withFileTypes: true })) {
+    const p = path.join(dir, e.name);
+    if (e.isDirectory()) out.push(...walk(p, base));
+    else if (e.name !== '.gitkeep') out.push(path.relative(base, p).split(path.sep).join('/'));
+  }
+  return out.sort();
+}
+
+export const readText = (p) => fs.readFileSync(p, 'utf8').replace(/^﻿/, '').replace(/\r\n/g, '\n');
+
+/** Splits front matter (`name: value`, lists as `[a, b]`) from the body. */
+export function parse(text) {
+  const m = /^---\n([\s\S]*?)\n---\n?/.exec(text);
+  const meta = {};
+  if (!m) return { meta, body: text, raw: '', hasFront: false };
+  for (const line of m[1].split('\n')) {
+    const kv = /^([A-Za-z][\w-]*):\s*(.*)$/.exec(line.trim());
+    if (!kv) continue;
+    let v = kv[2].trim();
+    if (/^\[.*\]$/.test(v)) v = v.slice(1, -1).split(',').map((s) => s.trim().replace(/^["']|["']$/g, '')).filter(Boolean);
+    else v = v.replace(/^["']|["']$/g, '');
+    meta[kv[1]] = v;
+  }
+  return { meta, body: text.slice(m[0].length), raw: m[1], hasFront: true };
+}
+
+/** Writes front matter back in a fixed order (unknown keys at the end). */
+export function stringify(meta, body) {
+  const order = ['title', 'keys', 'area', 'order', 'status', 'fallback', 'source-hash'];
+  const keys = [...order.filter((k) => k in meta), ...Object.keys(meta).filter((k) => !order.includes(k))];
+  const lines = keys.map((k) => `${k}: ${Array.isArray(meta[k]) ? `[${meta[k].join(', ')}]` : meta[k]}`);
+  return `---\n${lines.join('\n')}\n---\n\n${body.replace(/^\n+/, '')}`;
+}
+
+/** Hash of an English page as a translation sees it: front matter without source-hash / status, plus body. */
+export function sourceHash(text) {
+  const { meta, body } = parse(text);
+  const m = { ...meta };
+  delete m['source-hash'];
+  delete m.status;
+  const norm = JSON.stringify(m) + '\n' + body.trim();
+  return crypto.createHash('sha256').update(norm, 'utf8').digest('hex').slice(0, 12);
+}
+
+/** Sections (## headings) of a body: [{ level, text, id, explicitId, line }]. */
+export function sections(body) {
+  const out = [];
+  let inCode = false;
+  body.split('\n').forEach((l, i) => {
+    if (/^```/.test(l)) inCode = !inCode;
+    if (inCode) return;
+    const h = /^(#{2,6})\s+(.*?)\s*(?:\{#([^}]*)\})?\s*$/.exec(l);
+    if (h) out.push({ level: h[1].length, text: h[2], id: h[3] || slug(h[2]), explicitId: h[3] || null, line: i + 1 });
+  });
+  return out;
+}
+
+/** Links in a body: [{ text, href, id, image, line }]. */
+export function links(body) {
+  const out = [];
+  let inCode = false;
+  body.split('\n').forEach((l, i) => {
+    if (/^```/.test(l)) inCode = !inCode;
+    if (inCode) return;
+    const re = /(!?)\[([^\]]*)\]\(([^)\s]+)(?:\s+"[^"]*")?\)(?:\{#([^}]*)\})?/g;
+    let m;
+    while ((m = re.exec(l))) out.push({ image: !!m[1], text: m[2], href: m[3], id: m[4] || null, line: i + 1 });
+  });
+  return out;
+}
+
+export function slug(s) {
+  return s.toLowerCase().normalize('NFKD').replace(/[̀-ͯ]/g, '').replace(/[^\p{L}\p{N}]+/gu, '-').replace(/^-|-$/g, '') || 'section';
+}
+
+export const isExternal = (href) => /^[a-z][a-z0-9+.-]*:/i.test(href) || href.startsWith('//');
+
+/** Kind of a content file path (relative to the language folder). */
+export function kindOf(rel) {
+  if (rel.startsWith('topics/') && rel.endsWith('.md') && !rel.slice(7).includes('/')) return 'topic';
+  if (rel.startsWith('guides/') && rel.endsWith('.md')) return 'guide';
+  if (rel.endsWith('.md')) return 'page';
+  return 'asset';
+}
+
+/** Content trees to process: the frozen releases plus the current one in content/. */
+export function trees() {
+  const rel = path.join(ROOT, 'releases');
+  const frozen = fs.existsSync(rel)
+    ? fs.readdirSync(rel, { withFileTypes: true }).filter((e) => e.isDirectory()).map((e) => e.name).sort(cmpVersion)
+    : [];
+  const list = frozen.map((v) => ({ version: v, dir: path.join(rel, v), frozen: true }));
+  if (!frozen.includes(CONFIG.current)) list.push({ version: CONFIG.current, dir: path.join(ROOT, 'content'), frozen: false });
+  return list;
+}
+
+export function cmpVersion(a, b) {
+  const pa = a.split('.').map(Number), pb = b.split('.').map(Number);
+  for (let i = 0; i < Math.max(pa.length, pb.length); i++) if ((pa[i] || 0) !== (pb[i] || 0)) return (pa[i] || 0) - (pb[i] || 0);
+  return 0;
+}

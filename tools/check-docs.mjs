@@ -1,0 +1,117 @@
+// Checks the docs content (FORMAT.md). Usage: node tools/check-docs.mjs [--strict] [--all]
+//   --strict  missing / outdated translations are errors (release freeze)
+//   --all     also checks the frozen release folders (default: content/ only)
+import fs from 'node:fs';
+import path from 'node:path';
+import { ROOT, CONFIG, ID_RE, walk, readText, parse, sections, links, isExternal, kindOf, sourceHash, trees } from './lib.mjs';
+
+const strict = process.argv.includes('--strict');
+const all = process.argv.includes('--all');
+const keysFile = path.join(ROOT, 'tools/help-keys.json');
+const helpKeys = fs.existsSync(keysFile) ? JSON.parse(fs.readFileSync(keysFile, 'utf8')) : null;
+const validKey = (k) => !helpKeys || k in helpKeys.tables || helpKeys.pages.includes(k);
+
+const errors = [], warnings = [];
+const err = (f, l, m) => errors.push(`${f}${l ? ':' + l : ''}  ${m}`);
+const warn = (f, l, m) => (strict ? errors : warnings).push(`${f}${l ? ':' + l : ''}  ${m}`);
+
+if (!helpKeys) warnings.push('tools/help-keys.json missing – help keys not checked');
+if (!CONFIG.languages.includes(CONFIG.master)) err('docs.json', 0, `master language ${CONFIG.master} not in languages`);
+
+for (const t of trees().filter((t) => all || !t.frozen)) {
+  const label = path.relative(ROOT, t.dir).split(path.sep).join('/');
+  for (const d of fs.existsSync(t.dir) ? fs.readdirSync(t.dir, { withFileTypes: true }) : []) {
+    if (d.isDirectory() && d.name !== 'media' && !CONFIG.languages.includes(d.name)) err(`${label}/${d.name}`, 0, 'unknown language folder');
+  }
+  const files = Object.fromEntries(CONFIG.languages.map((l) => [l, walk(path.join(t.dir, l))]));
+  const media = new Set(walk(path.join(t.dir, 'media')));
+  const exists = (lang, rel) => files[lang].includes(rel) || files[CONFIG.master].includes(rel);
+  const enIds = {};
+
+  for (const lang of [CONFIG.master, ...CONFIG.languages.filter((l) => l !== CONFIG.master)]) {
+    const linkIds = new Map(), topicKeys = new Map();
+    for (const rel of files[lang]) {
+      const f = `${label}/${lang}/${rel}`;
+      const kind = kindOf(rel);
+      if (/[A-Z\s]/.test(rel)) warn(f, 0, 'file name with upper case or spaces');
+      if (kind === 'asset') continue;
+      const text = readText(path.join(t.dir, lang, rel));
+      const { meta, body, hasFront, raw } = parse(text);
+      const off = hasFront ? raw.split("\n").length + 2 : 0; // body line → file line
+      if (!hasFront) { err(f, 1, 'no front matter'); continue; }
+      if (!meta.title) err(f, 1, 'front matter: title missing');
+      if (meta.order && !/^\d+$/.test(meta.order)) err(f, 1, 'front matter: order is not a number');
+
+      if (kind === 'topic') {
+        const keys = Array.isArray(meta.keys) ? meta.keys : meta.keys ? [meta.keys] : [];
+        if (!keys.length) err(f, 1, 'front matter: keys missing (topics need their help keys)');
+        else if (keys[0] + '.md' !== rel.slice(7)) err(f, 1, `file name must be the first key (${keys[0]}.md)`);
+        for (const k of keys) {
+          if (!validKey(k)) err(f, 1, `help key "${k}" is not a table or gen page of Asset Insider (tools/help-keys.json)`);
+          if (topicKeys.has(k)) err(f, 1, `help key "${k}" also in ${topicKeys.get(k)}`);
+          topicKeys.set(k, rel);
+        }
+      } else if (meta.keys) err(f, 1, 'keys only in topics/');
+
+      // sections
+      const secs = sections(body);
+      const seen = new Set();
+      for (const s of secs) {
+        if (s.explicitId && !ID_RE.test(s.explicitId)) err(f, s.line + off, `section id "${s.explicitId}": use a-z 0-9 -`);
+        if (seen.has(s.id)) err(f, s.line + off, `section id "${s.id}" twice`);
+        seen.add(s.id);
+        if (s.level === 2 && !s.explicitId && kind === 'topic') warn(f, s.line + off, `section "${s.text}" has no fixed id {#…}`);
+      }
+      if (/^# /m.test(body)) warn(f, 0, 'a level-1 heading in the body – the title comes from front matter');
+
+      // links and images
+      const ls = links(body);
+      for (const l of ls) {
+        if (l.id) {
+          if (!ID_RE.test(l.id)) err(f, l.line + off, `link id "${l.id}": use a-z 0-9 -`);
+          else if (linkIds.has(l.id)) err(f, l.line + off, `link id "${l.id}" also in ${linkIds.get(l.id)}`);
+          linkIds.set(l.id, rel);
+        }
+        if (l.image && !l.text.trim()) err(f, l.line + off, `image without alt text: ${l.href}`);
+        if (isExternal(l.href)) {
+          if (/^http:/i.test(l.href)) warn(f, l.line + off, `http link – use https: ${l.href}`);
+          continue;
+        }
+        if (l.href.startsWith('#')) {
+          if (!seen.has(l.href.slice(1))) err(f, l.line + off, `anchor not found: ${l.href}`);
+          continue;
+        }
+        if (l.href.startsWith('/')) { err(f, l.line + off, `absolute path – use a relative link: ${l.href}`); continue; }
+        const [p] = l.href.split('#');
+        const target = path.posix.normalize(path.posix.join(path.posix.dirname(rel), decodeURI(p)));
+        if (target.startsWith('../media/')) {
+          if (!media.has(target.slice(9))) err(f, l.line + off, `media file not found: ${l.href}`);
+        } else if (target.startsWith('..')) err(f, l.line + off, `link leaves the language folder: ${l.href}`);
+        else if (!exists(lang, target)) err(f, l.line + off, `${l.image ? 'image' : 'link'} target not found: ${l.href}`);
+      }
+
+      // translations
+      const ids = [...secs.map((s) => '#' + s.id), ...ls.filter((l) => l.id).map((l) => '{#' + l.id + '}')].sort().join(' ');
+      if (lang === CONFIG.master) {
+        enIds[rel] = ids;
+        if (meta['source-hash']) warn(f, 1, 'source-hash belongs in translations only');
+      } else {
+        const enPath = path.join(t.dir, CONFIG.master, rel);
+        if (!fs.existsSync(enPath)) { err(f, 0, `no English page ${CONFIG.master}/${rel} (English is the master)`); continue; }
+        const h = sourceHash(readText(enPath));
+        if (!meta['source-hash']) warn(f, 1, 'translation without source-hash (run tools/translations.mjs stamp after translating)');
+        else if (meta['source-hash'] !== h) warn(f, 1, `outdated translation: English changed since (source-hash ${meta['source-hash']} ≠ ${h})`);
+        if (enIds[rel] !== undefined && enIds[rel] !== ids) warn(f, 0, `section / link ids differ from English (${ids} ≠ ${enIds[rel]})`);
+      }
+    }
+    if (lang !== CONFIG.master) {
+      const missing = files[CONFIG.master].filter((r) => kindOf(r) !== 'asset' && !files[lang].includes(r));
+      if (missing.length) warn(`${label}/${lang}`, 0, `${missing.length} page(s) not translated (English shown): ${missing.join(', ')}`);
+    }
+  }
+}
+
+for (const w of warnings) console.log('warning  ' + w);
+for (const e of errors) console.log('error    ' + e);
+console.log(`check-docs: ${errors.length} error(s), ${warnings.length} warning(s)${strict ? ' (strict)' : ''}`);
+process.exit(errors.length ? 1 : 0);

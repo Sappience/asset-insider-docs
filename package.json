@@ -1,0 +1,16 @@
+{
+  "name": "asset-insider-docs",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "check": "node tools/check-docs.mjs",
+    "build": "node tools/build.mjs",
+    "serve": "node tools/serve.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "marked": "18.4.1"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "product": "Asset Insider",
+  "current": "27.2",
+  "languages": ["en", "bg", "es"],
+  "master": "en",
+  "siteUrl": "https://sappience.github.io/asset-insider-docs",
+  "customDomain": ""
+}
