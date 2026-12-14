@@ -1,8 +1,9 @@
 ---
 title: Planes de mantenimiento
 keys: [maintenance-plan]
+area: maintenance-plans
 order: 20
-source-hash: cb4d52cc78a2
+source-hash: 0e899a430b85
 generated: Asset Insider repo, tools/help/existing-topics.mjs
 ---
 

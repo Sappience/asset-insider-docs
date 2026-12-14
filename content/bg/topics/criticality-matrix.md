@@ -1,8 +1,9 @@
 ---
 title: Матрица на критичност
 keys: [criticality-matrix]
+area: criticality
 order: 30
-source-hash: 51aef651f0bf
+source-hash: 8cad09f4c26c
 generated: Asset Insider repo, tools/help/existing-topics.mjs
 ---
 

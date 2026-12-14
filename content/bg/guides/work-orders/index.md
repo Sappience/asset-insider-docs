@@ -1,9 +1,9 @@
 ---
 title: Ръководство за работни поръчки
-area: Maintenance
+area: maintenance
 order: 10
 status: sample
-source-hash: 785e42453271
+source-hash: cf1afddeb5f0
 ---
 
 Това ръководство проследява работна поръчка от заявката до завършената работа.

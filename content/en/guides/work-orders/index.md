@@ -1,6 +1,6 @@
 ---
 title: Work orders guide
-area: Maintenance
+area: maintenance
 order: 10
 status: sample
 ---

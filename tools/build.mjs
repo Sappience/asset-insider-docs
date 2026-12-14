@@ -106,6 +106,7 @@ for (const t of list) {
       if (kindOf(rel) === 'asset') { fs.copyFileSync(src, path.join(out, rel)); continue; }
       const { meta, body } = parse(readText(src));
       if (!own.has(rel)) meta.fallback = CONFIG.master;
+      else if (!meta.area && en.includes(rel)) { const m = parse(readText(path.join(t.dir, CONFIG.master, rel))).meta; if (m.area) meta.area = m.area; }
       delete meta['source-hash'];
       fs.writeFileSync(path.join(out, rel), stringify(meta, body), 'utf8');
       docs.push({ rel, meta, body, kind: kindOf(rel) });
@@ -138,6 +139,15 @@ for (const t of list) {
     fs.writeFileSync(path.join(out, 'search-index.json'), JSON.stringify(index), 'utf8');
     fs.writeFileSync(path.join(out, 'links.json'), JSON.stringify(linkIds, null, 1), 'utf8');
     fs.writeFileSync(path.join(out, 'keys.json'), JSON.stringify(keyPages, null, 1), 'utf8');
+    // the app's Help Center: topics and guides with their area, the other pages (What's new)
+    const entry = (d) => ({ page: d.rel, title: d.meta.title, ...(d.meta.area ? { area: d.meta.area } : {}), ...(d.meta.order ? { order: +d.meta.order } : {}) });
+    const catalog = {
+      version: t.version, lang,
+      topics: docs.filter((d) => d.kind === 'topic').sort(sort).map(entry),
+      guides: docs.filter((d) => d.kind === 'guide' && d.rel.endsWith('/index.md')).sort(sort).map(entry),
+      pages: docs.filter((d) => d.kind === 'page' && d.rel !== 'index.md').sort(sort).map(entry),
+    };
+    fs.writeFileSync(path.join(out, 'catalog.json'), JSON.stringify(catalog, null, 1), 'utf8');
   }
   if (fs.existsSync(path.join(t.dir, 'media'))) fs.cpSync(path.join(t.dir, 'media'), path.join(OUT, t.version, 'media'), { recursive: true });
 }

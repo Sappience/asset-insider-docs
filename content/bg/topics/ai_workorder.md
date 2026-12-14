@@ -3,7 +3,7 @@ title: Работни поръчки
 keys: [ai_workorder]
 order: 10
 status: sample
-source-hash: d2dd0ee5e4b7
+source-hash: e8ef1b172b5e
 ---
 
 Работната поръчка описва работа по актив: какво трябва да се направи, къде, от кого и до кога.

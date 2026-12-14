@@ -1,6 +1,7 @@
 ---
 title: Work orders
 keys: [ai_workorder]
+area: maintenance
 order: 10
 status: sample
 ---

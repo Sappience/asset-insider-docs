@@ -1,6 +1,7 @@
 ---
 title: PPM Schedule
 keys: [enrollments]
+area: maintenance-plans
 order: 40
 generated: Asset Insider repo, tools/help/existing-topics.mjs
 ---

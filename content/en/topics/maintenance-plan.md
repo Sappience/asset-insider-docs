@@ -1,6 +1,7 @@
 ---
 title: Maintenance Plans
 keys: [maintenance-plan]
+area: maintenance-plans
 order: 20
 generated: Asset Insider repo, tools/help/existing-topics.mjs
 ---

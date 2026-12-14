@@ -4,5 +4,6 @@
   "languages": ["en", "bg", "es"],
   "master": "en",
   "siteUrl": "https://sappience.github.io/asset-insider-docs",
-  "customDomain": ""
+  "customDomain": "",
+  "areas": ["getting-started", "master-data", "assets", "items", "custom-parameters", "asset-requests", "purchase-orders", "transfer-orders", "approvals", "maintenance", "maintenance-plans", "quick-actions", "service-requests", "inventory-checks", "disposals", "warranties", "criticality", "budgets", "cost-revenue", "analysis", "people-access", "administration"]
 }

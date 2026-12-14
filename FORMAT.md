@@ -31,6 +31,7 @@ The build publishes every frozen release and the current one:
 | `/<version>/<lang>/topics/<key>.html` | the same topic as a web page |
 | `/<version>/<lang>/search-index.json` | search index: one entry per section (key, title, anchor, text) |
 | `/<version>/<lang>/keys.json` | help key → page (`{"ai_workorder": "topics/ai_workorder.md"}`), every key of every topic – how the Help pane finds a key that is not the file name |
+| `/<version>/<lang>/catalog.json` | the topics, guides and other pages with title, `area` and `order` – the app's Help Center builds its area tiles from it |
 | `/<version>/<lang>/links.json` | core link ids (`{#id}`) of that release and language, for customer overrides in the app |
 | `/latest/…` | the newest frozen release (the current one until the first freeze) – for links outside the app |
 
@@ -58,6 +59,8 @@ Text, lists, links, images: ![Approval bar](img/ai_workorder-approval.png)
   - `title` – required.
   - `keys` – required in topics: the help keys that open this topic. The first one is the file name. Every key must exist in
     `tools/help-keys.json` (generated from the solution by `tools/help/inventory.mjs --docs` in the Asset Insider repo).
+  - `area` – the Help Center area, one of the ids in `docs.json` `areas` (`maintenance`, `maintenance-plans`, `criticality`, …). Not
+    translated: a translation without it takes the English page's. Without an area the Help Center lists the page under "More help".
   - `order` – optional, sort order in lists.
   - `status: sample` – a placeholder; the site shows a banner.
   - `source-hash` – **translations only**: the hash of the English text it was translated from (set by `tools/translations.mjs`).
@@ -74,7 +77,7 @@ Text, lists, links, images: ![Approval bar](img/ai_workorder-approval.png)
 
 ## Guide file
 
-As a topic, without `keys`; `title` required, `area` (the Help Center area, e.g. `Maintenance`) recommended. Chapters as `##`
+As a topic, without `keys`; `title` required, `area` (the Help Center area id, e.g. `maintenance`) recommended. Chapters as `##`
 headings or as extra `.md` files in the guide folder. A Word or PDF guide can sit in the folder; it opens as a link.
 
 ## Translations

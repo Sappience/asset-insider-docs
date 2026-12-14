@@ -3,7 +3,7 @@ title: Órdenes de trabajo
 keys: [ai_workorder]
 order: 10
 status: sample
-source-hash: d2dd0ee5e4b7
+source-hash: e8ef1b172b5e
 ---
 
 Una orden de trabajo registra el trabajo que hay que hacer en un activo: qué, dónde, quién y para cuándo.

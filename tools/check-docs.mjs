@@ -41,6 +41,8 @@ for (const t of trees().filter((t) => all || !t.frozen)) {
       if (!hasFront) { err(f, 1, 'no front matter'); continue; }
       if (!meta.title) err(f, 1, 'front matter: title missing');
       if (meta.order && !/^\d+$/.test(meta.order)) err(f, 1, 'front matter: order is not a number');
+      if (meta.area && !(CONFIG.areas || []).includes(meta.area)) err(f, 1, `front matter: area "${meta.area}" is not in docs.json areas`);
+      if (!meta.area && lang === CONFIG.master && (kind === 'topic' || (kind === 'guide' && rel.endsWith('/index.md')))) warn(f, 1, 'front matter: no area – the Help Center lists it under "More help"');
 
       if (kind === 'topic') {
         const keys = Array.isArray(meta.keys) ? meta.keys : meta.keys ? [meta.keys] : [];
