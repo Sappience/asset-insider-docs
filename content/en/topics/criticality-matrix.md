@@ -3,7 +3,6 @@ title: Criticality Matrix
 keys: [criticality-matrix]
 area: criticality
 order: 30
-generated: Asset Insider repo, tools/help/existing-topics.mjs
 ---
 
 ## The setup {#setup}

@@ -3,8 +3,7 @@ title: Matriz de criticidad
 keys: [criticality-matrix]
 area: criticality
 order: 30
-source-hash: 8cad09f4c26c
-generated: Asset Insider repo, tools/help/existing-topics.mjs
+source-hash: 3f1196518885
 ---
 
 ## La configuración {#setup}

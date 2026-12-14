@@ -3,8 +3,7 @@ title: Планове за поддръжка
 keys: [maintenance-plan]
 area: maintenance-plans
 order: 20
-source-hash: 0e899a430b85
-generated: Asset Insider repo, tools/help/existing-topics.mjs
+source-hash: a1ac416662ea
 ---
 
 ## Общи {#general}
