@@ -12,7 +12,9 @@ Help for Asset Insider, the asset management app on Microsoft Dataverse.
 ## Help topics {#topics}
 
 - [Work orders](topics/ai_workorder.md)
-- [Maintenance plan](topics/maintenance-plan.md)
+- [Maintenance Plans](topics/maintenance-plan.md)
+- [Criticality Matrix](topics/criticality-matrix.md)
+- [PPM Schedule](topics/enrollments.md)
 
 ## Guides {#guides}
 

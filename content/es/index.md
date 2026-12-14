@@ -2,7 +2,7 @@
 title: Ayuda de Asset Insider
 order: 0
 status: sample
-source-hash: 7aa1479fd771
+source-hash: 677aa8f9c55d
 ---
 
 Ayuda de Asset Insider, la aplicación de gestión de activos en Microsoft Dataverse.
@@ -13,7 +13,9 @@ Ayuda de Asset Insider, la aplicación de gestión de activos en Microsoft Datav
 ## Temas de ayuda {#topics}
 
 - [Órdenes de trabajo](topics/ai_workorder.md)
-- [Plan de mantenimiento](topics/maintenance-plan.md)
+- [Planes de mantenimiento](topics/maintenance-plan.md)
+- [Matriz de criticidad](topics/criticality-matrix.md)
+- [Programa de MPP](topics/enrollments.md)
 
 ## Guías {#guides}
 
