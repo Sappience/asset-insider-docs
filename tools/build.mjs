@@ -116,13 +116,15 @@ for (const t of list) {
       guides: docs.filter((d) => d.kind === 'guide' && d.rel.endsWith('/index.md')).sort(sort).map((d) => ({ rel: d.rel, title: d.meta.title })),
       pages: docs.filter((d) => d.kind === 'page' && d.rel !== 'index.md').sort(sort).map((d) => ({ rel: d.rel, title: d.meta.title })),
     };
-    const index = [], linkIds = {};
+    const index = [], linkIds = {}, keyPages = {};
     for (const d of docs) {
       const depth = d.rel.split('/').length - 1;
       fs.writeFileSync(path.join(out, d.rel.replace(/\.md$/, '.html')),
         page({ title: d.meta.title, html: render(d.body), lang, version: t.version, versions, rel: d.rel, nav, meta: d.meta, depth }), 'utf8');
       count++;
-      const key = d.kind === 'topic' ? (Array.isArray(d.meta.keys) ? d.meta.keys[0] : d.meta.keys) : null;
+      const keys = d.kind === 'topic' ? [].concat(d.meta.keys || []) : [];
+      const key = keys[0] || null;
+      for (const k of keys) keyPages[k] = d.rel; // every help key, not only the file name (the app's Help pane)
       // search: the intro and each section
       const lines = d.body.split('\n');
       const secs = sections(d.body);
@@ -135,6 +137,7 @@ for (const t of list) {
     }
     fs.writeFileSync(path.join(out, 'search-index.json'), JSON.stringify(index), 'utf8');
     fs.writeFileSync(path.join(out, 'links.json'), JSON.stringify(linkIds, null, 1), 'utf8');
+    fs.writeFileSync(path.join(out, 'keys.json'), JSON.stringify(keyPages, null, 1), 'utf8');
   }
   if (fs.existsSync(path.join(t.dir, 'media'))) fs.cpSync(path.join(t.dir, 'media'), path.join(OUT, t.version, 'media'), { recursive: true });
 }
