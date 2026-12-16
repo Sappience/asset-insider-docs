@@ -85,6 +85,6 @@ disposal, with the value before and after and the order that made it. See [Timel
 
 ## Commands {#commands}
 
-- **Quick Action** – starts a quick action for this asset, with its location filled in.
+- **Quick Action** – starts a [quick action](ai_quickaction.md) for this asset, with its location filled in.
 - **Hierarchy** – opens the asset in the [Hierarchy Explorer](hierarchy-explorer.md).
 - **Show Gallery** – opens the asset's images.

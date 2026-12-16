@@ -3,7 +3,7 @@ title: Activos
 keys: [ai_asset, ai_assetevent, ai_attachedtool, ai_equipment, ai_image, ai_manageddevice]
 area: assets
 order: 10
-source-hash: b046d1fc09df
+source-hash: 60ba8ed1b8ac
 ---
 
 Un activo es todo lo que usted controla: una máquina, un vehículo, un portátil, una parte de un edificio. Abra los activos desde
@@ -87,6 +87,6 @@ condición y baja, con el valor anterior y el posterior y la orden que lo hizo. 
 
 ## Comandos {#commands}
 
-- **Acción rápida** – inicia una acción rápida para este activo, con su ubicación rellenada.
+- **Acción rápida** – inicia una [acción rápida](ai_quickaction.md) para este activo, con su ubicación rellenada.
 - **Jerarquía** – abre el activo en el [Explorador de jerarquías](hierarchy-explorer.md).
 - **Mostrar galería** – abre las imágenes del activo.
