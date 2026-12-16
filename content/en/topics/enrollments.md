@@ -1,6 +1,6 @@
 ---
 title: PPM Schedule
-keys: [enrollments]
+keys: [enrollments, ai_systemlog]
 area: maintenance-plans
 order: 40
 ---

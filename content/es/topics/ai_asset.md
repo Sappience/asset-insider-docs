@@ -1,9 +1,9 @@
 ---
 title: Activos
-keys: [ai_asset, ai_assetevent, ai_attachedtool, ai_equipment, ai_image, ai_manageddevice]
+keys: [ai_asset, ai_assetevent, ai_attachedtool, ai_equipment, ai_image, ai_manageddevice, ai_document, ai_assetpin]
 area: assets
 order: 10
-source-hash: 60ba8ed1b8ac
+source-hash: 98b78d4ed90f
 ---
 
 Un activo es todo lo que usted controla: una máquina, un vehículo, un portátil, una parte de un edificio. Abra los activos desde

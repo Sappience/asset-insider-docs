@@ -1,9 +1,9 @@
 ---
 title: Работни карти
-keys: [ai_workorder, ai_task, ai_assignee, ai_failurereport, ai_workorderline, ai_bpf_workorder]
+keys: [ai_workorder, ai_task, ai_assignee, ai_failurereport, ai_workorderline, ai_bpf_workorder, work-orders, ai-dialogs]
 area: maintenance
 order: 10
-source-hash: 1f5466c5142f
+source-hash: c8c5c1374994
 ---
 
 Работната карта описва работа по актив: какво, къде, от кого, до кога и на каква цена. Отваря се от **Поддръжка → Работни карти**.

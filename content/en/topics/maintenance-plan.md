@@ -1,6 +1,6 @@
 ---
 title: Maintenance Plans
-keys: [maintenance-plan]
+keys: [maintenance-plan, ai_maintenanceplanv2, ai_maintenanceplan, ai_maintenanceplanversion, ai_maintenanceplanevent, ai_trigger, ai_filtergroup, ai_filter, ai_action, ai_branch]
 area: maintenance-plans
 order: 20
 ---

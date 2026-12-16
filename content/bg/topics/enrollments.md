@@ -1,9 +1,9 @@
 ---
 title: График ППР
-keys: [enrollments]
+keys: [enrollments, ai_systemlog]
 area: maintenance-plans
 order: 40
-source-hash: b036f06e8fbc
+source-hash: 103ba73b5ff9
 ---
 
 ## Тази страница {#page}

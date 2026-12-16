@@ -1,6 +1,6 @@
 ---
 title: Assets
-keys: [ai_asset, ai_assetevent, ai_attachedtool, ai_equipment, ai_image, ai_manageddevice]
+keys: [ai_asset, ai_assetevent, ai_attachedtool, ai_equipment, ai_image, ai_manageddevice, ai_document, ai_assetpin]
 area: assets
 order: 10
 ---
