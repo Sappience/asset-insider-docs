@@ -3,7 +3,7 @@
 //   --all     also checks the frozen release folders (default: content/ only)
 import fs from 'node:fs';
 import path from 'node:path';
-import { ROOT, CONFIG, ID_RE, walk, readText, parse, sections, links, isExternal, kindOf, sourceHash, trees } from './lib.mjs';
+import { ROOT, CONFIG, ID_RE, walk, readText, parse, sections, links, isExternal, kindOf, sourceHash, trees, redirects, expandIncludes, INCLUDE_RE } from './lib.mjs';
 
 const strict = process.argv.includes('--strict');
 const all = process.argv.includes('--all');
@@ -36,7 +36,8 @@ for (const t of trees().filter((t) => all || !t.frozen)) {
       if (/[A-Z\s]/.test(rel)) warn(f, 0, 'file name with upper case or spaces');
       if (kind === 'asset') continue;
       const text = readText(path.join(t.dir, lang, rel));
-      const { meta, body, hasFront, raw } = parse(text);
+      const { meta, hasFront, raw } = parse(text);
+      let body = parse(text).body;
       const off = hasFront ? raw.split("\n").length + 2 : 0; // body line → file line
       if (!hasFront) { err(f, 1, 'no front matter'); continue; }
       if (!meta.title) err(f, 1, 'front matter: title missing');
@@ -54,6 +55,14 @@ for (const t of trees().filter((t) => all || !t.frozen)) {
           topicKeys.set(k, rel);
         }
       } else if (meta.keys) err(f, 1, 'keys only in topics/');
+
+      // snippets: no link ids (a snippet is in several pages); pages: checked with their snippets expanded
+      if (kind === 'snippet') {
+        for (const l of links(body)) if (l.id) err(f, l.line + off, `link id "${l.id}" in a snippet – a snippet sits in several pages`);
+        if (body.split('\n').some((l) => INCLUDE_RE.test(l.trim()))) err(f, 0, 'a snippet includes another snippet');
+      } else if (body.split('\n').some((l) => INCLUDE_RE.test(l.trim()))) {
+        try { body = expandIncludes(body, { dir: t.dir, lang, rel }); } catch (e) { err(f, 0, e.message); }
+      }
 
       // sections
       const secs = sections(body);
@@ -111,6 +120,16 @@ for (const t of trees().filter((t) => all || !t.frozen)) {
       if (missing.length) warn(`${label}/${lang}`, 0, `${missing.length} page(s) not translated (English shown): ${missing.join(', ')}`);
     }
   }
+}
+
+// redirects.json: from a page that no longer exists to one that does, no chains
+for (const [from, to] of Object.entries(redirects())) {
+  const content = path.join(ROOT, 'content', CONFIG.master);
+  const f = `redirects.json "${from}"`;
+  if (!from.endsWith('.md') || !to.endsWith('.md')) err(f, 0, 'both paths end in .md (inside a language folder)');
+  else if (fs.existsSync(path.join(content, from))) err(f, 0, 'the page still exists – remove the redirect or the page');
+  else if (!fs.existsSync(path.join(content, to))) err(f, 0, `target not found: ${to}`);
+  if (to in redirects()) err(f, 0, `chain: ${to} is redirected too – point to the final page`);
 }
 
 for (const w of warnings) console.log('warning  ' + w);

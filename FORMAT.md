@@ -14,7 +14,10 @@ content/                           work in progress for the current release (doc
   <lang>/guides/<guide>/index.md   user guide; more chapters as extra .md files in the same folder
   <lang>/guides/<guide>/img/…      the guide's screenshots
   <lang>/whats-new.md              what's new in the release
+  <lang>/glossary.md               the words of the app, one section per term
+  <lang>/snippets/<name>.md        reusable text, pulled into pages (§ Snippets); not a page of its own
   media/                           language-neutral images, diagrams and short videos (mp4)
+redirects.json                     moved or renamed pages (§ Redirects)
 releases/<version>/                frozen copy of content/ at the release freeze (tools/cut-docs-release.mjs); never edited after
 tools/                             build, check, translation and release scripts
 ```
@@ -74,6 +77,54 @@ Text, lists, links, images: ![Approval bar](img/ai_workorder-approval.png)
   link.
 - **Not here:** nothing customer-specific or confidential – this repository and its site are public. Customer help lives in the
   customer's own storage and reaches the app as links (`ai_helplink`).
+
+## Snippets
+
+Text that several pages share (a warning, a standard step) lives once in `snippets/<name>.md` and is pulled into a page with a
+line of its own:
+
+```markdown
+<!-- include: deactivate-not-delete -->
+```
+
+- The snippet has front matter with a `title` (what it is for) and is translated like a page; a language without it takes the English one.
+- Write its links relative to `snippets/` (`../topics/ai_asset.md`): the build rewrites them for each page.
+- No link ids `{#…}` and no includes inside a snippet. The build expands the snippet in the HTML **and** in the published Markdown
+  the app reads; the check tests its links inside every page that uses it.
+
+## Redirects
+
+When a page moves or a topic is renamed, add the old path to `redirects.json` (paths inside a language folder):
+
+```json
+{ "topics/ai_oldname.md": "topics/ai_newname.md" }
+```
+
+The old web address forwards to the new page, the old Markdown address serves the new page, and an old help key in `keys.json`
+finds it. The check refuses a redirect whose old page still exists, whose target is missing, or that points to another redirect.
+
+## Page footer and link check
+
+- Every web page ends with **Last updated** (the date of the file's last commit, from git) and **Report a problem** (the Customer
+  Portal, `feedbackUrl` in `docs.json`).
+- `tools/check-links.mjs` tries every external link and the Customer Portal; it runs weekly in GitHub Actions (`links.yml`, also by
+  hand) and fails on a broken link, so GitHub sends a notice.
+
+## Writing style
+
+- **Who reads it:** a user in the middle of a task. Start with what the screen or step is for, in one or two sentences, then how.
+- **Short and plain:** short sentences, everyday words, active voice ("Select **Save**", not "Save should be selected"). One idea
+  per paragraph; lists for steps and options.
+- **Address the reader as "you".** Steps are imperative: "Open the asset. Select **Move**."
+- **The app's words, exactly:** buttons, tabs, fields and menu paths in **bold**, as the app shows them (**Maintenance → Work
+  Orders**). Use the terms of the [glossary](content/en/glossary.md); say **person / people**, never "contact".
+- **Sentence case** for titles and headings ("Work order templates"), except names of screens the app writes otherwise.
+- **No promises and no internals:** describe what the app does today; no table or column names, no code, nothing
+  customer-specific (this repository is public).
+- **Pictures** only where text is not enough, cropped to the part that matters, with alt text; the screenshot in the language of
+  the page.
+- **Links** to the topic of every other screen you mention, on first mention.
+- **Translations** keep the meaning, not the word order; the app's own Bulgarian / Spanish labels win over a better word.
 
 ## Guide file
 

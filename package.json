@@ -5,7 +5,8 @@
   "scripts": {
     "check": "node tools/check-docs.mjs",
     "build": "node tools/build.mjs",
-    "serve": "node tools/serve.mjs"
+    "serve": "node tools/serve.mjs",
+    "check-links": "node tools/check-links.mjs"
   },
   "engines": {
     "node": ">=20"

@@ -26,3 +26,4 @@ h2:hover .anchor, h3:hover .anchor { opacity: 1; }
 img, video { max-width: 100%; height: auto; border: 1px solid var(--line); border-radius: 4px; }
 code { background: #f3f3f3; padding: 1px 4px; border-radius: 3px; }
 @media (max-width: 760px) { .wrap { flex-direction: column; } aside { width: auto; min-height: 0; border-right: 0; border-bottom: 1px solid var(--line); } main { padding: 16px; } }
+.page-foot { margin-top: 40px; padding-top: 12px; border-top: 1px solid var(--line); color: var(--muted); font-size: 13px; }

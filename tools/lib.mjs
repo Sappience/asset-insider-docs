@@ -91,6 +91,7 @@ export const isExternal = (href) => /^[a-z][a-z0-9+.-]*:/i.test(href) || href.st
 
 /** Kind of a content file path (relative to the language folder). */
 export function kindOf(rel) {
+  if (rel.startsWith('snippets/') && rel.endsWith('.md')) return 'snippet';
   if (rel.startsWith('topics/') && rel.endsWith('.md') && !rel.slice(7).includes('/')) return 'topic';
   if (rel.startsWith('guides/') && rel.endsWith('.md')) return 'guide';
   if (rel.endsWith('.md')) return 'page';
@@ -112,4 +113,35 @@ export function cmpVersion(a, b) {
   const pa = a.split('.').map(Number), pb = b.split('.').map(Number);
   for (let i = 0; i < Math.max(pa.length, pb.length); i++) if ((pa[i] || 0) !== (pb[i] || 0)) return (pa[i] || 0) - (pb[i] || 0);
   return 0;
+}
+
+/** Redirects of moved or renamed pages (redirects.json: { "topics/old.md": "topics/new.md" }, paths inside a language folder). */
+export function redirects() {
+  const p = path.join(ROOT, 'redirects.json');
+  return fs.existsSync(p) ? JSON.parse(readText(p)) : {};
+}
+
+export const INCLUDE_RE = /^<!--\s*include:\s*([a-z0-9-]+)\s*-->$/;
+
+/**
+ * Expands the `<!-- include: name -->` lines of a body with snippets/<name>.md of the language (English when missing).
+ * Links in a snippet are written relative to snippets/ and are rewritten for the including page (rel).
+ */
+export function expandIncludes(body, { dir, lang, rel, stack = [] }) {
+  let inCode = false;
+  return body.split('\n').map((l) => {
+    if (/^```/.test(l)) inCode = !inCode;
+    const m = !inCode && INCLUDE_RE.exec(l.trim());
+    if (!m) return l;
+    const name = m[1];
+    if (stack.includes(name)) throw new Error(`include loop: ${[...stack, name].join(' → ')}`);
+    const p = [lang, CONFIG.master].map((x) => path.join(dir, x, 'snippets', name + '.md')).find((x) => fs.existsSync(x));
+    if (!p) throw new Error(`snippet not found: snippets/${name}.md`);
+    const from = path.posix.dirname(rel);
+    const sb = parse(readText(p)).body.trim().replace(/(\]\()([^)\s]+)/g, (all, pre, href) => {
+      if (isExternal(href) || href.startsWith('#') || href.startsWith('/')) return all;
+      return pre + path.posix.relative(from, path.posix.normalize(path.posix.join('snippets', href)));
+    });
+    return expandIncludes(sb, { dir, lang, rel, stack: [...stack, name] });
+  }).join('\n');
 }

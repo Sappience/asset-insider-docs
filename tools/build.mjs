@@ -2,17 +2,34 @@
 // Per release and language: the Markdown as is (what the app reads), an HTML page per Markdown page, images and media,
 // search-index.json and links.json. A page missing in a language is filled with the English one (front matter fallback: en).
 import fs from 'node:fs';
+import { execSync } from 'node:child_process';
 import path from 'node:path';
 import { Marked } from 'marked';
-import { ROOT, CONFIG, walk, readText, parse, stringify, sections, links, slug, isExternal, kindOf, trees } from './lib.mjs';
+import { ROOT, CONFIG, walk, readText, parse, stringify, sections, links, slug, isExternal, kindOf, trees, redirects, expandIncludes } from './lib.mjs';
 
 const OUT = path.join(ROOT, '_site');
 const UI = {
-  en: { topics: 'Help topics', guides: 'Guides', release: 'Release', sample: 'Sample page – the real help comes with the release.', fallback: 'This page is not translated yet – shown in English.', version: 'Version', home: 'Home', search: 'Search', noResults: 'No results', name: 'English' },
-  bg: { topics: 'Помощни теми', guides: 'Ръководства', release: 'Версия', sample: 'Примерна страница – истинската помощ идва с версията.', fallback: 'Страницата още не е преведена – показана на английски.', version: 'Версия', home: 'Начало', search: 'Търсене', noResults: 'Няма резултати', name: 'Български' },
-  es: { topics: 'Temas de ayuda', guides: 'Guías', release: 'Versión', sample: 'Página de ejemplo: la ayuda real llega con la versión.', fallback: 'Esta página aún no está traducida; se muestra en inglés.', version: 'Versión', home: 'Inicio', search: 'Buscar', noResults: 'Sin resultados', name: 'Español' },
+  en: { topics: 'Help topics', guides: 'Guides', release: 'Release', sample: 'Sample page – the real help comes with the release.', fallback: 'This page is not translated yet – shown in English.', version: 'Version', home: 'Home', search: 'Search', noResults: 'No results', name: 'English', more: 'More', updated: 'Last updated:', report: 'Report a problem' },
+  bg: { topics: 'Помощни теми', guides: 'Ръководства', release: 'Версия', sample: 'Примерна страница – истинската помощ идва с версията.', fallback: 'Страницата още не е преведена – показана на английски.', version: 'Версия', home: 'Начало', search: 'Търсене', noResults: 'Няма резултати', name: 'Български', more: 'Още', updated: 'Последна промяна:', report: 'Съобщете за проблем' },
+  es: { topics: 'Temas de ayuda', guides: 'Guías', release: 'Versión', sample: 'Página de ejemplo: la ayuda real llega con la versión.', fallback: 'Esta página aún no está traducida; se muestra en inglés.', version: 'Versión', home: 'Inicio', search: 'Buscar', noResults: 'Sin resultados', name: 'Español', more: 'Más', updated: 'Última actualización:', report: 'Informar de un problema' },
 };
 const ui = (lang) => UI[lang] || UI.en;
+
+// last change of every content file, from git (repo path → YYYY-MM-DD); empty outside a git checkout (CI: fetch-depth 0)
+function gitDates() {
+  try {
+    const out = execSync('git log --format=%x00%cs --name-only -- content releases', { cwd: ROOT, encoding: 'utf8', maxBuffer: 256 * 1024 * 1024 });
+    const map = {};
+    let d;
+    for (const line of out.split('\n')) {
+      if (line.startsWith('\0')) d = line.slice(1);
+      else if (line.trim() && !(line.trim() in map)) map[line.trim()] = d;
+    }
+    return map;
+  } catch { return {}; }
+}
+const DATES = gitDates();
+const longDate = (d, lang) => new Intl.DateTimeFormat(lang === 'en' ? 'en-GB' : lang, { dateStyle: 'long', timeZone: 'UTC' }).format(new Date(d + 'T00:00:00Z'));
 const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]);
 const stripMd = (s) => s.replace(/!\[[^\]]*\]\([^)]*\)/g, '').replace(/\[([^\]]*)\]\([^)]*\)(\{#[^}]*\})?/g, '$1').replace(/[*_`>#]/g, '').replace(/\s+/g, ' ').trim();
 
@@ -43,7 +60,7 @@ function render(body) {
   return marked.parse(src).replace(/<a href="(https?:\/\/[^"]+)"/g, '<a href="$1" target="_blank" rel="noopener"');
 }
 
-function page({ title, html, lang, version, versions, rel, nav, meta, depth }) {
+function page({ title, html, lang, version, versions, rel, nav, meta, depth, updated }) {
   const up = '../'.repeat(depth);
   const u = ui(lang);
   const navList = (items) => items.map((i) => `<li><a href="${up}${i.rel.replace(/\.md$/, '.html')}"${i.rel === rel ? ' aria-current="page"' : ''}>${esc(i.title)}</a></li>`).join('');
@@ -71,11 +88,13 @@ function page({ title, html, lang, version, versions, rel, nav, meta, depth }) {
   <ul id="results" hidden></ul>
   <h2>${esc(u.topics)}</h2><ul>${navList(nav.topics)}</ul>
   <h2>${esc(u.guides)}</h2><ul>${navList(nav.guides)}</ul>
-  ${nav.pages.length ? `<h2>${esc(u.release)}</h2><ul>${navList(nav.pages)}</ul>` : ''}
+  ${nav.pages.length ? `<h2>${esc(u.more)}</h2><ul>${navList(nav.pages)}</ul>` : ''}
 </aside>
 <main>
 ${banners}<h1>${esc(title)}</h1>
 ${html}
+<footer class="page-foot">${[updated ? `${esc(u.updated)} <time datetime="${updated}">${esc(longDate(updated, lang))}</time>` : '',
+    CONFIG.feedbackUrl ? `<a href="${esc(CONFIG.feedbackUrl)}" target="_blank" rel="noopener">${esc(u.report)}</a>` : ''].filter(Boolean).join(' · ')}</footer>
 </main>
 </div>
 <script src="${up}../../assets/search.js"></script>
@@ -104,12 +123,16 @@ for (const t of list) {
       const src = own.has(rel) ? path.join(t.dir, lang, rel) : path.join(t.dir, CONFIG.master, rel);
       fs.mkdirSync(path.dirname(path.join(out, rel)), { recursive: true });
       if (kindOf(rel) === 'asset') { fs.copyFileSync(src, path.join(out, rel)); continue; }
-      const { meta, body } = parse(readText(src));
+      if (kindOf(rel) === 'snippet') continue; // only inside the pages that include them
+      const parsed = parse(readText(src));
+      const meta = parsed.meta;
+      const body = expandIncludes(parsed.body, { dir: t.dir, lang: own.has(rel) ? lang : CONFIG.master, rel });
+      const updated = DATES[path.relative(ROOT, src).split(path.sep).join('/')];
       if (!own.has(rel)) meta.fallback = CONFIG.master;
       else if (!meta.area && en.includes(rel)) { const m = parse(readText(path.join(t.dir, CONFIG.master, rel))).meta; if (m.area) meta.area = m.area; }
       delete meta['source-hash'];
       fs.writeFileSync(path.join(out, rel), stringify(meta, body), 'utf8');
-      docs.push({ rel, meta, body, kind: kindOf(rel) });
+      docs.push({ rel, meta, body, kind: kindOf(rel), updated });
     }
     const sort = (a, b) => (+a.meta.order || 999) - (+b.meta.order || 999) || a.meta.title.localeCompare(b.meta.title);
     const nav = {
@@ -121,7 +144,7 @@ for (const t of list) {
     for (const d of docs) {
       const depth = d.rel.split('/').length - 1;
       fs.writeFileSync(path.join(out, d.rel.replace(/\.md$/, '.html')),
-        page({ title: d.meta.title, html: render(d.body), lang, version: t.version, versions, rel: d.rel, nav, meta: d.meta, depth }), 'utf8');
+        page({ title: d.meta.title, html: render(d.body), lang, version: t.version, versions, rel: d.rel, nav, meta: d.meta, depth, updated: d.updated }), 'utf8');
       count++;
       const keys = d.kind === 'topic' ? [].concat(d.meta.keys || []) : [];
       const key = keys[0] || null;
@@ -135,6 +158,17 @@ for (const t of list) {
         if (text || b.id) index.push({ page: d.rel.replace(/\.md$/, ''), key, kind: d.kind, title: d.meta.title, section: b.id ? stripMd(b.text) : '', anchor: b.id, text: text.slice(0, 400) });
       });
       for (const l of links(d.body).filter((l) => l.id)) linkIds[l.id] = { text: l.text, href: l.href, page: d.rel };
+    }
+    // moved or renamed pages: the old address forwards to the new one (HTML), the old Markdown is the new page's, an old help key finds it
+    for (const [from, to] of Object.entries(redirects())) {
+      const target = docs.find((d) => d.rel === to);
+      if (!target || docs.some((d) => d.rel === from)) continue;
+      const toHtml = path.posix.relative(path.posix.dirname(from), to).replace(/\.md$/, '.html');
+      fs.mkdirSync(path.dirname(path.join(out, from)), { recursive: true });
+      fs.writeFileSync(path.join(out, from.replace(/\.md$/, '.html')), redirectPage(toHtml), 'utf8');
+      fs.copyFileSync(path.join(out, to), path.join(out, from));
+      const oldKey = kindOf(from) === 'topic' ? from.slice(7, -3) : null;
+      if (oldKey && !(oldKey in keyPages)) keyPages[oldKey] = to;
     }
     fs.writeFileSync(path.join(out, 'search-index.json'), JSON.stringify(index), 'utf8');
     fs.writeFileSync(path.join(out, 'links.json'), JSON.stringify(linkIds, null, 1), 'utf8');
@@ -153,7 +187,8 @@ for (const t of list) {
 }
 
 fs.cpSync(path.join(OUT, latest), path.join(OUT, 'latest'), { recursive: true });
-const redirect = (to) => `<!DOCTYPE html><meta charset="utf-8"><title>Asset Insider help</title><meta http-equiv="refresh" content="0; url=${to}"><link rel="canonical" href="${to}"><a href="${to}">Asset Insider help</a>\n`;
+const redirect = (to) => redirectPage(to);
+function redirectPage(to) { return `<!DOCTYPE html><meta charset="utf-8"><title>Asset Insider help</title><meta http-equiv="refresh" content="0; url=${to}"><link rel="canonical" href="${to}"><a href="${to}">Asset Insider help</a>\n`; }
 fs.writeFileSync(path.join(OUT, 'index.html'), redirect(`latest/${CONFIG.master}/index.html`), 'utf8');
 for (const v of [...versions, 'latest']) fs.writeFileSync(path.join(OUT, v, 'index.html'), redirect(`${CONFIG.master}/index.html`), 'utf8');
 fs.writeFileSync(path.join(OUT, 'versions.json'), JSON.stringify({ current: CONFIG.current, latest, versions, languages: CONFIG.languages }, null, 1), 'utf8');
