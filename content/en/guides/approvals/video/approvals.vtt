@@ -1,0 +1,61 @@
+WEBVTT
+
+1
+00:00:05.280 --> 00:00:11.720
+Approval policies decide who approves what. They are in Settings → General → Approval Policies.
+
+2
+00:00:11.720 --> 00:00:17.680
+Each policy is for one process – purchasing, transfers, disposals, leasing / renting or asset requests.
+
+3
+00:00:21.400 --> 00:00:28.040
+The policy details: the process, the location it is for, Global or Local, and optionally a category.
+
+4
+00:00:28.040 --> 00:00:32.360
+The approval type: everyone must approve, or the first answer decides.
+
+5
+00:00:32.360 --> 00:00:39.720
+When a transaction gets its location, the most specific policy is used: local before global, with a category before without.
+
+6
+00:00:39.720 --> 00:00:48.000
+Approval Users are the approvers of this policy.
+
+7
+00:00:48.000 --> 00:00:53.760
+An approver is a user, or a role: everyone with that security role in the location's business unit.
+
+8
+00:00:53.760 --> 00:01:02.640
+Parallel approvers are asked at the same time; sequential ones one after the other, in the order of the Approval Sequence.
+
+9
+00:01:05.440 --> 00:01:14.400
+Here a purchase order. Its location – and category – pick the matching policy.
+
+10
+00:01:14.400 --> 00:01:18.120
+The policy shows in the Approval Stage of the process bar.
+
+11
+00:01:18.120 --> 00:01:23.920
+Set Send for Approval to Yes and save: the approvers are asked at once.
+
+12
+00:01:26.760 --> 00:01:31.160
+The Approvers tab lists who was asked, in which order, and their answer.
+
+13
+00:01:31.160 --> 00:01:38.680
+Approval Status shows where it is: Submitted, Approved, Rejected, Timed Out – or No Approvers Found when the policy found nobody.
+
+14
+00:01:41.480 --> 00:01:48.880
+Approvers answer in Power Automate Approvals – in Teams, Outlook or the Approvals app – with a comment when needed.
+
+15
+00:01:48.880 --> 00:01:54.240
+To hand an open request to someone else, for example during a holiday, fill in Reassign To.
