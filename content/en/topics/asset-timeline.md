@@ -32,3 +32,8 @@ The list loads 50 events at a time; select **Load older events** to see more.
 
 Group the list by day, week, month or year. **Smart grouping** puts events of the same order made within 10 minutes of each
 other together.
+
+## Guides {#guides}
+
+- [Assets guide](../guides/assets/index.md){#asset-timeline-assets-guide}
+- [Analysis guide](../guides/analysis/index.md){#asset-timeline-analysis-guide}

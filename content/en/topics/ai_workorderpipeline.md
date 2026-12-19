@@ -37,3 +37,7 @@ You can't set a pipeline to **Completed** or **Missed** while it still has open 
 When you complete a pipeline, empty actual dates are filled in.
 
 Every day, pipelines that were created but never got a work order are canceled once their expected due date has passed.
+
+## Guides {#guides}
+
+- [Work orders guide](../guides/work-orders/index.md){#ai-workorderpipeline-work-orders-guide}

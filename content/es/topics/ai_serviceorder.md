@@ -3,7 +3,7 @@ title: Órdenes de servicio
 keys: [ai_serviceorder, ai_serviceorderline]
 area: service-requests
 order: 20
-source-hash: 0ff6038b0202
+source-hash: a2fdceaa76f3
 ---
 
 Una orden de servicio envía activos a un proveedor de servicio para su reparación, en garantía o no, y registra lo que vuelve.
@@ -44,3 +44,8 @@ El activo vuelve a Ubicación Desde, con la empresa de esa ubicación, y queda l
 
 Cuando se han devuelto todas las líneas, la orden de servicio se completa. Los costes de la reparación van en la pestaña
 **Costes**.
+
+## Guías {#guides}
+
+- [Guía de garantías](../guides/warranties/index.md){#ai-serviceorder-warranties-guide}
+- [Guía de solicitudes de servicio](../guides/service-requests/index.md){#ai-serviceorder-service-requests-guide}

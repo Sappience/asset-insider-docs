@@ -3,7 +3,7 @@ title: Матрица на критичност
 keys: [criticality-matrix]
 area: criticality
 order: 30
-source-hash: 3f1196518885
+source-hash: cc2df33cafab
 ---
 
 ## Настройката {#setup}
@@ -179,3 +179,7 @@ source-hash: 3f1196518885
 Отнема минути за няколко хиляди актива, часове за стотици хиляди.
 
 Преместването на местоположение или категория под друг родител обновява и активите под него. Разделът Критичност на актива има „Преизчисли“ за един актив.
+
+## Ръководства {#guides}
+
+- [Ръководство за критичност](../guides/criticality/index.md){#criticality-matrix-criticality-guide}

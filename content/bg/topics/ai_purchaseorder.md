@@ -3,7 +3,7 @@ title: Поръчки за покупка
 keys: [ai_purchaseorder, ai_purchaseorderitem, ai_purchaseorderline, new_purchaseorder]
 area: purchase-orders
 order: 10
-source-hash: 3eaafe79396e
+source-hash: 92a07d2e98eb
 ---
 
 Поръчката за покупка купува активи и артикули от доставчик и ги доставя до местоположение. Отворете поръчките за покупка от
@@ -64,3 +64,8 @@ source-hash: 3eaafe79396e
 
 Когато всеки актив и артикул е получен, поръчката за покупка се отбелязва като напълно получена и **Доставено**, и се попълва
 датата ѝ на доставка. Ако е създадена от заявка за актив, редовете на заявката се завършват.
+
+## Ръководства {#guides}
+
+- [Ръководство за поръчки за покупка](../guides/purchase-orders/index.md){#ai-purchaseorder-purchase-orders-guide}
+- [Ръководство за одобрения](../guides/approvals/index.md){#ai-purchaseorder-approvals-guide}

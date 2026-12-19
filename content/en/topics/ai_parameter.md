@@ -83,3 +83,7 @@ While a mandatory parameter has no value, the record's form shows a warning with
 For a dynamic parameter, select **Add reading** and enter the value and the date. The field shows the last reading; **Show details**
 shows the readings as a trend chart against the **Target**, with the sum, average, minimum and maximum. These totals are
 recalculated on a schedule, so a new reading can take a while to reach them.
+
+## Guides {#guides}
+
+- [Custom parameters guide](../guides/custom-parameters/index.md){#ai-parameter-custom-parameters-guide}

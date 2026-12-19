@@ -26,3 +26,7 @@ The **Tax/VAT ID** must be unique: two companies can't have the same one.
 - **Map** – the company's locations and assets on the [map](asset-insider-map.md).
 
 **Parent Company** builds a company tree; select **Hierarchy** to see it in the [Hierarchy Explorer](hierarchy-explorer.md).
+
+## Guides {#guides}
+
+- [Master data guide](../guides/master-data/index.md){#account-master-data-guide}

@@ -50,3 +50,7 @@ The cost setup fills in the P&L center and transaction type for you. On the cate
 *Items Consumption* – with its **P&L Center** and **Transaction Type**. When you choose an asset or group on an order or
 transaction, these are filled in from the setup of its category. A setup belongs to the business unit of its P&L center: add one
 setup per category, process and business unit, and the app takes the one of the asset's business unit.
+
+## Guides {#guides}
+
+- [Cost and revenue guide](../guides/cost-revenue/index.md){#ai-cost-cost-revenue-guide}

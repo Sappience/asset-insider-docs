@@ -25,3 +25,7 @@ Set **Quick Move Status**:
 - **Canceled** – the assets are free again and the item movements are canceled.
 
 A completed or canceled quick move becomes read-only.
+
+## Guides {#guides}
+
+- [Quick actions guide](../guides/quick-actions/index.md){#ai-quickmove-quick-actions-guide}

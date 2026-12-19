@@ -47,3 +47,7 @@ location and the asset are then linked one to one; untick it to remove the link.
 - **People**, **Approval Policies** and **Purchase Orders** shipped here.
 - **Associated Assets** and **Associated Items** – what is at the location.
 - **Parameters**, **PPM**, **Warranty** and **Map** tabs.
+
+## Guides {#guides}
+
+- [Master data guide](../guides/master-data/index.md){#ai-location-master-data-guide}

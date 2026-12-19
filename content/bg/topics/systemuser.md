@@ -3,7 +3,7 @@ title: Потребители и достъп
 keys: [systemuser, businessunit, team, role, access-manager]
 area: people-access
 order: 10
-source-hash: a84bb875376c
+source-hash: d11997a43331
 ---
 
 Кой какво вижда и прави в Asset Insider зависи от **бизнес единицата** и **ролите за сигурност** на потребителя. Управлявайте
@@ -78,3 +78,8 @@ Asset Insider могат да го отварят; за промяна на ро
 **Частично** означава роля, която потребителят има в бизнес единица, но не във всички нейни подчинени бизнес единици: щракнете
 върху него, за да попълните липсите. **Експорт в CSV** записва текущия изглед като CSV файл. Ролите, различни от ролите на Asset Insider, се показват само за четене при
 **Покажи всички роли**.
+
+## Ръководства {#guides}
+
+- [Ръководство за хора и достъп](../guides/people-access/index.md){#systemuser-people-access-guide}
+- [Ръководство за администриране](../guides/administration/index.md){#systemuser-administration-guide}

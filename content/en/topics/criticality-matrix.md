@@ -178,3 +178,7 @@ Activate, Publish draft and Deactivate update the assets in the background. A ba
 It takes minutes for a few thousand assets, hours for hundreds of thousands.
 
 Moving a location or category to another parent updates the assets under it too. An asset's Criticality tab has Recalculate for a single asset.
+
+## Guides {#guides}
+
+- [Criticality guide](../guides/criticality/index.md){#criticality-matrix-criticality-guide}

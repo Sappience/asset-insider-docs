@@ -62,3 +62,8 @@ Open the item movement, enter **Quantity to receive** and **Confirm**. You can r
 
 When every asset and item is received, the purchase order is marked fully received and **Delivered**, and its delivery date is
 set. If it came from an asset request, the request's lines are completed.
+
+## Guides {#guides}
+
+- [Purchase orders guide](../guides/purchase-orders/index.md){#ai-purchaseorder-purchase-orders-guide}
+- [Approvals guide](../guides/approvals/index.md){#ai-purchaseorder-approvals-guide}

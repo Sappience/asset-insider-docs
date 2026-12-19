@@ -3,7 +3,7 @@ title: Pipelines
 keys: [ai_workorderpipeline]
 area: maintenance
 order: 20
-source-hash: ae7c539438cf
+source-hash: 2e114544dfd4
 ---
 
 Un pipeline agrupa las órdenes de trabajo de un trabajo mayor – por ejemplo todas las revisiones del servicio anual de una
@@ -39,3 +39,7 @@ No puede poner un pipeline en **Completado** o **No realizado** mientras tenga �
 antes. Al completarlo, las fechas reales vacías se rellenan.
 
 Cada día se cancelan los pipelines creados que nunca tuvieron una orden de trabajo, una vez pasada su fecha límite esperada.
+
+## Guías {#guides}
+
+- [Guía de órdenes de trabajo](../guides/work-orders/index.md){#ai-workorderpipeline-work-orders-guide}

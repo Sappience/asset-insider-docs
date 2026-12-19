@@ -42,3 +42,8 @@ The asset is back at Location From, with that location's company, and free again
 | **Replaced** | a new asset is created with the new serial number and takes over the warranties; the old asset is set to *Replace* and a disposal is created for it |
 
 When every line is returned, the service order is completed. Costs of the repair go on the **Costs** tab.
+
+## Guides {#guides}
+
+- [Warranties guide](../guides/warranties/index.md){#ai-serviceorder-warranties-guide}
+- [Service requests guide](../guides/service-requests/index.md){#ai-serviceorder-service-requests-guide}

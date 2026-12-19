@@ -3,7 +3,7 @@ title: Cronología de activos
 keys: [asset-timeline]
 area: assets
 order: 20
-source-hash: 8bd8a046896e
+source-hash: fc3ab61ce704
 ---
 
 La cronología muestra el historial de los activos como una lista de eventos, del más reciente al más antiguo. Ábrala desde
@@ -34,3 +34,8 @@ La lista carga 50 eventos cada vez; seleccione **Cargar eventos anteriores** par
 
 Agrupe la lista por día, semana, mes o año. **Agrupación inteligente** junta los eventos de una misma orden hechos con menos de
 10 minutos de diferencia.
+
+## Guías {#guides}
+
+- [Guía de activos](../guides/assets/index.md){#asset-timeline-assets-guide}
+- [Guía de análisis](../guides/analysis/index.md){#asset-timeline-analysis-guide}

@@ -3,7 +3,7 @@ title: Costes e ingresos
 keys: [ai_cost, ai_costcenter, ai_costtype, ai_costsetup]
 area: cost-revenue
 order: 10
-source-hash: 15b471acf1bf
+source-hash: 80aad19f83c9
 ---
 
 Cada coste o ingreso de un activo es una **transacción**: su compra, reparaciones, trabajos, artículos consumidos, pagos de
@@ -53,3 +53,7 @@ La configuración de costes rellena por usted el centro de costes y el tipo de t
 con su **Centro de costes** y su **Tipo de costo**. Al elegir un activo o un grupo en una orden o una transacción, estos datos se
 rellenan a partir de la configuración de su categoría. La configuración pertenece a la unidad de negocio de su centro de costes:
 añada una configuración por categoría, proceso y unidad de negocio, y la aplicación toma la de la unidad de negocio del activo.
+
+## Guías {#guides}
+
+- [Guía de costes e ingresos](../guides/cost-revenue/index.md){#ai-cost-cost-revenue-guide}

@@ -3,7 +3,7 @@ title: Parámetros
 keys: [ai_parameter, ai_parametervalue, ai_parametertogroup, ai_parametertocategory, ai_dropdownoption, ai_multiplevaluesparameter, ai_dynamicparameter, ai_unitofmeasure, parameters-panel]
 area: custom-parameters
 order: 10
-source-hash: e5319d97cb7e
+source-hash: 4281eb50b01b
 ---
 
 Los parámetros son sus propios campos: cualquier dato que quiera registrar sobre activos, empresas, ubicaciones o personas y para el
@@ -90,3 +90,7 @@ Mientras un parámetro obligatorio no tenga valor, el formulario del registro mu
 Para un parámetro dinámico, seleccione **Agregar lectura** e introduzca el valor y la fecha. El campo muestra la última lectura;
 **Mostrar detalles** muestra las lecturas como un gráfico de tendencia frente al **Objetivo**, con la suma, el promedio, el mínimo y
 el máximo. Estos totales se recalculan según una programación, así que una lectura nueva puede tardar un rato en llegar a ellos.
+
+## Guías {#guides}
+
+- [Guía de parámetros personalizados](../guides/custom-parameters/index.md){#ai-parameter-custom-parameters-guide}

@@ -47,7 +47,7 @@ persona.
 
 ![Un usuario: configuración de Asset Insider, equipos y roles de seguridad](img/user.png)
 
-También puede vincular muchas personas a la vez desde la lista **Gente**: vea
+También puede vincular muchas personas a la vez desde la lista **Personas**: vea
 [Vincular una persona a un usuario](../../topics/contact.md#user).
 
 ## Colocar el usuario en una unidad de negocio y en equipos {#business-unit}

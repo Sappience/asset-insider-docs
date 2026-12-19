@@ -3,7 +3,7 @@ title: Arrendamiento y alquiler
 keys: [ai_leaserent, ai_leaserentitem, ai_leaserentline, new_leaserent, ai_contract]
 area: purchase-orders
 order: 30
-source-hash: a789cbcf3a2c
+source-hash: f6e8dcada0d1
 ---
 
 Un arrendamiento/alquiler registra activos que usted arrienda o alquila a otra parte, o que alquila a un cliente, con el contrato
@@ -56,3 +56,8 @@ las líneas, el arrendamiento/alquiler se completa.
 
 Los pagos periódicos se registran como costes cada día hasta la fecha de fin del contrato; después, el contrato termina. Los
 activos no se devuelven solos al final: actualícelos con una transferencia o una acción rápida.
+
+## Guías {#guides}
+
+- [Guía de costes e ingresos](../guides/cost-revenue/index.md){#ai-leaserent-cost-revenue-guide}
+- [Guía de aprobaciones](../guides/approvals/index.md){#ai-leaserent-approvals-guide}

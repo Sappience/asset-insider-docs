@@ -146,3 +146,4 @@ completed, its failure reports are linked to the asset.
 ## Guides {#guides}
 
 - [Work orders guide](../guides/work-orders/index.md){#workorder-guide}
+- [Service requests guide](../guides/service-requests/index.md){#ai-workorder-service-requests-guide}

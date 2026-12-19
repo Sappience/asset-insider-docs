@@ -3,7 +3,7 @@ title: Ubicaciones
 keys: [ai_location]
 area: master-data
 order: 30
-source-hash: 2ff10dde0d1c
+source-hash: 355e80deaeba
 ---
 
 Una ubicación es un lugar donde se guardan activos y artículos: un emplazamiento, un edificio, un almacén, una sala. Abra las
@@ -49,3 +49,7 @@ mantenimiento. La ubicación y el activo quedan entonces vinculados uno a uno; d
 - **Personas**, **Políticas de aprobación** y **Órdenes de compra** enviadas aquí.
 - **Activos asociados** y **Elementos asociados** – lo que hay en la ubicación.
 - Pestañas **Parámetros**, **MPP**, **Garantía** y **Mapa**.
+
+## Guías {#guides}
+
+- [Guía de datos maestros](../guides/master-data/index.md){#ai-location-master-data-guide}

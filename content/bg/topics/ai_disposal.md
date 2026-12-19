@@ -3,7 +3,7 @@ title: Бракувания
 keys: [ai_disposal]
 area: disposals
 order: 10
-source-hash: d22e6b5c03dd
+source-hash: 895cb474f296
 ---
 
 Бракуването изважда актив от употреба – продаден, бракуван, върнат, загубен или заменен. Отворете бракуванията от
@@ -47,3 +47,8 @@ source-hash: d22e6b5c03dd
 
 Вместо това отметнете **Отменен**, за да спрете бракуването: активът отново е свободен. Разходите за бракуването се записват в
 раздела **Разходи**.
+
+## Ръководства {#guides}
+
+- [Ръководство за бракувания](../guides/disposals/index.md){#ai-disposal-disposals-guide}
+- [Ръководство за одобрения](../guides/approvals/index.md){#ai-disposal-approvals-guide}

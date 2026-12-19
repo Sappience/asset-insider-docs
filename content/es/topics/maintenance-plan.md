@@ -3,7 +3,7 @@ title: Planes de mantenimiento
 keys: [maintenance-plan, ai_maintenanceplanv2, ai_maintenanceplan, ai_maintenanceplanversion, ai_maintenanceplanevent, ai_trigger, ai_filtergroup, ai_filter, ai_action, ai_branch]
 area: maintenance-plans
 order: 20
-source-hash: 154c9113e03a
+source-hash: 11669f923d86
 ---
 
 ## General {#general}
@@ -403,3 +403,7 @@ Activos elegibles – en la pestaña Registros de un plan por evento activado: l
 - El recuento indica cuántos hay; la lista muestra los primeros 50 por nombre, una página cada vez. La búsqueda, los filtros de columna, Editar columnas y Editar filtros abarcan todos.
 - Excluir (menú ⋯ de la fila): pone el activo en la lista de exclusión del plan: el evento no lo registra y sale de esta lista. Quítelo de la lista de exclusión para que vuelva a ser elegible.
 - Haga doble clic en una fila para abrir el activo.
+
+## Guías {#guides}
+
+- [Guía de planes de mantenimiento](../guides/maintenance-plans/index.md){#maintenance-plan-maintenance-plans-guide}

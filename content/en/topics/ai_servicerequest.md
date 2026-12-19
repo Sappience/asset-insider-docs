@@ -55,3 +55,7 @@ Service categories and their sub-categories are set up in the maintenance settin
 **Service Sub-Categories**, and each sub-category lists the failure types that fit it. Requesters can only choose a sub-category
 of the chosen category, and a failure type of the chosen sub-category. See also
 [Failure types, causes and actions](ai_workordertype.md#failures).
+
+## Guides {#guides}
+
+- [Service requests guide](../guides/service-requests/index.md){#ai-servicerequest-service-requests-guide}

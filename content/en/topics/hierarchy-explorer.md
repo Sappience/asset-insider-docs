@@ -35,3 +35,8 @@ Select **Change parent…**, or drag a record onto another in the chart. You nee
 - Moving a business unit asks you to confirm.
 
 Records can't be created or deleted here.
+
+## Guides {#guides}
+
+- [Assets guide](../guides/assets/index.md){#hierarchy-explorer-assets-guide}
+- [Master data guide](../guides/master-data/index.md){#hierarchy-explorer-master-data-guide}

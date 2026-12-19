@@ -3,7 +3,7 @@ title: Сервизни поръчки
 keys: [ai_serviceorder, ai_serviceorderline]
 area: service-requests
 order: 20
-source-hash: 0ff6038b0202
+source-hash: a2fdceaa76f3
 ---
 
 Сервизната поръчка изпраща активи на доставчик на услуги за ремонт – в гаранция или извън нея – и записва какво се е върнало.
@@ -43,3 +43,8 @@ source-hash: 0ff6038b0202
 | **Заменено** | създава се нов актив с новия сериен номер и той поема гаранциите; старият актив получава *Замени* и за него се създава бракуване |
 
 Когато всеки ред е върнат, сервизната поръчка се завършва. Разходите за ремонта се записват в раздела **Разходи**.
+
+## Ръководства {#guides}
+
+- [Ръководство за гаранции](../guides/warranties/index.md){#ai-serviceorder-warranties-guide}
+- [Ръководство за заявки за услуга](../guides/service-requests/index.md){#ai-serviceorder-service-requests-guide}

@@ -3,7 +3,7 @@ title: Активи
 keys: [ai_asset, ai_assetevent, ai_attachedtool, ai_equipment, ai_image, ai_manageddevice, ai_document, ai_assetpin]
 area: assets
 order: 10
-source-hash: 98b78d4ed90f
+source-hash: da3ab7305c05
 ---
 
 Активът е всичко, което проследявате: машина, превозно средство, лаптоп, част от сграда. Отваряте активите от
@@ -90,3 +90,8 @@ source-hash: 98b78d4ed90f
 - **Бързо действие** – стартира [бързо действие](ai_quickaction.md) за този актив, с попълнено местоположение.
 - **Йерархия** – отваря актива в [Йерархии](hierarchy-explorer.md).
 - **Покажи галерия** – отваря снимките на актива.
+
+## Ръководства {#guides}
+
+- [Ръководство за активи](../guides/assets/index.md){#ai-asset-assets-guide}
+- [Ръководство за първи стъпки](../guides/getting-started/index.md){#ai-asset-getting-started-guide}

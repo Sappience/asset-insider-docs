@@ -44,3 +44,8 @@ Tick **Complete** and confirm. The asset is then:
 - for a sale, the sales amount is booked as revenue.
 
 Tick **Cancel** instead to stop the disposal: the asset is free again. Costs of the disposal go on the **Costs** tab.
+
+## Guides {#guides}
+
+- [Disposals guide](../guides/disposals/index.md){#ai-disposal-disposals-guide}
+- [Approvals guide](../guides/approvals/index.md){#ai-disposal-approvals-guide}

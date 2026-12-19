@@ -3,7 +3,7 @@ title: Órdenes de transferencia
 keys: [ai_transferorder, ai_transferorderline, new_transferorder]
 area: transfer-orders
 order: 10
-source-hash: c9fac432bd3f
+source-hash: 1c0262f298ae
 ---
 
 Una orden de transferencia envía activos y artículos de una ubicación a otra, con una aprobación opcional y pasos separados de envío
@@ -66,3 +66,8 @@ el activo vuelve a estar libre. Una vez empezado el envío, las líneas no se pu
 
 Si las ubicaciones de envío y de recepción pertenecen a unidades de negocio distintas, las personas de la unidad de negocio
 receptora pueden ver la orden.
+
+## Guías {#guides}
+
+- [Guía de órdenes de transferencia](../guides/transfer-orders/index.md){#ai-transferorder-transfer-orders-guide}
+- [Guía de aprobaciones](../guides/approvals/index.md){#ai-transferorder-approvals-guide}

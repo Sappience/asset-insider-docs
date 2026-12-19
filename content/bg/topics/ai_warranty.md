@@ -3,7 +3,7 @@ title: Гаранции
 keys: [ai_warranty, ai_warrantytoasset, ai_warrantytocompany, ai_warrantytolocation]
 area: warranties
 order: 10
-source-hash: 5fd1d8d8d298
+source-hash: 1a68e25b7f2a
 ---
 
 Гаранцията описва какво покрива доставчикът или производителят, за колко време и за кои активи и локации. Отваря се от
@@ -47,3 +47,7 @@ source-hash: 5fd1d8d8d298
 
 Когато гаранцията е изтекла и не искате да я виждате в активните списъци, изберете **Деактивиране**. Тя преминава в **Неактивни
 гаранции** и запазва историята си.
+
+## Ръководства {#guides}
+
+- [Ръководство за гаранции](../guides/warranties/index.md){#ai-warranty-warranties-guide}

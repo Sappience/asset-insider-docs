@@ -3,7 +3,7 @@ title: Заявки за услуга
 keys: [ai_servicerequest, ai_bpf_servicerequest, ai_servicecategory, ai_problemtype]
 area: service-requests
 order: 10
-source-hash: c78990029a87
+source-hash: 55fab13cb8c0
 ---
 
 Заявката за услуга съобщава за проблем или иска услуга – обикновено за актив. Екипът по поддръжка я оценява и я превръща в
@@ -56,3 +56,7 @@ source-hash: c78990029a87
 **Подкатегории на услуги**, а всяка подкатегория изброява подходящите за нея типове неизправности. Заявителите могат да изберат само
 подкатегория на избраната категория и тип неизправност на избраната подкатегория. Вижте също
 [Типове откази, причини и действия](ai_workordertype.md#failures).
+
+## Ръководства {#guides}
+
+- [Ръководство за заявки за услуга](../guides/service-requests/index.md){#ai-servicerequest-service-requests-guide}

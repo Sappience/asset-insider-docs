@@ -53,3 +53,8 @@ lease/rent is completed.
 
 The periodic payments are booked as costs every day until the contract's end date; then the contract ends. Assets are not
 returned automatically at the end – update them with a transfer or quick action.
+
+## Guides {#guides}
+
+- [Cost and revenue guide](../guides/cost-revenue/index.md){#ai-leaserent-cost-revenue-guide}
+- [Approvals guide](../guides/approvals/index.md){#ai-leaserent-approvals-guide}

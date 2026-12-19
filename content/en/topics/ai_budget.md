@@ -61,3 +61,7 @@ In the budget line lists and the budget catalog dashboards, select lines and the
 With nothing selected, **Unbudgeted Request** and **Unbudgeted Disposal** start a request or disposal outside the budget.
 
 When a budgeted asset request line is delivered, its budget line is completed.
+
+## Guides {#guides}
+
+- [Budgets guide](../guides/budgets/index.md){#ai-budget-budgets-guide}

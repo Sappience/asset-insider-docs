@@ -3,7 +3,7 @@ title: Matriz de criticidad
 keys: [criticality-matrix]
 area: criticality
 order: 30
-source-hash: 3f1196518885
+source-hash: cc2df33cafab
 ---
 
 ## La configuración {#setup}
@@ -179,3 +179,7 @@ Activar, Publicar borrador y Desactivar actualizan los activos en segundo plano.
 Tarda minutos para unos miles de activos y horas para cientos de miles.
 
 Mover una ubicación o categoría a otro padre también actualiza los activos que hay debajo. La pestaña Criticidad de un activo tiene Recalcular para un solo activo.
+
+## Guías {#guides}
+
+- [Guía de criticidad](../guides/criticality/index.md){#criticality-matrix-criticality-guide}

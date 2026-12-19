@@ -3,7 +3,7 @@ title: Solicitudes de activos
 keys: [ai_assetrequest, ai_assetrequestline, ai_bpf_assetrequest]
 area: asset-requests
 order: 10
-source-hash: ed409694e1f3
+source-hash: 8987cb31852f
 ---
 
 Una solicitud de activo pide activos nuevos o de reemplazo para una ubicación. Una vez aprobada, se cumple comprando activos nuevos
@@ -57,3 +57,8 @@ Para cada línea, una persona autorizada (Asset Manager, Supply Chain Manager, W
 
 Cada línea sigue a su transacción: *OC creada* → *Orden de compra recibida*, u *OT creada* → *OT recibida*. Cuando se han recibido
 todas las líneas, la solicitud se completa y se cierra.
+
+## Guías {#guides}
+
+- [Guía de solicitudes de activos](../guides/asset-requests/index.md){#ai-assetrequest-asset-requests-guide}
+- [Guía de aprobaciones](../guides/approvals/index.md){#ai-assetrequest-approvals-guide}

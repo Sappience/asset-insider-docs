@@ -3,7 +3,7 @@ title: Usuarios y acceso
 keys: [systemuser, businessunit, team, role, access-manager]
 area: people-access
 order: 10
-source-hash: a84bb875376c
+source-hash: d11997a43331
 ---
 
 Lo que cada usuario puede ver y hacer en Asset Insider depende de su **unidad de negocio** y de sus **roles de seguridad**. Gestione
@@ -81,3 +81,8 @@ Para cambiar el acceso:
 **Parcial** marca un rol que el usuario tiene en una unidad de negocio, pero no en todas sus unidades de negocio hijas: haga clic en
 él para completar lo que falta. **Exportar a CSV** guarda la vista actual como archivo CSV. Los roles que no son de Asset Insider se muestran en solo lectura con **Mostrar
 todos los roles**.
+
+## Guías {#guides}
+
+- [Guía de personas y acceso](../guides/people-access/index.md){#systemuser-people-access-guide}
+- [Guía de administración](../guides/administration/index.md){#systemuser-administration-guide}

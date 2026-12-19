@@ -3,7 +3,7 @@ title: Acciones rápidas
 keys: [ai_quickaction, ai_quickactionline]
 area: quick-actions
 order: 10
-source-hash: 2dbedf35f93f
+source-hash: 258d0aab8553
 ---
 
 Una acción rápida cambia una sola cosa en un activo o en muchos activos a la vez: la disponibilidad, el responsable o la condición,
@@ -37,3 +37,7 @@ orden de trabajo u otra transacción.
 
 Ponga el estado en **Cancelada** para cerrar la acción rápida sin cambiar nada. Una acción rápida completada o cancelada pasa a ser
 de solo lectura.
+
+## Guías {#guides}
+
+- [Guía de acciones rápidas](../guides/quick-actions/index.md){#ai-quickaction-quick-actions-guide}

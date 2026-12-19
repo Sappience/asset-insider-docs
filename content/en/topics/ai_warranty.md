@@ -46,3 +46,7 @@ The **Costs** tab lists the costs booked against the warranty, for example the p
 
 When a warranty has ended and you no longer want it in the active lists, select **Deactivate**. It moves to **Inactive Warranties**
 and keeps its history.
+
+## Guides {#guides}
+
+- [Warranties guide](../guides/warranties/index.md){#ai-warranty-warranties-guide}

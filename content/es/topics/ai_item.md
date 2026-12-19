@@ -3,7 +3,7 @@ title: Artículos
 keys: [ai_item]
 area: items
 order: 10
-source-hash: 14fc83c90baf
+source-hash: ed1b4a52abcb
 ---
 
 Los artículos son piezas de repuesto, consumibles y herramientas que se guardan en inventario. Ábralos desde
@@ -53,3 +53,7 @@ detrás.
 
 La lista **Transacciones** del artículo muestra todos sus movimientos: recepciones, traslados, consumos, recuentos y ajustes.
 Para ver adónde fue el inventario, abra los movimientos desde aquí. Vea [Movimientos de elementos](ai_itemmovement.md).
+
+## Guías {#guides}
+
+- [Guía de artículos](../guides/items/index.md){#ai-item-items-guide}

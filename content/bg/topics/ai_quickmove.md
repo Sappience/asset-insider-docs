@@ -3,7 +3,7 @@ title: Бързи премествания
 keys: [ai_quickmove, ai_quickmoveline]
 area: transfer-orders
 order: 20
-source-hash: 1ebd9c323fbc
+source-hash: fbe4ff40da4b
 ---
 
 Бързото преместване предава активи и артикули от едно лице на друго – и от едно местоположение на друго – с една стъпка, без
@@ -27,3 +27,7 @@ source-hash: 1ebd9c323fbc
 - **Отменен** – активите отново са свободни, а движенията на артикули се отменят.
 
 Завършеното или отмененото бързо преместване става само за четене.
+
+## Ръководства {#guides}
+
+- [Ръководство за бързи действия](../guides/quick-actions/index.md){#ai-quickmove-quick-actions-guide}

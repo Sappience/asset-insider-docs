@@ -3,7 +3,7 @@ title: Movimientos de elementos
 keys: [ai_itemmovement]
 area: items
 order: 20
-source-hash: 0b3da31f3ca0
+source-hash: 9d75f996e66b
 ---
 
 Un movimiento de elemento registra la entrada o salida de inventario de un [artículo](ai_item.md) en una ubicación. Ábralos desde
@@ -69,3 +69,8 @@ registra como un movimiento **Poner en inventario** o **Cancelación / Castigo c
 **Cancelar** quita un movimiento que aún no está completado. En una orden de trabajo, el propietario puede cancelar mientras la
 orden de trabajo está Creada, Planificada o Programada; un administrador del sistema, un Asset Insider Manager o un Maintenance
 Manager, hasta que se cierra.
+
+## Guías {#guides}
+
+- [Guía de artículos](../guides/items/index.md){#ai-itemmovement-items-guide}
+- [Guía de verificaciones de inventario](../guides/inventory-checks/index.md){#ai-itemmovement-inventory-checks-guide}

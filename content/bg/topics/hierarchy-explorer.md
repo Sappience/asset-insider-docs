@@ -3,7 +3,7 @@ title: Йерархии
 keys: [hierarchy-explorer, asset-hierarchy-explorer]
 area: assets
 order: 40
-source-hash: 676070b3eae4
+source-hash: 49067ffc6e3a
 ---
 
 Йерархиите показват запис с всичко над и под него като дърво или диаграма. Изберете **Йерархия** на актив, компания,
@@ -36,3 +36,8 @@ source-hash: 676070b3eae4
 - Преместването на бизнес единица иска потвърждение.
 
 Тук не можете да създавате или изтривате записи.
+
+## Ръководства {#guides}
+
+- [Ръководство за активи](../guides/assets/index.md){#hierarchy-explorer-assets-guide}
+- [Ръководство за основните данни](../guides/master-data/index.md){#hierarchy-explorer-master-data-guide}

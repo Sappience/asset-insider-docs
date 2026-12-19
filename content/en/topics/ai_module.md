@@ -44,3 +44,7 @@ Asset Insider support asks you to.
 **Flow Requests** are a technical queue: some pages hand longer work to a background flow through them. Each request shows its
 **Operation**, **Status** (*Pending*, *Running*, *Succeeded* or *Failed*) and any error. Finished requests are removed after a
 day.
+
+## Guides {#guides}
+
+- [Administration guide](../guides/administration/index.md){#ai-module-administration-guide}

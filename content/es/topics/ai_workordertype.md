@@ -3,7 +3,7 @@ title: Ajustes de mantenimiento
 keys: [ai_workordertype, ai_maintenancetype, ai_role, ai_failuretype, ai_failurecause, ai_failureaction, ai_resolution, ai_rootcause, ai_nonworkingday]
 area: maintenance
 order: 50
-source-hash: 24e78fd85008
+source-hash: afbf5c7b98e3
 ---
 
 Las listas entre las que eligen las órdenes de trabajo y los planes de mantenimiento. Un administrador las configura una vez, en
@@ -61,3 +61,7 @@ en la sección **Resolución** de la orden, el usuario elige cómo se resolvió 
 
 Cuando Asset Insider calcula una duración en días – de una orden de trabajo, una tarea o un pipeline – omite los fines de semana y
 los días de esta lista. Añada los festivos del año siguiente antes de que empiece.
+
+## Guías {#guides}
+
+- [Guía de órdenes de trabajo](../guides/work-orders/index.md){#ai-workordertype-work-orders-guide}

@@ -40,3 +40,7 @@ Select a pin to:
 - **Open** the asset or location;
 - **Create work order** for the asset, if you may create work orders;
 - get **Directions** to it.
+
+## Guides {#guides}
+
+- [Analysis guide](../guides/analysis/index.md){#asset-insider-map-analysis-guide}

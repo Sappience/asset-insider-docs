@@ -3,7 +3,7 @@ title: Поръчки за прехвърляне
 keys: [ai_transferorder, ai_transferorderline, new_transferorder]
 area: transfer-orders
 order: 10
-source-hash: c9fac432bd3f
+source-hash: 1c0262f298ae
 ---
 
 Поръчката за прехвърляне изпраща активи и артикули от едно местоположение до друго, с одобрение по желание и с отделни стъпки за
@@ -66,3 +66,8 @@ source-hash: c9fac432bd3f
 
 Ако изпращащото и получаващото местоположение принадлежат на различни бизнес единици, хората от получаващата бизнес единица могат
 да виждат поръчката.
+
+## Ръководства {#guides}
+
+- [Ръководство за поръчки за прехвърляне](../guides/transfer-orders/index.md){#ai-transferorder-transfer-orders-guide}
+- [Ръководство за одобрения](../guides/approvals/index.md){#ai-transferorder-approvals-guide}

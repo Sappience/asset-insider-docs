@@ -55,3 +55,8 @@ For each line, an authorised person (Asset Manager, Supply Chain Manager, Wareho
 
 Each line follows its transaction: *PO Created* → *PO Received*, or *TO Created* → *TO Received*. When all lines are received, the
 request is completed and closed.
+
+## Guides {#guides}
+
+- [Asset requests guide](../guides/asset-requests/index.md){#ai-assetrequest-asset-requests-guide}
+- [Approvals guide](../guides/approvals/index.md){#ai-assetrequest-approvals-guide}

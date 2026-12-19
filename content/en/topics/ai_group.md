@@ -48,3 +48,7 @@ A group photo is copied to the group's assets that have no photo of their own.
   with their default values. See [Parameters](ai_parameter.md#groups-categories).
 - **Criticality** – from the category (and the location).
 - **Maintenance plans** – plans set up for a group or category can apply to its new assets.
+
+## Guides {#guides}
+
+- [Master data guide](../guides/master-data/index.md){#ai-group-master-data-guide}

@@ -35,3 +35,7 @@ transaction.
 
 Set the status to **Canceled** to close the quick action without changing anything. A completed or canceled quick action becomes
 read-only.
+
+## Guides {#guides}
+
+- [Quick actions guide](../guides/quick-actions/index.md){#ai-quickaction-quick-actions-guide}

@@ -49,3 +49,7 @@ The reserved, blocked and transit quantities are recalculated when stock changes
 
 The **Transactions** list on the item shows all its item movements: receipts, transfers, consumptions, counts and adjustments.
 To see where stock went, open the movements from here. See [Item movements](ai_itemmovement.md).
+
+## Guides {#guides}
+
+- [Items guide](../guides/items/index.md){#ai-item-items-guide}

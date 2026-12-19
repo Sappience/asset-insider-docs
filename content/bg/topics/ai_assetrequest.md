@@ -3,7 +3,7 @@ title: Заявки за активи
 keys: [ai_assetrequest, ai_assetrequestline, ai_bpf_assetrequest]
 area: asset-requests
 order: 10
-source-hash: ed409694e1f3
+source-hash: 8987cb31852f
 ---
 
 Заявката за актив иска нови активи или активи за замяна за едно местоположение. След одобрение тя се изпълнява чрез покупка на
@@ -57,3 +57,8 @@ source-hash: ed409694e1f3
 
 Всеки ред следва своята транзакция: *Създадена поръчка за покупка* → *Получена поръчка* или *TO създадено* → *TO получено*. Когато
 всички редове са получени, заявката се завършва и затваря.
+
+## Ръководства {#guides}
+
+- [Ръководство за заявки за активи](../guides/asset-requests/index.md){#ai-assetrequest-asset-requests-guide}
+- [Ръководство за одобрения](../guides/approvals/index.md){#ai-assetrequest-approvals-guide}

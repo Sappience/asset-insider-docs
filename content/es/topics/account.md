@@ -3,7 +3,7 @@ title: Empresas
 keys: [account]
 area: master-data
 order: 20
-source-hash: 024f24d5a1b1
+source-hash: 671883828a10
 ---
 
 Las empresas son sus propias entidades jurídicas y las organizaciones con las que trabaja: proveedores, proveedores de servicios,
@@ -28,3 +28,7 @@ El **ID fiscal/IVA** debe ser único: dos empresas no pueden tener el mismo.
 
 **Empresa Matriz** crea un árbol de empresas; seleccione **Jerarquía** para verlo en el
 [Explorador de jerarquías](hierarchy-explorer.md).
+
+## Guías {#guides}
+
+- [Guía de datos maestros](../guides/master-data/index.md){#account-master-data-guide}

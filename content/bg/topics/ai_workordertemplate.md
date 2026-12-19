@@ -3,7 +3,7 @@ title: Шаблони за работни карти
 keys: [ai_workordertemplate, ai_tasktemplate, ai_assigneetemplate, ai_itemtemplate, ai_pipelinetemplate]
 area: maintenance
 order: 40
-source-hash: 78d4840ff874
+source-hash: 5e908b45bcf9
 ---
 
 Шаблонът описва една стандартна работа веднъж, така че всяка работна карта за нея започва еднакво: типът, хората, артикулите и
@@ -53,3 +53,8 @@ source-hash: 78d4840ff874
 
 Промененият шаблон важи за работните карти, които го изберат след това. В съществуваща работна карта повторният избор на шаблона
 заменя само задачите, назначените лица и артикулите, които още не са започнали.
+
+## Ръководства {#guides}
+
+- [Ръководство за работни карти](../guides/work-orders/index.md){#ai-workordertemplate-work-orders-guide}
+- [Ръководство за планове за поддръжка](../guides/maintenance-plans/index.md){#ai-workordertemplate-maintenance-plans-guide}

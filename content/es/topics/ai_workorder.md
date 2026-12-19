@@ -3,7 +3,7 @@ title: Órdenes de trabajo
 keys: [ai_workorder, ai_task, ai_assignee, ai_failurereport, ai_workorderline, ai_bpf_workorder, work-orders, ai-dialogs]
 area: maintenance
 order: 10
-source-hash: 4c83c6b0f171
+source-hash: 80f476341a47
 ---
 
 Una orden de trabajo registra un trabajo sobre un activo: qué, dónde, quién, para cuándo y con qué coste. Se abren desde
@@ -150,3 +150,4 @@ tipo, la causa y la acción encontrados; al completar la orden, sus informes de 
 ## Guías {#guides}
 
 - [Guía de órdenes de trabajo](../guides/work-orders/index.md){#workorder-guide}
+- [Guía de solicitudes de servicio](../guides/service-requests/index.md){#ai-workorder-service-requests-guide}

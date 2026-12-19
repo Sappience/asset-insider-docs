@@ -3,7 +3,7 @@ title: Módulos y ajustes
 keys: [ai_module, ai_setting, ai_licenseinformation, environmentvariabledefinition, environmentvariablevalue, ai_flowrequest]
 area: administration
 order: 10
-source-hash: 7c5307c73eca
+source-hash: 0d425674bd82
 ---
 
 Los administradores activan funciones e integraciones opcionales con **módulos**, en **Ajustes → Configuraciones de la aplicación →
@@ -46,3 +46,7 @@ trabajo, y los cuadros de diálogo. Cámbielas solo cuando se lo pida el soporte
 Las **Solicitudes de flujo** son una cola técnica: algunas páginas pasan a través de ellas los trabajos más largos a un flujo en
 segundo plano. Cada solicitud muestra su **Operación**, su **Estado** (*Pendiente*, *En ejecución*, *Correcto* o *Con errores*) y,
 si lo hay, el error. Las solicitudes terminadas se eliminan al cabo de un día.
+
+## Guías {#guides}
+
+- [Guía de administración](../guides/administration/index.md){#ai-module-administration-guide}

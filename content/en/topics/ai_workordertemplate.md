@@ -49,3 +49,8 @@ on a location: **Pipeline Template** (name), **Description**, **Pipeline Priorit
 
 A changed template applies to work orders that choose it afterwards. On an existing work order, choosing the template again
 replaces only the tasks, assignees and items that have not started yet.
+
+## Guides {#guides}
+
+- [Work orders guide](../guides/work-orders/index.md){#ai-workordertemplate-work-orders-guide}
+- [Maintenance plans guide](../guides/maintenance-plans/index.md){#ai-workordertemplate-maintenance-plans-guide}

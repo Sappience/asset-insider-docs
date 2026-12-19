@@ -3,7 +3,7 @@ title: Personas
 keys: [contact]
 area: master-data
 order: 40
-source-hash: 0308d834cb6f
+source-hash: 55af7699ae96
 ---
 
 Las personas son quienes trabajan con sus activos: responsables, técnicos, solicitantes, personas de contacto en los proveedores.
@@ -37,3 +37,8 @@ emparejan con los usuarios por su dirección de correo electrónico.
 - **Lista de equipos** – los activos y artículos entregados a la persona.
 - **Ubicaciones** – las ubicaciones a las que está vinculada la persona.
 - **Parámetros** – los valores de los [parámetros personalizados](ai_parameter.md) de la persona.
+
+## Guías {#guides}
+
+- [Guía de datos maestros](../guides/master-data/index.md){#contact-master-data-guide}
+- [Guía de personas y acceso](../guides/people-access/index.md){#contact-people-access-guide}

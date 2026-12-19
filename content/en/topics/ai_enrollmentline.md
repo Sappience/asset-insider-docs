@@ -60,3 +60,7 @@ A plan can have actions with different intervals, for example a monthly check an
 rule, a period that already has an action of a longer interval gets no action of a shorter one: in the month of the yearly service,
 the monthly check is left out, because the service includes it. **Overlapping Parent Line** shows the line an action overlaps, and
 **Parent Enrollment Line** the line a follow-up action came from.
+
+## Guides {#guides}
+
+- [Maintenance plans guide](../guides/maintenance-plans/index.md){#ai-enrollmentline-maintenance-plans-guide}

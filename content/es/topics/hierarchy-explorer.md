@@ -3,7 +3,7 @@ title: Explorador de jerarquías
 keys: [hierarchy-explorer, asset-hierarchy-explorer]
 area: assets
 order: 40
-source-hash: 676070b3eae4
+source-hash: 49067ffc6e3a
 ---
 
 El Explorador de jerarquías muestra un registro con todo lo que tiene por encima y por debajo, como árbol o como diagrama.
@@ -37,3 +37,8 @@ Seleccione **Cambiar padre…**, o arrastre un registro sobre otro en el diagram
 - Mover una unidad de negocio pide confirmación.
 
 Aquí no se pueden crear ni eliminar registros.
+
+## Guías {#guides}
+
+- [Guía de activos](../guides/assets/index.md){#hierarchy-explorer-assets-guide}
+- [Guía de datos maestros](../guides/master-data/index.md){#hierarchy-explorer-master-data-guide}

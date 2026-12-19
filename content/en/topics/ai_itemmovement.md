@@ -66,3 +66,8 @@ completed, the stock is released, and the difference between the counted and the
 
 **Cancel** removes a movement that is not completed yet. On a work order, the owner can cancel while the work order is
 Created, Planned or Scheduled; a System Administrator, Asset Insider Manager or Maintenance Manager until it is closed.
+
+## Guides {#guides}
+
+- [Items guide](../guides/items/index.md){#ai-itemmovement-items-guide}
+- [Inventory checks guide](../guides/inventory-checks/index.md){#ai-itemmovement-inventory-checks-guide}

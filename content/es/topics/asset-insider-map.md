@@ -3,7 +3,7 @@ title: Mapa
 keys: [asset-insider-map]
 area: assets
 order: 30
-source-hash: 24b359d7e272
+source-hash: d731e572cb21
 ---
 
 El mapa muestra sus activos y ubicaciones sobre un mapa. Ábralo desde **Resumen → Mapa**, o desde la pestaña **Mapa** de una
@@ -42,3 +42,7 @@ Seleccione un marcador para:
 - **Abrir** el activo o la ubicación;
 - **Crear orden de trabajo** para el activo, si puede crear órdenes de trabajo;
 - obtener **Cómo llegar** hasta él.
+
+## Guías {#guides}
+
+- [Guía de análisis](../guides/analysis/index.md){#asset-insider-map-analysis-guide}

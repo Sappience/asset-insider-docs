@@ -3,7 +3,7 @@ title: Настройки на поддръжката
 keys: [ai_workordertype, ai_maintenancetype, ai_role, ai_failuretype, ai_failurecause, ai_failureaction, ai_resolution, ai_rootcause, ai_nonworkingday]
 area: maintenance
 order: 50
-source-hash: 24e78fd85008
+source-hash: afbf5c7b98e3
 ---
 
 Списъците, от които избират работните карти и плановете за поддръжка. Администраторът ги настройва веднъж в **Настройки** и ги
@@ -61,3 +61,7 @@ source-hash: 24e78fd85008
 
 Когато Asset Insider изчислява продължителност в дни – на работна карта, задача или пайплайн – пропуска събота, неделя и дните от
 този списък. Добавете празниците за следващата година преди тя да започне.
+
+## Ръководства {#guides}
+
+- [Ръководство за работни карти](../guides/work-orders/index.md){#ai-workordertype-work-orders-guide}

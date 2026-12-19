@@ -3,7 +3,7 @@ title: Проверки на инвентара
 keys: [ai_inventorycheck, ai_inventoryline, ai_inventorycheckparametervalue, new_inventorycheck]
 area: inventory-checks
 order: 10
-source-hash: e1a4bb9d828c
+source-hash: 4dfadfcb915d
 ---
 
 Проверката на инвентара преброява активите и артикулите на едно местоположение, открива липсващото или неправилно поставеното и
@@ -56,3 +56,7 @@ source-hash: e1a4bb9d828c
   на основното му лице;
 - стойностите на параметрите и състоянията се записват в активите;
 - активите отново са свободни, а наличността на артикулите се отблокира.
+
+## Ръководства {#guides}
+
+- [Ръководство за проверки на инвентара](../guides/inventory-checks/index.md){#ai-inventorycheck-inventory-checks-guide}

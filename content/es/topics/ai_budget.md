@@ -3,7 +3,7 @@ title: Presupuestos
 keys: [ai_budget, ai_budgetline, ai_budgetunit]
 area: budgets
 order: 10
-source-hash: 4cad97737c9c
+source-hash: d7ac9bcb4e01
 ---
 
 Un presupuesto planifica los gastos e ingresos del año en activos (activos nuevos, reemplazos y enajenaciones) mes a mes, y compara
@@ -67,3 +67,7 @@ Sin nada seleccionado, **Solicitud no presupuestada** y **Baja no presupuestada*
 presupuesto.
 
 Cuando se entrega una línea de solicitud de activo presupuestada, su línea presupuestaria se completa.
+
+## Guías {#guides}
+
+- [Guía de presupuestos](../guides/budgets/index.md){#ai-budget-budgets-guide}

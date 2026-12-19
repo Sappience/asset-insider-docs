@@ -35,3 +35,8 @@ users by their email address.
 - **Equipment List** – assets and items handed to the person.
 - **Locations** – the locations the person is linked to.
 - **Parameters** – the person's [custom parameter](ai_parameter.md) values.
+
+## Guides {#guides}
+
+- [Master data guide](../guides/master-data/index.md){#contact-master-data-guide}
+- [People and access guide](../guides/people-access/index.md){#contact-people-access-guide}

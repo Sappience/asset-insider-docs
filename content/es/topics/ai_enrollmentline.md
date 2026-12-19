@@ -3,7 +3,7 @@ title: Inscripciones
 keys: [ai_enrollmentline, ai_enrollment, ai_enrollmentitem]
 area: maintenance-plans
 order: 45
-source-hash: 1ca432ee389d
+source-hash: 4145339a7bf4
 ---
 
 **Inscripciones** muestra cada acción de mantenimiento planificada de cada activo y ubicación inscritos en un plan de mantenimiento,
@@ -62,3 +62,7 @@ Un plan puede tener acciones con intervalos distintos, por ejemplo una revisión
 regla de solapamiento, un período que ya tiene una acción de intervalo más largo no recibe una de intervalo más corto: en el mes del
 servicio anual se omite la revisión mensual, porque el servicio la incluye. **Línea principal solapada** muestra la línea con la que
 se solapa la acción, y **Línea de registro principal** la línea de la que vino una acción de seguimiento.
+
+## Guías {#guides}
+
+- [Guía de planes de mantenimiento](../guides/maintenance-plans/index.md){#ai-enrollmentline-maintenance-plans-guide}

@@ -402,3 +402,7 @@ Eligible assets – on the Enrollments tab of an Activated event plan: the activ
 - The count says how many there are; the list shows the first 50 by name, a page at a time. Search, the column filters, Edit columns and Edit filters cover all of them.
 - Exclude (the row's ⋯ menu): puts the asset on the plan's exclusion list – the event doesn't enroll it, and it leaves this list. Remove it from the exclusion list to make it eligible again.
 - Double-click a row to open the asset.
+
+## Guides {#guides}
+
+- [Maintenance plans guide](../guides/maintenance-plans/index.md){#maintenance-plan-maintenance-plans-guide}

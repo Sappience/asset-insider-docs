@@ -3,7 +3,7 @@ title: Работни карти
 keys: [ai_workorder, ai_task, ai_assignee, ai_failurereport, ai_workorderline, ai_bpf_workorder, work-orders, ai-dialogs]
 area: maintenance
 order: 10
-source-hash: 4c83c6b0f171
+source-hash: 80f476341a47
 ---
 
 Работната карта описва работа по актив: какво, къде, от кого, до кога и на каква цена. Отваря се от **Поддръжка → Работни карти**.
@@ -149,3 +149,4 @@ Manager или Maintenance Manager – по всяко време преди з�
 ## Ръководства {#guides}
 
 - [Ръководство за работни карти](../guides/work-orders/index.md){#workorder-guide}
+- [Ръководство за заявки за услуга](../guides/service-requests/index.md){#ai-workorder-service-requests-guide}

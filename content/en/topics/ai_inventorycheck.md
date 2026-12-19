@@ -53,3 +53,7 @@ Complete the last stage. You are warned if lines have no status; they count as *
   contact;
 - the parameter values and conditions are written to the assets;
 - the assets are free again and the item stock is unblocked.
+
+## Guides {#guides}
+
+- [Inventory checks guide](../guides/inventory-checks/index.md){#ai-inventorycheck-inventory-checks-guide}

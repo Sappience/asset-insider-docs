@@ -3,7 +3,7 @@ title: Enajenaciones
 keys: [ai_disposal]
 area: disposals
 order: 10
-source-hash: d22e6b5c03dd
+source-hash: 895cb474f296
 ---
 
 Una enajenación retira un activo del uso: vendido, desechado, devuelto, perdido o reemplazado. Abra las enajenaciones desde
@@ -48,3 +48,8 @@ Marque **Completado** y confirme. Entonces el activo:
 
 Marque **Cancelada** en su lugar para detener la enajenación: el activo vuelve a estar libre. Los costes de la enajenación van en
 la pestaña **Costes**.
+
+## Guías {#guides}
+
+- [Guía de enajenaciones](../guides/disposals/index.md){#ai-disposal-disposals-guide}
+- [Guía de aprobaciones](../guides/approvals/index.md){#ai-disposal-approvals-guide}

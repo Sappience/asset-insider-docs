@@ -88,3 +88,8 @@ disposal, with the value before and after and the order that made it. See [Timel
 - **Quick Action** – starts a [quick action](ai_quickaction.md) for this asset, with its location filled in.
 - **Hierarchy** – opens the asset in the [Hierarchy Explorer](hierarchy-explorer.md).
 - **Show Gallery** – opens the asset's images.
+
+## Guides {#guides}
+
+- [Assets guide](../guides/assets/index.md){#ai-asset-assets-guide}
+- [Getting started guide](../guides/getting-started/index.md){#ai-asset-getting-started-guide}

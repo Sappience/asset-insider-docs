@@ -3,7 +3,7 @@ title: Бързи действия
 keys: [ai_quickaction, ai_quickactionline]
 area: quick-actions
 order: 10
-source-hash: 2dbedf35f93f
+source-hash: 258d0aab8553
 ---
 
 Бързото действие променя едно нещо на един актив или на много активи наведнъж: наличността, отговорника или състоянието, или
@@ -37,3 +37,7 @@ source-hash: 2dbedf35f93f
 
 Задайте статуса на **Отменен**, за да затворите бързото действие, без да променяте нищо. Завършеното или отмененото бързо действие
 става само за четене.
+
+## Ръководства {#guides}
+
+- [Ръководство за бързи действия](../guides/quick-actions/index.md){#ai-quickaction-quick-actions-guide}

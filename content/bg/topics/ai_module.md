@@ -3,7 +3,7 @@ title: Модули и настройки
 keys: [ai_module, ai_setting, ai_licenseinformation, environmentvariabledefinition, environmentvariablevalue, ai_flowrequest]
 area: administration
 order: 10
-source-hash: 7c5307c73eca
+source-hash: 0d425674bd82
 ---
 
 Администраторите включват допълнителни функции и интеграции чрез **модули**, в
@@ -46,3 +46,7 @@ Asset Insider пази един запис **Лицензионна информ
 **Заявки за поток** са техническа опашка: някои страници предават по-дълга работа на фонов поток чрез тях. Всяка заявка показва
 своята **Операция**, **Статус** (*Изчакващо*, *Изпълнява се*, *Успешно* или *Неуспешно*) и евентуална грешка. Завършените
 заявки се премахват след един ден.
+
+## Ръководства {#guides}
+
+- [Ръководство за администриране](../guides/administration/index.md){#ai-module-administration-guide}

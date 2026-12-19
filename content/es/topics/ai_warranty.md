@@ -3,7 +3,7 @@ title: Garantías
 keys: [ai_warranty, ai_warrantytoasset, ai_warrantytocompany, ai_warrantytolocation]
 area: warranties
 order: 10
-source-hash: 5fd1d8d8d298
+source-hash: 1a68e25b7f2a
 ---
 
 Una garantía registra qué cubre un proveedor o fabricante, durante cuánto tiempo y para qué activos y ubicaciones. Se abren desde
@@ -47,3 +47,7 @@ La pestaña **Costes** muestra los costes registrados contra la garantía, por e
 
 Cuando una garantía ha terminado y ya no quiere verla en las listas activas, seleccione **Desactivar**. Pasa a **Garantías
 inactivas** y conserva su historial.
+
+## Guías {#guides}
+
+- [Guía de garantías](../guides/warranties/index.md){#ai-warranty-warranties-guide}

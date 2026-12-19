@@ -3,7 +3,7 @@ title: Administración de la ayuda
 keys: [help-admin]
 area: administration
 order: 20
-source-hash: 325a38874803
+source-hash: c5461c701f32
 ---
 
 En la página **Administración de la ayuda**, los administradores adaptan la ayuda de Asset Insider a su organización: añaden sus propios vínculos y textos, cambian u ocultan temas de Asset Insider y comprueban que la ayuda sigue siendo correcta después de una actualización. Todos en la organización ven el resultado en el panel de Ayuda y en el Centro de ayuda.
@@ -63,3 +63,7 @@ La pestaña **Advertencias** muestra lo que hay que revisar, sobre todo después
 - **Tabla sin tema** – una tabla del mapa del sitio no tiene tema de ayuda.
 - **Falta la traducción** – un tema o vínculo solo existe en inglés.
 - **Campo sin ayuda** – una columna de un formulario no tiene descripción, así que su campo no muestra ayuda.
+
+## Guías {#guides}
+
+- [Guía de administración](../guides/administration/index.md){#help-admin-administration-guide}

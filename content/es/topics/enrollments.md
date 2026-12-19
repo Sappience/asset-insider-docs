@@ -3,7 +3,7 @@ title: Programa de MPP
 keys: [enrollments, ai_systemlog]
 area: maintenance-plans
 order: 40
-source-hash: 103ba73b5ff9
+source-hash: f894ea320555
 ---
 
 ## Esta página {#page}
@@ -312,3 +312,7 @@ Mide la finalización, no la puntualidad; si el trabajo fue a tiempo lo indica e
 Qué significa: inscripciones que el motor de planes no pudo completar – esos registros no reciben mantenimiento de esos planes.
 
 Cómo se cuenta: las inscripciones con estado Fallida. Abra una inscripción para ver el motivo; Reinscribir lo intenta de nuevo.
+
+## Guías {#guides}
+
+- [Guía de planes de mantenimiento](../guides/maintenance-plans/index.md){#enrollments-maintenance-plans-guide}

@@ -3,7 +3,7 @@ title: Órdenes de compra
 keys: [ai_purchaseorder, ai_purchaseorderitem, ai_purchaseorderline, new_purchaseorder]
 area: purchase-orders
 order: 10
-source-hash: 3eaafe79396e
+source-hash: 92a07d2e98eb
 ---
 
 Una orden de compra compra activos y artículos a un proveedor y los entrega en una ubicación. Abra las órdenes de compra desde
@@ -65,3 +65,8 @@ Abra el movimiento de elementos, introduzca la **Cantidad a recibir** y seleccio
 
 Cuando se han recibido todos los activos y artículos, la orden de compra queda marcada como recibida por completo y
 **Entregado**, y se rellena su fecha de entrega. Si procedía de una solicitud de activo, las líneas de la solicitud se completan.
+
+## Guías {#guides}
+
+- [Guía de órdenes de compra](../guides/purchase-orders/index.md){#ai-purchaseorder-purchase-orders-guide}
+- [Guía de aprobaciones](../guides/approvals/index.md){#ai-purchaseorder-approvals-guide}

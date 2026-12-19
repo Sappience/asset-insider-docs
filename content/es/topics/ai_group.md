@@ -3,7 +3,7 @@ title: Categorías y grupos
 keys: [ai_group, ai_category]
 area: master-data
 order: 10
-source-hash: 838bd2cc40d4
+source-hash: 9d4921b65f5b
 ---
 
 Las categorías y los grupos clasifican lo que usted gestiona. Una **categoría** es una clase amplia (por ejemplo, *Vehículos*); un
@@ -50,3 +50,7 @@ La foto de un grupo se copia a los activos del grupo que no tienen foto propia.
   categoría, con sus valores predeterminados. Vea [Parámetros](ai_parameter.md#groups-categories).
 - **Criticidad** – de la categoría (y de la ubicación).
 - **Planes de mantenimiento** – los planes configurados para un grupo o una categoría pueden aplicarse a sus activos nuevos.
+
+## Guías {#guides}
+
+- [Guía de datos maestros](../guides/master-data/index.md){#ai-group-master-data-guide}

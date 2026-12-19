@@ -3,7 +3,7 @@ title: Планове за поддръжка
 keys: [maintenance-plan, ai_maintenanceplanv2, ai_maintenanceplan, ai_maintenanceplanversion, ai_maintenanceplanevent, ai_trigger, ai_filtergroup, ai_filter, ai_action, ai_branch]
 area: maintenance-plans
 order: 20
-source-hash: 154c9113e03a
+source-hash: 11669f923d86
 ---
 
 ## Общи {#general}
@@ -403,3 +403,7 @@ The lines of an enrollment are the object's own planned actions, made from the p
 - Броят показва колко са; списъкът показва първите 50 по име, страница по страница. Търсенето, филтрите на колоните, „Редактиране на колони“ и „Редактиране на филтри“ обхващат всички.
 - Изключи (менюто ⋯ на реда): поставя актива в списъка с изключения на плана – събитието не го регистрира и той излиза от този списък. Премахнете го от списъка с изключения, за да стане отново допустим.
 - Двоен клик върху ред отваря актива.
+
+## Ръководства {#guides}
+
+- [Ръководство за планове за поддръжка](../guides/maintenance-plans/index.md){#maintenance-plan-maintenance-plans-guide}

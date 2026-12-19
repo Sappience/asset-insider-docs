@@ -62,3 +62,7 @@ The **Warnings** tab lists what needs a look, most often after an upgrade:
 - **Table without a topic** – a table in the site map has no help topic.
 - **Missing translation** – a topic or link exists only in English.
 - **Field without help** – a column on a form has no description, so its field shows no help.
+
+## Guides {#guides}
+
+- [Administration guide](../guides/administration/index.md){#help-admin-administration-guide}

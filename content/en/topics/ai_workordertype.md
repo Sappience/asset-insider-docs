@@ -60,3 +60,7 @@ Specific*) and **Date**.
 
 When Asset Insider works out a duration in days – of a work order, a task or a pipeline – it skips weekends and the days in this list.
 Add next year's holidays before the year starts.
+
+## Guides {#guides}
+
+- [Work orders guide](../guides/work-orders/index.md){#ai-workordertype-work-orders-guide}

@@ -3,7 +3,7 @@ title: Параметри
 keys: [ai_parameter, ai_parametervalue, ai_parametertogroup, ai_parametertocategory, ai_dropdownoption, ai_multiplevaluesparameter, ai_dynamicparameter, ai_unitofmeasure, parameters-panel]
 area: custom-parameters
 order: 10
-source-hash: e5319d97cb7e
+source-hash: 4281eb50b01b
 ---
 
 Параметрите са ваши собствени полета: всичко, което искате да записвате за активи, компании, местоположения или хора и за което
@@ -88,3 +88,7 @@ source-hash: e5319d97cb7e
 За динамичен параметър изберете **Добави отчитане** и въведете стойността и датата. Полето показва последното отчитане;
 **Покажи подробности** показва отчитанията като графика на тенденцията спрямо **Цел**, със сумата, средната, минималната и
 максималната стойност. Тези суми се преизчисляват по график, затова новото отчитане може да стигне до тях след известно време.
+
+## Ръководства {#guides}
+
+- [Ръководство за потребителски параметри](../guides/custom-parameters/index.md){#ai-parameter-custom-parameters-guide}

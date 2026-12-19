@@ -3,7 +3,7 @@ title: Лизинг и наем
 keys: [ai_leaserent, ai_leaserentitem, ai_leaserentline, new_leaserent, ai_contract]
 area: purchase-orders
 order: 30
-source-hash: a789cbcf3a2c
+source-hash: f6e8dcada0d1
 ---
 
 Лизингът/наемът записва активи, които вземате на лизинг или под наем от някого или отдавате под наем на клиент, заедно с договора
@@ -56,3 +56,8 @@ source-hash: a789cbcf3a2c
 
 Периодичните плащания се записват като разходи всеки ден до крайната дата на договора; тогава договорът приключва. Активите не се
 връщат автоматично в края – обновете ги с прехвърляне или бързо действие.
+
+## Ръководства {#guides}
+
+- [Ръководство за разходи и приходи](../guides/cost-revenue/index.md){#ai-leaserent-cost-revenue-guide}
+- [Ръководство за одобрения](../guides/approvals/index.md){#ai-leaserent-approvals-guide}

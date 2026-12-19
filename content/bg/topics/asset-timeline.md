@@ -3,7 +3,7 @@ title: Хронология
 keys: [asset-timeline]
 area: assets
 order: 20
-source-hash: 8bd8a046896e
+source-hash: fc3ab61ce704
 ---
 
 Хронологията показва историята на активите като списък от събития, най-новите първи. Отворете я от
@@ -34,3 +34,8 @@ source-hash: 8bd8a046896e
 
 Групирайте списъка по ден, седмица, месец или година. **Умно групиране** събира заедно събитията от една и съща поръчка,
 направени в рамките на 10 минути едно от друго.
+
+## Ръководства {#guides}
+
+- [Ръководство за активи](../guides/assets/index.md){#asset-timeline-assets-guide}
+- [Ръководство за анализ](../guides/analysis/index.md){#asset-timeline-analysis-guide}

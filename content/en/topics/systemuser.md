@@ -76,3 +76,8 @@ To change access:
 
 **Partial** marks a role held in a business unit but not in all its child business units: click it to fill the gaps. **Export to
 CSV** saves the current view as a CSV file. Roles other than the Asset Insider roles are shown read-only under **Show all roles**.
+
+## Guides {#guides}
+
+- [People and access guide](../guides/people-access/index.md){#systemuser-people-access-guide}
+- [Administration guide](../guides/administration/index.md){#systemuser-administration-guide}

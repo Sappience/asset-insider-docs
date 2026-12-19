@@ -3,7 +3,7 @@ title: Движения на артикули
 keys: [ai_itemmovement]
 area: items
 order: 20
-source-hash: 0b3da31f3ca0
+source-hash: 9d75f996e66b
 ---
 
 Движението на артикул записва наличност, която влиза в или излиза от [артикул](ai_item.md) на местоположение. Отворете ги от
@@ -69,3 +69,8 @@ source-hash: 0b3da31f3ca0
 **Отмяна** премахва движение, което още не е завършено. При работна карта собственикът може да отмени, докато работната карта е в статус
 Създадено, Планирано или Насрочено; системен администратор, Asset Insider Manager или Maintenance Manager – докато не бъде
 затворена.
+
+## Ръководства {#guides}
+
+- [Ръководство за артикули](../guides/items/index.md){#ai-itemmovement-items-guide}
+- [Ръководство за проверки на инвентара](../guides/inventory-checks/index.md){#ai-itemmovement-inventory-checks-guide}

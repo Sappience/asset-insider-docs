@@ -3,7 +3,7 @@ title: Solicitudes de servicio
 keys: [ai_servicerequest, ai_bpf_servicerequest, ai_servicecategory, ai_problemtype]
 area: service-requests
 order: 10
-source-hash: c78990029a87
+source-hash: 55fab13cb8c0
 ---
 
 Una solicitud de servicio informa de un problema o pide un servicio, normalmente para un activo. El equipo de mantenimiento la
@@ -57,3 +57,7 @@ Las categorías de servicio y sus subcategorías se configuran en los ajustes de
 sus **Subcategorías de servicios**, y cada subcategoría lista los tipos de falla que le corresponden. Quien hace la solicitud solo
 puede elegir una subcategoría de la categoría elegida y un tipo de falla de la subcategoría elegida. Vea también
 [Tipos, causas y acciones de fallo](ai_workordertype.md#failures).
+
+## Guías {#guides}
+
+- [Guía de solicitudes de servicio](../guides/service-requests/index.md){#ai-servicerequest-service-requests-guide}

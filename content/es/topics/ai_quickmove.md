@@ -3,7 +3,7 @@ title: Transferencias rápidas
 keys: [ai_quickmove, ai_quickmoveline]
 area: transfer-orders
 order: 20
-source-hash: 1ebd9c323fbc
+source-hash: fbe4ff40da4b
 ---
 
 Una transferencia rápida pasa activos y artículos de una persona a otra, y de una ubicación a otra, en un solo paso, sin
@@ -28,3 +28,7 @@ Ponga **Estado del movimiento rápido** en:
 - **Cancelada** – los activos vuelven a estar libres y los movimientos de elementos se cancelan.
 
 Una transferencia rápida completada o cancelada pasa a ser de solo lectura.
+
+## Guías {#guides}
+
+- [Guía de acciones rápidas](../guides/quick-actions/index.md){#ai-quickmove-quick-actions-guide}

@@ -311,3 +311,7 @@ This counts completion, not timeliness; whether the work was on time is the Comp
 What it means: enrollments the plan engine could not complete – the records are not maintained by those plans.
 
 How it is counted: enrollments with the status Failed. Open an enrollment to see the reason; Re-enroll tries again.
+
+## Guides {#guides}
+
+- [Maintenance plans guide](../guides/maintenance-plans/index.md){#enrollments-maintenance-plans-guide}

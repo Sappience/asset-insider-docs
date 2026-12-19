@@ -3,7 +3,7 @@ title: Verificaciones de inventario
 keys: [ai_inventorycheck, ai_inventoryline, ai_inventorycheckparametervalue, new_inventorycheck]
 area: inventory-checks
 order: 10
-source-hash: e1a4bb9d828c
+source-hash: 4dfadfcb915d
 ---
 
 Una verificación de inventario cuenta los activos y artículos de una ubicación, encuentra lo que falta o está mal ubicado y, de
@@ -55,3 +55,7 @@ Complete la última etapa. Se le avisa si hay líneas sin estado; cuentan como *
   principal;
 - los valores de los parámetros y las condiciones se escriben en los activos;
 - los activos vuelven a estar libres y el inventario de los artículos se desbloquea.
+
+## Guías {#guides}
+
+- [Guía de verificaciones de inventario](../guides/inventory-checks/index.md){#ai-inventorycheck-inventory-checks-guide}

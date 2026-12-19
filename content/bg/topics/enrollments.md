@@ -3,7 +3,7 @@ title: График ППР
 keys: [enrollments, ai_systemlog]
 area: maintenance-plans
 order: 40
-source-hash: 103ba73b5ff9
+source-hash: f894ea320555
 ---
 
 ## Тази страница {#page}
@@ -312,3 +312,7 @@ source-hash: 103ba73b5ff9
 Какво означава: записвания, които механизмът на плановете не е успял да завърши – тези записи не се поддържат от съответните планове.
 
 Как се брои: записванията със статус Неуспешно. Отворете записване, за да видите причината; Повторно записване опитва отново.
+
+## Ръководства {#guides}
+
+- [Ръководство за планове за поддръжка](../guides/maintenance-plans/index.md){#enrollments-maintenance-plans-guide}

@@ -3,7 +3,7 @@ title: Plantillas de órdenes de trabajo
 keys: [ai_workordertemplate, ai_tasktemplate, ai_assigneetemplate, ai_itemtemplate, ai_pipelinetemplate]
 area: maintenance
 order: 40
-source-hash: 78d4840ff874
+source-hash: 5e908b45bcf9
 ---
 
 Una plantilla describe un trabajo estándar una sola vez, para que cada orden de trabajo de ese trabajo empiece igual: el tipo, las
@@ -52,3 +52,8 @@ esperada**.
 
 Una plantilla cambiada se aplica a las órdenes que la elijan después. En una orden existente, volver a elegir la plantilla sustituye
 solo las tareas, asignados y artículos que aún no han empezado.
+
+## Guías {#guides}
+
+- [Guía de órdenes de trabajo](../guides/work-orders/index.md){#ai-workordertemplate-work-orders-guide}
+- [Guía de planes de mantenimiento](../guides/maintenance-plans/index.md){#ai-workordertemplate-maintenance-plans-guide}

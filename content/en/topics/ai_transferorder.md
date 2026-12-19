@@ -63,3 +63,8 @@ is free again. After shipping has started, lines can't be canceled.
 
 If the shipping and receiving locations belong to different business units, the people of the receiving business unit can see
 the order.
+
+## Guides {#guides}
+
+- [Transfer orders guide](../guides/transfer-orders/index.md){#ai-transferorder-transfer-orders-guide}
+- [Approvals guide](../guides/approvals/index.md){#ai-transferorder-approvals-guide}
