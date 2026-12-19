@@ -3,7 +3,7 @@ title: Órdenes de compra
 keys: [ai_purchaseorder, ai_purchaseorderitem, ai_purchaseorderline, new_purchaseorder]
 area: purchase-orders
 order: 10
-source-hash: 92a07d2e98eb
+source-hash: fc88f324b4e4
 ---
 
 Una orden de compra compra activos y artículos a un proveedor y los entrega en una ubicación. Abra las órdenes de compra desde
@@ -13,7 +13,8 @@ mismas.
 ## Crear una orden de compra {#create}
 
 1. Abra **Órdenes de compra** y seleccione **Nuevo**.
-2. Rellene **Proveedor**, **Enviar a la ubicación** y **Esperado el**; si quiere, también **Modo de envío** y los datos de la factura.
+2. Rellene **Proveedor**, **Enviar a la ubicación** y **Esperado el**; si quiere, también **Modo de envío** y los
+   datos de la factura, solo como referencia: los activos recibidos toman los datos de la factura de su línea de la orden.
 3. Seleccione **Guardar**.
 4. Añada lo que compra:
    - **Activos** – un grupo de tipo *Activos*, la cantidad y el precio unitario;

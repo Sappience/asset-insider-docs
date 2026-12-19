@@ -11,7 +11,8 @@ A purchase order buys assets and items from a vendor and delivers them to a loca
 ## Create a purchase order {#create}
 
 1. Open **Purchase Orders** and select **New**.
-2. Fill in **Vendor**, **Ship to Location** and **Expected On**; optionally **Shipping Method** and the invoice details.
+2. Fill in **Vendor**, **Ship to Location** and **Expected On**; optionally **Shipping Method** and the invoice details,
+   for reference only: received assets take the invoice details from their order line.
 3. Select **Save**.
 4. Add what you buy:
    - **Assets** – a group of type *Assets*, the quantity and the unit price;

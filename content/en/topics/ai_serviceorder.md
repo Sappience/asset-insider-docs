@@ -16,7 +16,8 @@ A service order sends assets to a service provider for repair – under warranty
    - **Service Provider** – the company that repairs them;
    - **Repair Location** – where they are repaired; the same as Location From for a repair on site;
    - optionally **Transport Company** and **Expected Return Date**.
-3. Select **Save**. These fields can't be changed afterwards.
+3. Select **Save**. **Service Order Type**, **Location From**, **Service Provider** and **Repair Location** can't be changed
+   afterwards.
 4. Add the assets as lines. Each asset is reserved for the service order.
 
 ## Send {#send}

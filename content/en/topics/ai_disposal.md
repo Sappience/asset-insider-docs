@@ -12,10 +12,11 @@ A disposal takes an asset out of use – sold, scrapped, returned, lost or repla
 
 **Disposal Origin** shows how a disposal was created:
 
-- **Manually** – created by hand, from a budget line, or from an [asset request](ai_assetrequest.md) that replaces an asset;
+- **Manually** – created by hand or from a budget line;
 - **Proposal** – proposed every day for free assets that reached their planned life (**Planned disposal** is ticked);
-- **Automatically** – when an asset's condition becomes *Non-repairable*, or its availability becomes *Lost*, *Sold* or
-  *Replace* (for example after a replacement in a [service order](ai_serviceorder.md)).
+- **Automatically** – from an [asset request](ai_assetrequest.md) that replaces an asset, or when an asset's condition becomes
+  *Non-repairable*, or its availability becomes *Lost*, *Sold* or *Replace* (for example after a replacement in a
+  [service order](ai_serviceorder.md)).
 
 The asset is reserved for the disposal as soon as it is created.
 

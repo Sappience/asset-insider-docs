@@ -3,7 +3,7 @@ title: Enajenaciones
 keys: [ai_disposal]
 area: disposals
 order: 10
-source-hash: 895cb474f296
+source-hash: 1ae0beed4a3d
 ---
 
 Una enajenación retira un activo del uso: vendido, desechado, devuelto, perdido o reemplazado. Abra las enajenaciones desde
@@ -13,12 +13,12 @@ Una enajenación retira un activo del uso: vendido, desechado, devuelto, perdido
 
 **Origen de la baja** muestra cómo se creó una enajenación:
 
-- **Manualmente** – creada a mano, desde una línea presupuestaria o desde una [solicitud de activo](ai_assetrequest.md) que
-  reemplaza un activo;
+- **Manualmente** – creada a mano o desde una línea presupuestaria;
 - **Propuesta** – propuesta cada día para los activos libres que han llegado al final de su vida prevista (**Baja planificada**
   está marcada);
-- **Automáticamente** – cuando la condición de un activo pasa a *No reparable*, o su disponibilidad pasa a *Perdido*, *Vendido* o
-  *Reemplazar* (por ejemplo, tras un reemplazo en una [orden de servicio](ai_serviceorder.md)).
+- **Automáticamente** – desde una [solicitud de activo](ai_assetrequest.md) que reemplaza un activo, o cuando la condición de un
+  activo pasa a *No reparable*, o su disponibilidad pasa a *Perdido*, *Vendido* o *Reemplazar* (por ejemplo, tras un reemplazo
+  en una [orden de servicio](ai_serviceorder.md)).
 
 El activo queda reservado para la enajenación en cuanto esta se crea.
 

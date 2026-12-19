@@ -36,7 +36,7 @@ The line form is mostly read-only – the plan engine fills it in.
   takes over) or *No Action*; and **Action Origin** – how the action was set: *By Template*, *Copy Default Action*, *Copy Last
   Action* or *Manually Added*.
 - **Outcome** – the **Action Status**, the **Generated Outcome** (the work order or pipeline created), the **Expected End Date** and
-  your **Notes**. **Outcome Execution Date** may be changed to move the date the outcome is created.
+  your **Notes**. **Outcome Execution Date** is calculated from the action date and its offset: to move it, change the offset.
 
 ## Action statuses {#statuses}
 
@@ -58,8 +58,8 @@ PPM Schedule figures.
 
 A plan can have actions with different intervals, for example a monthly check and a yearly service. When the plan uses the overlap
 rule, a period that already has an action of a longer interval gets no action of a shorter one: in the month of the yearly service,
-the monthly check is left out, because the service includes it. **Overlapping Parent Line** shows the line an action overlaps, and
-**Parent Enrollment Line** the line a follow-up action came from.
+the monthly check is left out, because the service includes it. **Parent Enrollment Line** shows the line a follow-up action came
+from.
 
 ## Guides {#guides}
 

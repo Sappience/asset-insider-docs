@@ -3,7 +3,7 @@ title: Inscripciones
 keys: [ai_enrollmentline, ai_enrollment, ai_enrollmentitem]
 area: maintenance-plans
 order: 45
-source-hash: 4145339a7bf4
+source-hash: 750fa9db9368
 ---
 
 **Inscripciones** muestra cada acción de mantenimiento planificada de cada activo y ubicación inscritos en un plan de mantenimiento,
@@ -37,8 +37,8 @@ El formulario de la línea es casi todo de solo lectura – lo rellena el motor 
   mantenimiento* o *Sin acción*; y **Origen de la acción** – cómo se fijó: *Según plantilla*, *Copiar acción predeterminada*,
   *Copiar última acción* o *Añadido manualmente*.
 - **Resultado** – el **Estado de la acción**, el **Resultado generado** (la orden de trabajo o el pipeline creado), la **Fecha de
-  finalización esperada** y sus **Notas**. La **Fecha de ejecución del resultado** se puede cambiar para mover la fecha en que se
-  crea el resultado.
+  finalización esperada** y sus **Notas**. La **Fecha de ejecución del resultado** se calcula a partir de la fecha de la acción y su
+  desplazamiento: para moverla, cambie el desplazamiento.
 
 ## Estados de la acción {#statuses}
 
@@ -60,8 +60,8 @@ El formulario de la línea es casi todo de solo lectura – lo rellena el motor 
 
 Un plan puede tener acciones con intervalos distintos, por ejemplo una revisión mensual y un servicio anual. Cuando el plan usa la
 regla de solapamiento, un período que ya tiene una acción de intervalo más largo no recibe una de intervalo más corto: en el mes del
-servicio anual se omite la revisión mensual, porque el servicio la incluye. **Línea principal solapada** muestra la línea con la que
-se solapa la acción, y **Línea de registro principal** la línea de la que vino una acción de seguimiento.
+servicio anual se omite la revisión mensual, porque el servicio la incluye. **Línea de registro principal** muestra la línea de la
+que vino una acción de seguimiento.
 
 ## Guías {#guides}
 

@@ -3,7 +3,7 @@ title: Órdenes de servicio
 keys: [ai_serviceorder, ai_serviceorderline]
 area: service-requests
 order: 20
-source-hash: a2fdceaa76f3
+source-hash: 471dbc920de9
 ---
 
 Una orden de servicio envía activos a un proveedor de servicio para su reparación, en garantía o no, y registra lo que vuelve.
@@ -17,7 +17,8 @@ Una orden de servicio envía activos a un proveedor de servicio para su reparaci
    - **Proveedor de servicio** – la empresa que los repara;
    - **Ubicación de reparación** – dónde se reparan; la misma que Ubicación Desde para una reparación in situ;
    - si quiere, **Empresa de transporte** y **Fecha de devolución esperada**.
-3. Seleccione **Guardar**. Estos campos ya no se pueden cambiar después.
+3. Seleccione **Guardar**. **Tipo de orden de servicio**, **Ubicación Desde**, **Proveedor de servicio** y **Ubicación de
+   reparación** ya no se pueden cambiar después.
 4. Añada los activos como líneas. Cada activo queda reservado para la orden de servicio.
 
 ## Enviar {#send}
