@@ -1,0 +1,20 @@
+name: Follow-up
+description: Work left over from a plan, review or change
+title: "[Follow-up] "
+labels: ["follow-up"]
+projects: ["Sappience/3"]
+body:
+  - type: input
+    id: from
+    attributes:
+      label: From
+      description: The plan (file name) and part, or the review it comes from
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What is left to do
+      description: And what done looks like.
+    validations:
+      required: true
