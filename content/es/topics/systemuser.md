@@ -3,11 +3,11 @@ title: Usuarios y acceso
 keys: [systemuser, businessunit, team, role, access-manager]
 area: people-access
 order: 10
-source-hash: 5a22654a4d5d
+source-hash: a84bb875376c
 ---
 
 Lo que cada usuario puede ver y hacer en Asset Insider depende de su **unidad de negocio** y de sus **roles de seguridad**. Gestione
-los usuarios, las unidades de negocio y los equipos en **Ajustes → Sistémico**, y los roles con el **Access Manager**.
+los usuarios, las unidades de negocio y los equipos en el área **Ajustes**, grupo **Sistémico**, y los roles con el **Access Manager**.
 
 ## Usuarios {#users}
 
@@ -16,8 +16,7 @@ muestra:
 
 - **Licencia de IA**: se marca cuando el usuario abre Asset Insider; los usuarios con licencia cuentan para el límite de la licencia;
 - **Contacto**: el registro de persona de este usuario, que se usa donde el usuario aparece como responsable;
-- los **Equipos** y los **Roles de seguridad** del usuario;
-- **Acceso**: el Access Manager para este usuario.
+- los **Equipos** y los **Roles de seguridad** del usuario.
 
 ## Unidades de negocio {#business-units}
 
@@ -72,12 +71,13 @@ Asset Insider Managers; para cambiar roles también hace falta el permiso para a
 
 Para cambiar el acceso:
 
-1. Marque o desmarque roles en la cuadrícula, o use **Asignar** / **Quitar**, si quiere también para las unidades de negocio hijas.
+1. Haga clic en una celda de la cuadrícula para dar o quitar ese rol en esa unidad de negocio, o use **Asignar rol** / **Quitar rol**,
+   si quiere también para las unidades de negocio hijas, o **Copiar acceso** para dar a un usuario el mismo acceso que a otro.
    Los cambios se reúnen en una lista de cambios pendientes.
 2. Seleccione **Revisar cambios**, compruebe la lista y los avisos (por ejemplo, quitar el último aprobador de una unidad de negocio
    o su propio acceso a la página).
-3. Seleccione **Aplicar**. Cada cambio muestra si se ha aplicado correctamente.
+3. Seleccione **Aplicar** (o **Descartar todo**). Cada cambio muestra si se ha aplicado correctamente.
 
-**Completar lo que falta**, **Copiar acceso** de otro usuario y los cambios **Masivos** ayudan con muchos usuarios a la vez;
-**Exportar a CSV** guarda la vista como archivo CSV. Los roles que no son de Asset Insider se muestran en solo lectura con **Mostrar
+**Parcial** marca un rol que el usuario tiene en una unidad de negocio, pero no en todas sus unidades de negocio hijas: haga clic en
+él para completar lo que falta. **Exportar a CSV** guarda la vista actual como archivo CSV. Los roles que no son de Asset Insider se muestran en solo lectura con **Mostrar
 todos los roles**.

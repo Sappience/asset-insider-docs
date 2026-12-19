@@ -3,7 +3,7 @@ title: Mapa
 keys: [asset-insider-map]
 area: assets
 order: 30
-source-hash: 17753f3e18a3
+source-hash: 24b359d7e272
 ---
 
 El mapa muestra sus activos y ubicaciones sobre un mapa. Ábralo desde **Resumen → Mapa**, o desde la pestaña **Mapa** de una
@@ -20,15 +20,20 @@ Las ubicaciones toman sus coordenadas de **Latitud** y **Longitud** de la [ubica
 
 ## Filtrar y colorear {#filter}
 
-- Filtre los activos por **categoría**, **disponibilidad**, **condición**, **criticidad**, o solo los que tienen una orden de
-  trabajo abierta.
-- Filtre las ubicaciones por **tipo**.
-- Coloree los marcadores según un campo y muestre la leyenda; agrupe los marcadores cercanos en grupos.
+- Filtre los activos o las ubicaciones en la [lista](#list): **Filtrar por** en los encabezados de las columnas, o **Editar
+  filtros** para más condiciones. El mapa sigue los filtros y muestra solo los registros que cumplen con ellos.
+- Los filtros activos aparecen como botones sobre el mapa. Seleccione ✕ en un botón para quitar ese filtro, o **Restablecer
+  vista** para volver al inicio.
+- El primer botón de la cinta muestra activos, ubicaciones o ambos. **Colorear por** colorea los marcadores de los activos según
+  **Disponibilidad**, **Condición** o **Calificación de criticidad**; **Leyenda** muestra qué significan los colores. Los
+  marcadores cercanos se agrupan; acerque el mapa para separarlos.
 - **Buscar** encuentra un activo por su número de serie o su número interno, o un lugar por su dirección.
 
 ## La lista de activos {#list}
 
-El panel de lista junto al mapa muestra los activos del mapa. Arrastre su borde para cambiar su tamaño. Exporte la lista a Excel.
+Seleccione **Mostrar lista**. La lista junto al mapa muestra los activos (y, en su segunda pestaña, las ubicaciones) de la parte
+del mapa que ve. Seleccione una fila para ir a ella en el mapa; haga doble clic en ella para abrirla. Arrastre el borde de la
+lista para cambiar su tamaño.
 
 ## Desde un marcador {#pin}
 

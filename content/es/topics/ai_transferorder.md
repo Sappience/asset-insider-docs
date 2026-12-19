@@ -15,7 +15,7 @@ inventario.
 
 1. Abra **Órdenes de transferencia** y seleccione **Nuevo**.
 2. Rellene **Ubicación Desde**, **Ubicación a** (deben ser distintas) y **Cesionario a**: la persona que recibe los activos.
-3. Si quiere, añada **Empresa logística**, **Envío planificado**, **Recepción planificada** y **Modo de envío**.
+3. Si quiere, añada **Empresa de transporte**, **Envío planificado**, **Recepción planificada** y **Modo de envío**.
 4. Seleccione **Guardar**. Las ubicaciones y el responsable ya no se pueden cambiar después.
 5. Añada los **Activos**: solo se pueden elegir activos libres de la ubicación de origen. Cada activo queda reservado para la
    transferencia en el acto.

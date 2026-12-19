@@ -3,7 +3,7 @@ title: Solicitudes de servicio
 keys: [ai_servicerequest, ai_bpf_servicerequest, ai_servicecategory, ai_problemtype]
 area: service-requests
 order: 10
-source-hash: a4786cfec7f9
+source-hash: c78990029a87
 ---
 
 Una solicitud de servicio informa de un problema o pide un servicio, normalmente para un activo. El equipo de mantenimiento la
@@ -27,7 +27,7 @@ Al cambiar la categoría se borran la subcategoría y el tipo de falla. Después
 
 | Estado de la solicitud de servicio | Etapa | Significa |
 |---|---|---|
-| **Creado** | Inicio | se está redactando |
+| **Creado** | Inicio; Envío en cuanto se abre el formulario | se está redactando |
 | **Enviado** | Evaluación | espera al equipo de mantenimiento |
 | **En progreso** | En progreso | se ha creado una orden de trabajo |
 | **Completado** | Completado | la orden de trabajo está completada |

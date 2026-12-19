@@ -3,7 +3,7 @@ title: Órdenes de trabajo
 keys: [ai_workorder, ai_task, ai_assignee, ai_failurereport, ai_workorderline, ai_bpf_workorder, work-orders, ai-dialogs]
 area: maintenance
 order: 10
-source-hash: c8c5c1374994
+source-hash: 4c83c6b0f171
 ---
 
 Una orden de trabajo registra un trabajo sobre un activo: qué, dónde, quién, para cuándo y con qué coste. Se abren desde
@@ -30,7 +30,7 @@ de la etapa actual. Pasar a la etapa siguiente fija el **estado de la orden de t
 | Aprobación | solo si la orden necesita aprobación: política de aprobación, enviar para aprobación | Planificado |
 | Inicio real | **Fecha de inicio real** | Programado |
 | En progreso | **Condición del activo**, **Fecha de fin real** | En progreso |
-| Revisar | **Costo total confirmado**, **Cerrar orden como** | Para revisión |
+| Revisar | **Costo total calculado** (comprobar), **Costo total confirmado**, **Cerrar orden como** | Para revisión |
 
 Una vez rellenada la fecha de inicio real, solo un administrador del sistema o un Asset Insider Manager puede devolver la orden a una
 etapa anterior.
@@ -84,8 +84,11 @@ movimientos de artículos aún creados. Vea [Plantillas de órdenes de trabajo](
 ## Fechas y duración {#dates}
 
 **Fecha de inicio esperada**, **Fecha de vencimiento esperada** y **Duración esperada** se rellenan entre sí: introduzca dos y la
-tercera se calcula. La duración cuenta solo días laborables – omite los fines de semana y los
-[días no laborables](ai_workordertype.md#non-working-days). **Duración real** se calcula igual a partir de las fechas reales.
+tercera se calcula. **Duración esperada** es un periodo de tiempo, no un número de días: escríbala, por ejemplo, como
+*30 minutos*, *4 horas* o *2 días* (se guarda en minutos). El cálculo cuenta días completos de 24 horas y omite los fines de
+semana y los [días no laborables](ai_workordertype.md#non-working-days). Cuando las tres están rellenadas y la duración es más
+larga que el tiempo entre las fechas, la duración muestra un aviso. **Duración real** se calcula igual a partir de las fechas
+reales.
 
 ## Indicadores {#indicators}
 

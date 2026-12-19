@@ -11,7 +11,7 @@ moving assets from stock. Open asset requests from **Supply → Asset Requests**
 ## Create an asset request {#create}
 
 1. Open **Asset Requests** and select **New**.
-2. Fill in **Location**, **Capital Type** (*Growth*, *Replacement* or *Disposal*) and **Delivery Date**.
+2. Fill in **Location**, **Capital Type** (*Growth* or *Replacement*) and **Delivery Date**.
 3. If the request is in a budget, tick **Budgeted** and choose the **Budget**.
 4. Select **Save**, then add the **Asset Request Lines**: one line per asset, with its **Asset Group**, **Unit Price** and, for a
    replacement, the **Disposal Asset** it replaces.

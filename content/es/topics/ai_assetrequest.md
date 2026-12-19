@@ -3,7 +3,7 @@ title: Solicitudes de activos
 keys: [ai_assetrequest, ai_assetrequestline, ai_bpf_assetrequest]
 area: asset-requests
 order: 10
-source-hash: d2de9291adc9
+source-hash: ed409694e1f3
 ---
 
 Una solicitud de activo pide activos nuevos o de reemplazo para una ubicación. Una vez aprobada, se cumple comprando activos nuevos
@@ -12,7 +12,7 @@ o moviendo activos del inventario. Abra las solicitudes de activos desde **Sumin
 ## Crear una solicitud de activo {#create}
 
 1. Abra **Solicitudes de activos** y seleccione **Nuevo**.
-2. Rellene **Ubicación**, **Tipo de capital** (*Crecimiento*, *Reemplazo* o *Enajenación*) y **Esperado el**.
+2. Rellene **Ubicación**, **Tipo de capital** (*Crecimiento* o *Reemplazo*) y **Fecha de entrega**.
 3. Si la solicitud está en un presupuesto, marque **Presupuestado** y elija el **Presupuesto**.
 4. Seleccione **Guardar** y añada las **Líneas de solicitud de activo**: una línea por activo, con su **Grupo de activos**,
    **Precio unitario** y, en un reemplazo, la **Baja de activo**: el activo al que sustituye.

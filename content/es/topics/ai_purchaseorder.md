@@ -13,7 +13,7 @@ mismas.
 ## Crear una orden de compra {#create}
 
 1. Abra **Órdenes de compra** y seleccione **Nuevo**.
-2. Rellene **Proveedor**, **Enviar a** y **Esperado el**; si quiere, también **Modo de envío** y los datos de la factura.
+2. Rellene **Proveedor**, **Enviar a la ubicación** y **Esperado el**; si quiere, también **Modo de envío** y los datos de la factura.
 3. Seleccione **Guardar**.
 4. Añada lo que compra:
    - **Activos** – un grupo de tipo *Activos*, la cantidad y el precio unitario;

@@ -18,24 +18,27 @@ The year can't be changed after saving.
 
 ## Budget lines {#lines}
 
-Add a **Budget Line** for each planned spending or income in a month:
+Add a **Budget Line** in a [budget unit](#units) for each planned spending or income in that month. Budget, month, category,
+business unit and **Budget Method** come from the unit. Fill in:
 
-- **Budgeting Type** – *Quantity* (a number of assets) or *Value* (an amount);
-- **Budgeting Level** – *Category*, *Group* or *Asset*;
-- **Budget Method** – *Top-down* or *Bottom-up*;
-- **Capital Type** – *Growth* (new assets; needs the asset group), *Replacement* (needs the group, the asset to dispose of and the
-  disposal scenario) or *Disposal* (needs the asset and the scenario);
+- **Budgeting Type** – *Quantity* (an asset to buy or dispose of) or *Value* (an amount);
+- **Budgeting Level** – *Group* (and *Category* for top-down) for quantity lines; *Category*, *Group* or *Asset* for value lines;
+- for a quantity line, the **Location** and the **Capital Type** – *Growth* (new assets; needs the asset group), *Replacement*
+  (needs the group, the asset to dispose of and the disposal scenario) or *Disposal* (needs the asset and the scenario);
 - **P&L Center** and **Transaction Type**;
 - the budgeted cost and/or revenue.
 
-For a quantity, the line is copied once per asset. With **Replicate until EOY**, it is copied into every later month of the year
-too. Use **Additional Budgeting** on a line to plan further amounts for single assets.
+A quantity line plans one asset: add a line per asset. To plan further amounts for the asset of a *Growth* or *Replacement*
+line – for example its yearly maintenance – add lines under **Additional Budgeting** while its **Line Status** is *Created*.
+They are value lines for the asset, in the month you choose; with **Replicate until EOY** they are copied into every later month
+of the year.
 
 ## Budget units {#units}
 
-Lines are grouped into **Budget Units** by month, asset category, business unit and budget method. The units are created with
-the lines and show the totals: **Total Budgeted Amount** and **Total Actual Amount**, for cost and for revenue. For top-down
-budgets, fill in the **Allocated Budget Amount**.
+Lines are grouped into **Budget Units** by month, asset category, business unit and budget method. Create the units first: open
+the budget month and add a unit, then add its lines. Each month can have only one unit per business unit, asset category and
+budget method. The units show the totals: **Total Budgeted Amount** and **Total Actual Amount**, for cost and for revenue. For
+top-down budgets, fill in the **Allocated Budget Amount**.
 
 ## Planned and actual {#actual}
 

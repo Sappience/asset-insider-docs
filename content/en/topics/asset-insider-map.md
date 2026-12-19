@@ -19,14 +19,19 @@ Locations get their coordinates from **Latitude** and **Longitude** on the [loca
 
 ## Filter and colour {#filter}
 
-- Filter assets by **category**, **availability**, **condition**, **criticality**, or only those with an open work order.
-- Filter locations by **type**.
-- Colour the pins by a field and show the legend; group nearby pins into clusters.
+- Filter the assets or the locations in the [list](#list): the column headers' **Filter by**, or **Edit filters** for more
+  conditions. The map follows the filters and shows only the matching records.
+- The active filters appear as chips above the map. Select ✕ on a chip to remove that filter, or **Reset view** to go back to
+  the start.
+- The first ribbon button shows assets, locations or both. **Colour by** colours the asset pins by **Availability**,
+  **Condition** or **Criticality rating**; **Legend** shows what the colours mean. Nearby pins are grouped into clusters; zoom
+  in to split them.
 - **Search** finds an asset by its serial number or internal number, or a place by its address.
 
 ## The asset list {#list}
 
-The list panel beside the map shows the assets on the map. Drag its edge to resize it. Export the list to Excel.
+Select **Show list**. The list beside the map shows the assets – and, on its second tab, the locations – in the part of the map
+you see. Select a row to go to it on the map; double-click it to open it. Drag the list's edge to resize it.
 
 ## From a pin {#pin}
 

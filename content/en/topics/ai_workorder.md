@@ -29,7 +29,7 @@ current stage can be changed. Moving to the next stage sets the **Work Order Sta
 | Approval | only when the order needs approval: approval policy, send for approval | Planned |
 | Actual Start | **Actual Start Date** | Scheduled |
 | In Progress | **Asset Condition**, **Actual End Date** | In Progress |
-| Review | **Confirmed Total Cost**, **Close Order As** | For Review |
+| Review | **Calculated Total Cost** (check), **Confirmed Total Cost**, **Close Order As** | For Review |
 
 Once the actual start date is filled in, only a System Administrator or an Asset Insider Manager can move the order back to an
 earlier stage.
@@ -82,8 +82,10 @@ movements still created. See [Work order templates](ai_workordertemplate.md).
 ## Dates and duration {#dates}
 
 **Expected Start Date**, **Expected Due Date** and **Expected Duration** fill each other in: enter two and the third is calculated.
-The duration counts working days only – it skips weekends and the [non-working days](ai_workordertype.md#non-working-days).
-**Actual Duration** is calculated the same way from the actual dates.
+**Expected Duration** is a length of time, not a number of days: type it as, for example, *30 minutes*, *4 hours* or *2 days*
+(it is kept in minutes). The calculation counts days around the clock and skips weekends and the
+[non-working days](ai_workordertype.md#non-working-days). When all three are filled in and the duration is longer than the time
+between the dates, the duration shows a warning. **Actual Duration** is calculated the same way from the actual dates.
 
 ## Indicators {#indicators}
 

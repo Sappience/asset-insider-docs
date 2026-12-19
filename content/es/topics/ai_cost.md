@@ -3,7 +3,7 @@ title: Costes e ingresos
 keys: [ai_cost, ai_costcenter, ai_costtype, ai_costsetup]
 area: cost-revenue
 order: 10
-source-hash: 65ef15bf511f
+source-hash: 15b471acf1bf
 ---
 
 Cada coste o ingreso de un activo es una **transacción**: su compra, reparaciones, trabajos, artículos consumidos, pagos de
@@ -18,7 +18,8 @@ Una transacción tiene:
 - **Tipo de flujo de caja**: *Costo* o *Ingresos*;
 - **Fecha** e **Importe neto**;
 - **Centro de costes** y **Tipo de costo**;
-- **Origen**: el tipo de transacción del que procede, con un enlace a ella;
+- **Origen del costo**: el proceso del que procede, por ejemplo *Orden de trabajo* (la columna **Origen** de la vista
+  **Costos Activos**). Una transacción de artículos consumidos también enlaza su **Movimiento de artículos**;
 - **Línea presupuestaria**: la línea del [presupuesto](ai_budget.md) a la que se imputa; se rellena automáticamente.
 
 La unidad de negocio del activo se asigna a la transacción.
@@ -46,8 +47,9 @@ Ambos se vinculan con las categorías y entre sí en sus pestañas **Asociados**
 
 ## Configuración de costes {#cost-setup}
 
-La configuración de costes rellena por usted el centro de costes y el tipo de transacción. En una categoría, añada una
-**Configuración de costes** por **Proceso** (por ejemplo *Ordenes de compras*, *Orden de trabajo*, *Enajenación*, *Costo de
-arrendamiento* o *Consumo de artículos*) con su **Centro de costes** y su **Tipo de costo**. Al elegir un activo o un grupo en una
-orden o una transacción, estos datos se rellenan a partir de la configuración de su categoría. Añada solo una configuración por
-categoría y proceso.
+La configuración de costes rellena por usted el centro de costes y el tipo de transacción. En la pestaña
+**Configuración de costos** de la categoría, añada una **Configuración de costes** por **Proceso** (por ejemplo
+*Ordenes de compras*, *Orden de trabajo*, *Enajenación*, *Costo de arrendamiento*, *Ingreso por alquiler* o *Consumo de artículos*)
+con su **Centro de costes** y su **Tipo de costo**. Al elegir un activo o un grupo en una orden o una transacción, estos datos se
+rellenan a partir de la configuración de su categoría. La configuración pertenece a la unidad de negocio de su centro de costes:
+añada una configuración por categoría, proceso y unidad de negocio, y la aplicación toma la de la unidad de negocio del activo.

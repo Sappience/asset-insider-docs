@@ -6,7 +6,7 @@ order: 10
 ---
 
 Who can see and do what in Asset Insider depends on the user's **business unit** and **security roles**. Manage users, business
-units and teams in **Settings → System**, and roles with the **Access Manager**.
+units and teams in the **Settings** area, group **System**, and roles with the **Access Manager**.
 
 ## Users {#users}
 
@@ -14,8 +14,7 @@ A user is a person who signs in to Asset Insider. Besides the standard user deta
 
 - **AI License** – set when the user opens Asset Insider; licensed users count towards the licence limit;
 - **Contact** – the person record of this user, used where the user appears as an assignee;
-- the user's **Teams** and **Security Roles**;
-- **Access** – the Access Manager for this user.
+- the user's **Teams** and **Security Roles**.
 
 ## Business units {#business-units}
 
@@ -68,11 +67,12 @@ managers can open it; changing roles also needs the right to assign roles.
 
 To change access:
 
-1. Tick or untick roles in the grid – or use **Assign** / **Remove**, optionally for the child business units too. The changes
+1. Click a cell in the grid to give or take away that role in that business unit – or use **Assign role** / **Remove role**,
+   optionally for the child business units too, or **Copy access** to give a user the same access as another user. The changes
    collect in a list of pending changes.
-2. Select **Review**, check the list and the warnings – for example removing the last approver of a business unit, or your own
+2. Select **Review changes**, check the list and the warnings – for example removing the last approver of a business unit, or your own
    access to the page.
-3. Select **Apply**. Each change shows whether it succeeded.
+3. Select **Apply** (or **Discard all**). Each change shows whether it succeeded.
 
-**Fill gaps**, **Copy access** from another user and **Bulk** changes help with many users at once; **Export** saves the view as
-a CSV file. Roles other than the Asset Insider roles are shown read-only under **Show all roles**.
+**Partial** marks a role held in a business unit but not in all its child business units: click it to fill the gaps. **Export to
+CSV** saves the current view as a CSV file. Roles other than the Asset Insider roles are shown read-only under **Show all roles**.

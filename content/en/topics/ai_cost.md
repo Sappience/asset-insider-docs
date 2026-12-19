@@ -16,7 +16,8 @@ A transaction has:
 - **Cash Flow Type** – *Cost* or *Revenue*;
 - **Date** and **Net Amount**;
 - **P&L Center** and **Transaction Type**;
-- **Cost Origin** – the kind of transaction it came from, and a link to it;
+- **Cost Origin** – the process it came from, for example *Work Order* (the **Origin** column in the **Active Transactions**
+  view). A transaction from consumed items also links its **Item Movement**;
 - **Budget Line** – the [budget](ai_budget.md) line it counts against, filled in automatically.
 
 The asset's business unit is set on the transaction.
@@ -44,7 +45,8 @@ Both are linked to the categories and to each other on their **Associated** tabs
 
 ## Cost setup {#cost-setup}
 
-The cost setup fills in the P&L center and transaction type for you. On a category, add a **Cost Setup** per **Process** – for
-example *Purchase Order*, *Work Order*, *Disposal*, *Lease Cost* or *Items Consumption* – with its **P&L Center** and
-**Transaction Type**. When you choose an asset or group on an order or transaction, these are filled in from the setup of its
-category. Add only one setup per category and process.
+The cost setup fills in the P&L center and transaction type for you. On the category's **Costs Setup** tab, add a
+**Cost Setup** per **Process** – for example *Purchase Order*, *Work Order*, *Disposal*, *Lease Cost*, *Rent Revenue* or
+*Items Consumption* – with its **P&L Center** and **Transaction Type**. When you choose an asset or group on an order or
+transaction, these are filled in from the setup of its category. A setup belongs to the business unit of its P&L center: add one
+setup per category, process and business unit, and the app takes the one of the asset's business unit.

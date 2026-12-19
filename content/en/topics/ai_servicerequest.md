@@ -25,7 +25,7 @@ Changing the category clears the sub-category and failure type. After submitting
 
 | Service Request Status | Stage | Means |
 |---|---|---|
-| **Created** | Initiation | being written |
+| **Created** | Initiation, then Submition once the form has been opened (the stage name is spelled so in the app) | being written |
 | **Submitted** | Assessment | waiting for the maintenance team |
 | **In Progress** | In Progress | a work order has been created |
 | **Completed** | Completed | the work order is completed |
