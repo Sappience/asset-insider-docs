@@ -2,7 +2,7 @@
 title: Guía de acciones rápidas
 area: quick-actions
 order: 10
-source-hash: 8305d46563cd
+source-hash: c1b7ad043e9b
 ---
 
 Esta guía muestra cómo hacer cambios sencillos en los activos sin una orden. Una **acción rápida** cambia una sola cosa en un
@@ -10,6 +10,10 @@ activo o en muchos activos a la vez: la disponibilidad, el responsable o la cond
 Una **transferencia rápida** pasa activos e inventario de una persona y una ubicación a otras en un solo paso. Ninguna de las dos
 necesita aprobación ni envío. Los detalles están en [Acciones rápidas](../../topics/ai_quickaction.md) y
 [Transferencias rápidas](../../topics/ai_quickmove.md).
+
+## Véalo en dos minutos {#video}
+
+![Las acciones rápidas en dos minutos: cambiar un activo, cambiar muchos a la vez, entregar con una transferencia rápida, seguir los cambios en la Cronología](video/quick-actions.webm)
 
 ## Antes de empezar {#before}
 

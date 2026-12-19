@@ -2,13 +2,17 @@
 title: Guía de planes de mantenimiento
 area: maintenance-plans
 order: 10
-source-hash: 4eebde110c62
+source-hash: 81aef6540c75
 ---
 
 Esta guía muestra cómo planificar el mantenimiento preventivo: crea un plan de mantenimiento, indica cuándo se ejecuta y qué
 activos cubre, elige qué hace con ellos, lo activa y sigue las órdenes de trabajo que crea. También muestra cómo cambiar un plan
 que ya está en marcha. Los ejemplos usan un plan por calendario para activos: una revisión de tomas e interruptores de cada PDU de
 rack los días 1 y 15 de cada mes. Cada campo se explica en [Planes de mantenimiento](../../topics/maintenance-plan.md).
+
+## Véalo en dos minutos {#video}
+
+![Los planes de mantenimiento en dos minutos: la lista de planes, un plan nuevo, disparador, acciones, configuración de registro y los activos registrados](video/maintenance-plans.webm)
 
 ## Antes de empezar {#before}
 

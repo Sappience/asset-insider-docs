@@ -1,0 +1,33 @@
+WEBVTT
+
+1
+00:00:05.280 --> 00:00:12.120
+Maintenance plans create the planned work for your assets. They are in Maintenance → Maintenance Plans.
+
+2
+00:00:12.120 --> 00:00:15.440
+Each row is a plan, with its status and its setup.
+
+3
+00:00:18.240 --> 00:00:24.200
+A plan starts with a name, a maintenance type, the object – asset or location – and scheduled or event.
+
+4
+00:00:24.200 --> 00:00:29.680
+The steps box shows what is ahead: Create Plan, Trigger, Actions, Enrollment and Activate.
+
+5
+00:00:43.000 --> 00:00:54.320
+The Trigger says when the plan runs and which assets it covers: the conditions on Asset Filters.
+
+6
+00:00:54.320 --> 00:01:04.480
+Actions say what the plan does – here a work order from a template, every month on the 1st and the 15th.
+
+7
+00:01:04.480 --> 00:01:13.520
+Enrollment Setup decides how assets enter and leave the plan.
+
+8
+00:01:13.520 --> 00:01:20.040
+Once the plan is activated, each matching asset gets an enrollment, with a line and a work order for each planned action.

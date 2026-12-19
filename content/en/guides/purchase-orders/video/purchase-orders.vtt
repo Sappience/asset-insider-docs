@@ -1,0 +1,45 @@
+WEBVTT
+
+1
+00:00:05.400 --> 00:00:11.600
+Purchase orders buy assets and items from one vendor. They are in Supply → Purchase Orders.
+
+2
+00:00:11.600 --> 00:00:16.720
+Each order is Open while it is in progress, and Delivered once everything is received.
+
+3
+00:00:25.640 --> 00:00:29.560
+Choose the Vendor – the company you buy from.
+
+4
+00:00:29.560 --> 00:00:35.280
+Ship to Location is where the vendor delivers. It also picks the approval policy.
+
+5
+00:00:35.280 --> 00:00:40.120
+Expected On is when you expect the delivery. Save, and the order gets its number.
+
+6
+00:00:43.840 --> 00:00:49.640
+Assets and Items hold what you buy: one row per group, with the ordered quantity and the unit price.
+
+7
+00:00:49.640 --> 00:00:54.280
+The header adds up the ordered and received quantities and the total amount.
+
+8
+00:00:57.080 --> 00:01:07.760
+When an approval policy applies, the order goes through the Approval Stage first – the Approvals video shows how.
+
+9
+00:01:07.760 --> 00:01:14.520
+When the vendor accepts the order, set Confirmed by vendor to Yes: the order is prepared for receiving.
+
+10
+00:01:18.200 --> 00:01:23.720
+Assets are received one by one: in the asset line, enter each Serial Number and tick Received.
+
+11
+00:01:23.720 --> 00:01:30.800
+The asset is created at the ship-to location, with its vendor, price and warranty. Items are received in their item movement.

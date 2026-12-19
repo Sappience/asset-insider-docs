@@ -9,6 +9,10 @@ choose what it does for them, activate it, and follow the work orders it creates
 already running. The examples use a scheduled plan for assets: an outlet and breaker check of every rack PDU on the 1st and the
 15th of each month. Every field is explained in [Maintenance Plans](../../topics/maintenance-plan.md).
 
+## Watch it in two minutes {#video}
+
+![Maintenance plans in two minutes: the plan list, a new plan, trigger, actions, enrollment setup and the enrolled assets](video/maintenance-plans.webm)
+
 ## Before you start {#before}
 
 - Plans are in **Maintenance → Maintenance Plans**. You need the right to create and change maintenance plans.

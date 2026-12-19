@@ -10,6 +10,10 @@ on many assets at once: the availability, the assignee or the condition, or it r
 shipping. Reference details are in [Quick actions](../../topics/ai_quickaction.md) and
 [Quick moves](../../topics/ai_quickmove.md).
 
+## Watch it in two minutes {#video}
+
+![Quick actions in two minutes: change one asset, change many assets at once, hand over with a quick move, follow the changes on the Timeline](video/quick-actions.webm)
+
 ## Before you start {#before}
 
 - Pick the right tool:

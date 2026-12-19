@@ -1,0 +1,45 @@
+WEBVTT
+
+1
+00:00:07.840 --> 00:00:20.960
+To change one asset, open it and select Quick Action in the command bar.
+
+2
+00:00:20.960 --> 00:00:29.320
+Choose the type – availability, assignee or condition – fill in the new value and save. The change is applied at once.
+
+3
+00:00:32.120 --> 00:00:37.640
+For many assets, create a quick action: in Tasks → Quick Actions, select New.
+
+4
+00:00:37.640 --> 00:00:42.640
+Set the type and the new value first – here an assignee change.
+
+5
+00:00:42.640 --> 00:00:47.320
+Then add the assets as lines. Previous Value keeps each asset's current value.
+
+6
+00:00:47.320 --> 00:00:51.920
+Completing the quick action applies the change to every asset in its lines.
+
+7
+00:00:54.720 --> 00:01:00.200
+A quick move hands assets and stock from one person and location to another.
+
+8
+00:01:00.200 --> 00:01:03.600
+Choose who has them now, and where…
+
+9
+00:01:03.600 --> 00:01:06.760
+…and who gets them, and where.
+
+10
+00:01:06.760 --> 00:01:12.120
+Each asset is reserved at once. Completing the move gives it the new assignee and location.
+
+11
+00:01:25.480 --> 00:01:31.480
+Every change is written to the asset's Timeline, with the quick action or quick move that made it.

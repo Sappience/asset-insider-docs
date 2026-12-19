@@ -9,6 +9,10 @@ approval when a policy applies, record the vendor's confirmation and receive the
 [asset requests](../../topics/ai_assetrequest.md) create purchase orders themselves; you then go on from the vendor
 confirmation. Reference details are in [Purchase orders](../../topics/ai_purchaseorder.md).
 
+## Watch it in two minutes {#video}
+
+![Purchase orders in two minutes: create an order, add what you buy, approval and vendor confirmation, receive the assets](video/purchase-orders.webm)
+
 ## Before you start {#before}
 
 - Purchase orders are in the **Supply** group of the site map: open **Purchase Orders**.
