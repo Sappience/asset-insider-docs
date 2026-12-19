@@ -1,0 +1,33 @@
+name: Bug
+description: Something here does not work as it should
+title: "[Bug] "
+labels: ["bug"]
+projects: ["Sappience/3"]
+body:
+  - type: markdown
+    attributes:
+      value: "One problem per issue. This repo is not part of the Asset Insider releases – a fix goes in when it is ready."
+  - type: textarea
+    id: what
+    attributes:
+      label: What happens
+      description: What you did, what you expected, what happened instead.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: "1. Open …\n2. Click …\n3. …"
+    validations:
+      required: true
+  - type: input
+    id: where
+    attributes:
+      label: Where
+      description: The environment or page, e.g. dev, test, prod or the page
+  - type: textarea
+    id: shots
+    attributes:
+      label: Screenshots
+      description: Paste or drag images here.
