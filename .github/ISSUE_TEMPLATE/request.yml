@@ -1,0 +1,30 @@
+name: Request
+description: A new feature or a change here
+title: "[Request] "
+labels: ["request"]
+projects: ["Sappience/3"]
+body:
+  - type: textarea
+    id: need
+    attributes:
+      label: What is needed and why
+      description: The goal and the problem it solves.
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: Suggested solution
+  - type: input
+    id: who
+    attributes:
+      label: Asked by
+  - type: input
+    id: when
+    attributes:
+      label: Needed by
+      description: A date, if there is one – the work is planned in a build plan
+  - type: textarea
+    id: shots
+    attributes:
+      label: Screenshots or mock-ups
