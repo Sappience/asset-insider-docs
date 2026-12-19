@@ -18,6 +18,7 @@ Help for Asset Insider, the asset management app on Microsoft Dataverse.
 
 ## Guides {#guides}
 
+- [Approvals guide](guides/approvals/index.md)
 - [Work orders guide](guides/work-orders/index.md)
 
 ## Release {#release}

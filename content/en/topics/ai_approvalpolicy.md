@@ -57,3 +57,7 @@ The **Approvers** tab of the transaction lists who was asked and their answer.
 
 Approvers get the request in Power Automate Approvals – in Teams, Outlook or the Approvals app – where they approve or reject it
 with a comment. To hand an open request to someone else, fill in **Reassign To** on the approver record.
+
+## Guides {#guides}
+
+- [Approvals guide](../guides/approvals/index.md){#approvals-guide}
