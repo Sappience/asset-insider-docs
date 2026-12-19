@@ -3,7 +3,7 @@ title: Políticas de aprobación
 keys: [ai_approvalpolicy, ai_approvaluser, ai_approver, approvals]
 area: approvals
 order: 10
-source-hash: f624a7d60bd9
+source-hash: d767d2ec3d78
 ---
 
 Una política de aprobación dice quién debe aprobar una transacción antes de que siga adelante. Las políticas se configuran en
@@ -61,3 +61,7 @@ La pestaña **Aprobadores** de la transacción muestra a quién se preguntó y q
 Los aprobadores reciben la solicitud en Aprobaciones de Power Automate (en Teams, en Outlook o en la aplicación Aprobaciones), donde
 la aprueban o la rechazan con un comentario. Para pasar una solicitud abierta a otra persona, rellene **Reasignar a** en el registro
 del aprobador.
+
+## Guías {#guides}
+
+- [Guía de aprobaciones](../guides/approvals/index.md){#approvals-guide}

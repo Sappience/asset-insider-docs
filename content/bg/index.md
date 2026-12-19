@@ -2,7 +2,7 @@
 title: Помощ за Asset Insider
 order: 0
 status: sample
-source-hash: 677aa8f9c55d
+source-hash: 08c683042412
 ---
 
 Помощ за Asset Insider – приложението за управление на активи в Microsoft Dataverse.
@@ -19,6 +19,7 @@ source-hash: 677aa8f9c55d
 
 ## Ръководства {#guides}
 
+- [Ръководство за одобрения](guides/approvals/index.md)
 - [Ръководство за работни поръчки](guides/work-orders/index.md)
 
 ## Версия {#release}
