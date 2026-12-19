@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Business team – report feedback
+    url: https://github.com/Sappience/Asset-Insider-Feedback/issues/new/choose
+    about: Customer and team feedback goes to the intake repo first.
