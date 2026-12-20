@@ -2,7 +2,7 @@
 title: Guía de solicitudes de servicio
 area: service-requests
 order: 10
-source-hash: 7e18801bf84e
+source-hash: 2173d4a42e8e
 ---
 
 Esta guía sigue una solicitud de servicio de principio a fin: informa de un problema en un activo, envía la solicitud, el equipo
@@ -66,7 +66,9 @@ seleccione ningún botón.
 
 ![Una solicitud de servicio enviada, con Crear orden de trabajo](img/submitted-request.png)
 
-1. Seleccione **Crear orden de trabajo**. Se abre una orden de trabajo nueva con el **Activo** de la solicitud ya rellenado.
+1. Seleccione **Crear orden de trabajo**. Se abre una orden de trabajo nueva con el **Activo** de la solicitud, su prioridad
+   como **Prioridad de la orden de trabajo**, su descripción como **Descripción de la orden de trabajo**, su **Tipo de falla** y
+   su **Informe de fallo** ya rellenados. Puede cambiarlos.
 2. Rellene la orden de trabajo: si quiere, una **Plantilla de la orden de trabajo**, y luego **Tipo de orden de trabajo**,
    **Prioridad de la orden de trabajo**, **Fecha de inicio esperada**, **Fecha de vencimiento esperada** y los demás campos que
    necesite. Vea [Crear una orden de trabajo](../../topics/ai_workorder.md#create).
@@ -75,9 +77,6 @@ seleccione ningún botón.
 ![La orden de trabajo nueva, abierta desde una solicitud de servicio](img/create-work-order.png)
 
 La solicitud queda vinculada a la orden de trabajo y pasa a *En progreso*.
-
-<!-- CHECK: Create Work Order passes only the asset and the service request to the work order – not the priority, description or
-failure report. Confirm this is intended, or whether the team should copy them over by hand. -->
 
 **Crear orden de trabajo** solo está disponible para una solicitud enviada que tenga un activo, y solo para los agentes de
 mantenimiento, los jefes de mantenimiento y los administradores.

@@ -2,7 +2,7 @@
 title: Guía de solicitudes de activos
 area: asset-requests
 order: 10
-source-hash: c1d56c1fbc0d
+source-hash: 662dfdc8b94c
 ---
 
 Esta guía muestra cómo pedir activos nuevos o de reemplazo para una ubicación: crea una
@@ -64,8 +64,8 @@ líneas de opción de la línea principal. <!-- CHECK: options grid label and wh
 
 ## Enviar para aprobación {#approval}
 
-Sáltese este capítulo cuando la barra no muestra la etapa **Aprobación**: la solicitud no necesita aprobación y sus líneas se
-aprueban en el acto.
+Sáltese este capítulo cuando la barra no muestra la etapa **Aprobación**: la solicitud no necesita aprobación: al enviarla, su
+**Estado de aprobación** pasa a *Aprobado* y sus líneas se aprueban en el acto.
 
 Si no, envíe la solicitud como se describe en la [Guía de aprobaciones](../approvals/index.md#send): en la etapa **Aprobación**,
 ponga **Enviar para aprobación** en *Sí* y confirme. **Enviar para aprobación** está disponible en cuanto la solicitud tiene

@@ -63,7 +63,9 @@ failure report. The request goes *In Progress* with the work order filled in, wi
 
 ![A submitted service request with Create Work Order](img/submitted-request.png)
 
-1. Select **Create Work Order**. A new work order opens with the request's **Asset** filled in.
+1. Select **Create Work Order**. A new work order opens with the request's **Asset**, its priority as
+   **Work Order Priority**, its description as **Work Order Description**, its **Failure Type** and its **Failure Report**
+   filled in. You can change them.
 2. Fill in the work order: optionally a **Work Order Template**, then **Work Order Type**, **Work Order Priority**, **Expected
    Start Date**, **Expected Due Date** and the other fields you need. See
    [Create a work order](../../topics/ai_workorder.md#create).
@@ -72,9 +74,6 @@ failure report. The request goes *In Progress* with the work order filled in, wi
 ![The new work order, opened from a service request](img/create-work-order.png)
 
 The request is linked to the work order and goes *In Progress*.
-
-<!-- CHECK: Create Work Order passes only the asset and the service request to the work order – not the priority, description or
-failure report. Confirm this is intended, or whether the team should copy them over by hand. -->
 
 **Create Work Order** is there only for a submitted request with an asset, and only for maintenance agents, maintenance managers and
 administrators.

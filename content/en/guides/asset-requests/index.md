@@ -61,7 +61,8 @@ main line. <!-- CHECK: options grid label and whether users should be pointed to
 
 ## Send for approval {#approval}
 
-Skip this chapter when the bar shows no **Approval** stage: the request needs no approval and its lines are approved at once.
+Skip this chapter when the bar shows no **Approval** stage: the request needs no approval: when you submit it, its
+**Approval Status** becomes *Approved* and its lines are approved at once.
 
 Otherwise send the request as described in the [Approvals guide](../approvals/index.md#send): in the **Approval** stage, set
 **Send For Approval** to *Yes* and confirm. **Send For Approval** is available once the request has lines.
