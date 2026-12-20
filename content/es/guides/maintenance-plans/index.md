@@ -2,7 +2,7 @@
 title: Guía de planes de mantenimiento
 area: maintenance-plans
 order: 10
-source-hash: 81aef6540c75
+source-hash: 41514bd781f6
 ---
 
 Esta guía muestra cómo planificar el mantenimiento preventivo: crea un plan de mantenimiento, indica cuándo se ejecuta y qué
@@ -110,6 +110,8 @@ Abra la pestaña **Configuración de inscripción**. Decide cómo entran los act
 - **Reinscripción**: si un activo puede volver, a mano o automáticamente cuando termina su ciclo;
 - **Anulación de inscripción**: **Permitir anulación manual de la inscripción**, y si un activo sale cuando
   **Las condiciones del disparador ya no se cumplen**.
+  En un plan por evento, las órdenes de trabajo del plan de ese activo que siguen en *Creado* se cancelan (por ejemplo,
+  cuando su **Condición** vuelve a *Operativo*).
 
 La **Exclusion List**, junto a las opciones, contiene los activos que el plan nunca inscribe por sí mismo, aunque coincidan
 ([Exclusion List](../../topics/maintenance-plan.md#exclusion-list)).

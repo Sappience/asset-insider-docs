@@ -101,6 +101,8 @@ Open the **Enrollment Setup** tab. It decides how assets enter and leave the pla
 - **Re-Enrollment** – whether an asset can come back, by hand or automatically when its cycle ends;
 - **Un-Enrollment** – **Allow Manual Un-Enrollment**, and whether an asset leaves when the **Trigger conditions are no longer
   met**.
+  On an event plan, an asset that leaves this way also gets its plan work orders that are still *Created* canceled
+  (for example, when its **Condition** goes back to *Operational*).
 
 The **Exclusion List** next to the options holds the assets the plan never enrols by itself, even when they match
 ([Exclusion List](../../topics/maintenance-plan.md#exclusion-list)).

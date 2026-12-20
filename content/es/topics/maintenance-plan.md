@@ -3,7 +3,7 @@ title: Planes de mantenimiento
 keys: [maintenance-plan, ai_maintenanceplanv2, ai_maintenanceplan, ai_maintenanceplanversion, ai_maintenanceplanevent, ai_trigger, ai_filtergroup, ai_filter, ai_action, ai_branch]
 area: maintenance-plans
 order: 20
-source-hash: 11669f923d86
+source-hash: 4323c46dbd6f
 ---
 
 ## General {#general}
@@ -347,7 +347,7 @@ Define cómo pueden volver a registrarse los activos situados en las ubicaciones
 Define cómo salen los activos del plan de mantenimiento:
 
 - Permitir anulación manual del registro - si un activo registrado puede eliminarse del plan manualmente. Todas sus acciones que aún no han comenzado se cancelan.
-- Las condiciones del disparador ya no se cumplen - si un activo registrado se elimina automáticamente en cuanto sus datos dejan de cumplir las condiciones del disparador.
+- Las condiciones del disparador ya no se cumplen - si un activo registrado se elimina automáticamente en cuanto sus datos dejan de cumplir las condiciones del disparador. En un plan por evento esto ocurre con el propio cambio (por ejemplo, Condición vuelve a Operativo tras Defectuoso): las órdenes de trabajo del activo generadas por el plan que siguen en Creado se cancelan con el motivo; las que ya están planificadas, programadas o en progreso se mantienen.
 
 ### Anulación de registro (Locations) {#un-enrollment-location}
 

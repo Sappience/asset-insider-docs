@@ -346,7 +346,7 @@ Defines how the assets placed in the enrolled locations can be enrolled again af
 Defines how assets leave the Maintenance Plan:
 
 - Allow manual un-enrollment - whether an enrolled asset can be removed from the plan by hand. All of its Actions that have not started yet are canceled.
-- Trigger conditions are no longer met - whether an enrolled asset is removed automatically as soon as its data stops meeting the trigger conditions.
+- Trigger conditions are no longer met - whether an enrolled asset is removed automatically as soon as its data stops meeting the trigger conditions. On an event plan this happens with the change itself (for example, Condition back to Operational after Faulty): the asset's work orders from the plan that are still Created are canceled, with the reason; work orders already planned, scheduled or in progress stay.
 
 ### Un-Enrollment (Locations) {#un-enrollment-location}
 
