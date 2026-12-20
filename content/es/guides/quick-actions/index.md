@@ -2,7 +2,7 @@
 title: Guía de acciones rápidas
 area: quick-actions
 order: 10
-source-hash: c1b7ad043e9b
+source-hash: 581c69bf140f
 ---
 
 Esta guía muestra cómo hacer cambios sencillos en los activos sin una orden. Una **acción rápida** cambia una sola cosa en un
@@ -34,7 +34,7 @@ necesita aprobación ni envío. Los detalles están en [Acciones rápidas](../..
 2. En el panel, elija el **Tipo de acción rápida**: *Cambio de estado de disponibilidad*, *Cambio de asignado* o
    *Cambio de condición*. Solo se muestra el campo de ese tipo.
 3. Rellene el valor nuevo: **Nuevo estado de disponibilidad**, **Nuevo asignado** o **Nueva condición**.
-4. Seleccione **Guardar y cerrar**. El cambio se aplica en el acto.
+4. Seleccione **Guardar y cerrar**. El cambio se aplica en el acto, y la acción rápida se completa y se cierra.
 
 ![El panel Acción rápida en un activo: un cambio de condición](img/quick-action-asset.png)
 
@@ -67,26 +67,26 @@ Si el activo está reservado, un cambio de disponibilidad o de responsable se re
 ### Añadir los activos {#lines}
 
 1. En **Líneas de acción rápida relacionadas**, seleccione **Nuevo Línea de acción rápida**.
-2. Elija el **Activo** y guarde. **Valor anterior** conserva el valor actual del activo, para que vea qué ha cambiado.
+2. Elija el **Activo** y guarde. Cuando se completa la acción rápida, **Valor anterior** muestra el
+   valor del activo de antes del cambio.
 3. Repita para cada activo.
 
 En un cambio de disponibilidad solo se pueden elegir activos libres. En un cambio de responsable, solo activos libres de las
 ubicaciones del nuevo responsable.
 
-![Una acción rápida con su tipo, el nuevo asignado y las líneas](img/quick-action.png)
+![Una acción rápida con su tipo, el nuevo asignado, el estado y las líneas](img/quick-action.png)
 
 ### Completar o cancelar {#complete}
 
-1. Ponga **Estado de la acción rápida** en *Completado*.
+1. En **Estado de la acción rápida**, seleccione *Completado*. El campo se muestra una vez guardada la acción rápida, hasta
+   que se completa o se cancela.
 2. Confirme *¿Desea completar esta acción rápida?* con **Sí**.
 
-<!-- CHECK: Quick Action Status is hidden on the main form (cell visible=false in Git and in dev-ai, 2026-12-19), so the form
-may give no way to complete or cancel. Confirm in the app how a user completes a quick action, then fix these steps. -->
-
-El cambio se aplica a todos los activos de las líneas, y la acción rápida y sus líneas pasan a ser de solo lectura. Sin líneas
+El cambio se aplica a todos los activos de las líneas, y la acción rápida y sus líneas se cierran y pasan a ser de solo
+lectura. Sin líneas
 aparece *Para completar la acción rápida, agregue líneas primero.*
 
-Para detenerla sin cambiar nada, ponga **Estado de la acción rápida** en *Cancelada* y confirme.
+Para detenerla sin cambiar nada, seleccione *Cancelada* en **Estado de la acción rápida** y confirme.
 
 ## Qué cambia una acción rápida {#changes}
 
@@ -154,7 +154,8 @@ Los movimientos de artículos están en **Piezas de repuesto y consumibles → M
 
 - **Acciones rápidas** tiene las vistas **Acciones rápidas abiertas** (predeterminada), **Acciones rápidas completadas**,
   **Acciones rápidas canceladas** y **Todas las acciones rápidas**.
-- Una acción rápida de un solo activo muestra *Completado* en el acto; añade ella misma su línea.
+- Una acción rápida de un solo activo se completa y se cierra en el acto, por eso está en **Acciones rápidas completadas**;
+  añade ella misma su línea.
 - La pestaña **Cronología (nueva)** de un activo muestra cada cambio, con la acción rápida o la transferencia rápida que lo hizo.
 
 ## Cuando algo sale mal {#troubleshooting}

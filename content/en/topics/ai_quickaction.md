@@ -22,7 +22,7 @@ Only the field for the chosen type is shown. The type and the new value can't be
 ## One asset {#single}
 
 On an asset, select **Quick Action** in the command bar. Choose the type and the new value and save: the change is applied at
-once. Availability and assignee can only be changed for an asset that isn't reserved by a transfer, work order or other
+once, and the quick action is completed and closed. Availability and assignee can only be changed for an asset that isn't reserved by a transfer, work order or other
 transaction.
 
 ## Many assets {#many}
@@ -30,10 +30,12 @@ transaction.
 1. Open **Quick Actions** and select **New**.
 2. Choose the **Quick Action Type** and the new value, then **Save**.
 3. Add the assets as lines. For availability and assignee changes only free assets can be added – for an assignee change, only
-   assets at locations of the new assignee. Each line keeps the asset's previous value.
-4. Set **Quick Action Status** to **Completed** and confirm. The change is applied to every asset and logged in its history.
+   assets at locations of the new assignee.
+4. In **Quick Action Status**, select **Completed** and confirm. **Quick Action Status** is shown once the quick action is saved.
+   The change is applied to every asset and logged in its history, and each line's **Previous Value** keeps the asset's value
+   from before the change.
 
-Set the status to **Canceled** to close the quick action without changing anything. A completed or canceled quick action becomes
+Select **Canceled** to close the quick action without changing anything. A completed or canceled quick action becomes
 read-only.
 
 ## Guides {#guides}

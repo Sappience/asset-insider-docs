@@ -31,7 +31,7 @@ shipping. Reference details are in [Quick actions](../../topics/ai_quickaction.m
 2. In the panel, choose the **Quick Action Type**: *Availability Status Change*, *Assignee Change* or *Condition Change*.
    Only the field for that type is shown.
 3. Fill in the new value: **New Availability Status**, **New Assignee** or **New Condition**.
-4. Select **Save and Close**. The change is applied at once.
+4. Select **Save and Close**. The change is applied at once, and the quick action is completed and closed.
 
 ![The Quick Action panel on an asset: a condition change](img/quick-action-asset.png)
 
@@ -63,26 +63,25 @@ transaction.* A failure report for one asset is made with a [service request](..
 ### Add the assets {#lines}
 
 1. In **Related Quick Action Lines**, select **New Quick Action Line**.
-2. Choose the **Asset** and save. **Previous Value** keeps the asset's current value, so you can see what changed.
+2. Choose the **Asset** and save. When the quick action is completed, **Previous Value** shows the asset's value from before
+   the change.
 3. Repeat for every asset.
 
 For an availability change only free assets can be chosen. For an assignee change, only free assets at the new assignee's
 locations.
 
-![A quick action with its type, new assignee and lines](img/quick-action.png)
+![A quick action with its type, new assignee, Quick Action Status and lines](img/quick-action.png)
 
 ### Complete or cancel {#complete}
 
-1. Set **Quick Action Status** to *Completed*.
+1. In **Quick Action Status**, select *Completed*. The field is shown once the quick action is saved, until it is completed or
+   canceled.
 2. Confirm *Do you want to complete this Quick Action?* with **Yes**.
 
-<!-- CHECK: Quick Action Status is hidden on the main form (cell visible=false in Git and in dev-ai, 2026-12-19), so the form
-may give no way to complete or cancel. Confirm in the app how a user completes a quick action, then fix these steps. -->
-
-The change is applied to every asset in the lines, and the quick action and its lines become read-only. Without lines you get
+The change is applied to every asset in the lines, and the quick action and its lines are closed and read-only. Without lines you get
 *To complete the Quick Action, please add lines first.*
 
-To stop without changing anything, set **Quick Action Status** to *Canceled* and confirm.
+To stop without changing anything, select *Canceled* in **Quick Action Status** and confirm.
 
 ## What a quick action changes {#changes}
 
@@ -147,7 +146,8 @@ Each moved asset gets a *Quick Ownership Change* event made by *Quick Move* on i
 
 - **Quick Actions** has the views **Open Quick Actions** (default), **Completed Quick Actions**, **Canceled Quick Actions** and
   **All Quick Actions**.
-- A one-asset quick action shows *Completed* straight away; it adds its own line.
+- A one-asset quick action is completed and closed straight away, so it is in **Completed Quick Actions**; it adds its own
+  line.
 - An asset's **Timeline** tab shows every change, with the quick action or quick move that made it.
 
 ## When something goes wrong {#troubleshooting}
