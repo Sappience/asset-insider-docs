@@ -130,7 +130,8 @@ The **Cost Overview** tab compares expected and actual cost:
 - **Confirmed Total Cost** – the cost you confirm on the Review stage.
 
 When the order is completed, a cost record is booked for each assignee's work, and a **Cost Adjustment** for the difference
-between the confirmed and the calculated total.
+between the confirmed and the calculated total. The records for the assignees' work are marked **Labour**: that work is already
+in the time cost, so the expenses leave them out and it is not counted twice.
 
 ## Approvals {#approvals}
 

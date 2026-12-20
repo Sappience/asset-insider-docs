@@ -33,6 +33,9 @@ The asset's business unit is set on the transaction.
 | items are consumed | the item and its quantity | Cost |
 | an asset is sold in a disposal | Sold | Revenue |
 
+The transactions for the hours worked on a work order have **Labour** set to Yes. The work order already counts that work as time
+cost, so they are not added to its expenses. **Labour** is set automatically and can't be changed on the form.
+
 Costs of transfers, service orders and warranties are added by hand, on the **Costs** or **Expenses** tab of the order.
 
 ## P&L centers and transaction types {#setup}

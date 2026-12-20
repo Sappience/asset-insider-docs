@@ -3,7 +3,7 @@ title: Costes e ingresos
 keys: [ai_cost, ai_costcenter, ai_costtype, ai_costsetup]
 area: cost-revenue
 order: 10
-source-hash: 80aad19f83c9
+source-hash: 30c390878d3b
 ---
 
 Cada coste o ingreso de un activo es una **transacción**: su compra, reparaciones, trabajos, artículos consumidos, pagos de
@@ -34,6 +34,9 @@ La unidad de negocio del activo se asigna a la transacción.
 | se completa una orden de trabajo | las horas trabajadas por responsable y cualquier ajuste de coste | Costo |
 | se consumen artículos | el artículo y su cantidad | Costo |
 | se vende un activo en una enajenación | Vendido | Ingresos |
+
+Las transacciones de las horas trabajadas en una orden de trabajo tienen **Mano de obra** = Sí. La orden ya cuenta ese trabajo como
+coste de tiempo, así que no se suman a sus gastos. **Mano de obra** se fija automáticamente y no se puede cambiar en el formulario.
 
 Los costes de transferencias, órdenes de servicio y garantías se añaden a mano, en la pestaña **Costes** o **Gastos** de la orden.
 

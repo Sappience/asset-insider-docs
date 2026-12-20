@@ -3,7 +3,7 @@ title: Órdenes de trabajo
 keys: [ai_workorder, ai_task, ai_assignee, ai_failurereport, ai_workorderline, ai_bpf_workorder, work-orders, ai-dialogs]
 area: maintenance
 order: 10
-source-hash: 1ce8a2553345
+source-hash: ffb1a63e386b
 ---
 
 Una orden de trabajo registra un trabajo sobre un activo: qué, dónde, quién, para cuándo y con qué coste. Se abren desde
@@ -134,7 +134,8 @@ La pestaña **Resumen de costos** compara el coste esperado y el real:
 - **Costo total confirmado** – el coste que usted confirma en la etapa Revisar.
 
 Al completar la orden se registra un coste por el trabajo de cada asignado y un **ajuste de coste** por la diferencia entre el total
-confirmado y el calculado.
+confirmado y el calculado. Los costes del trabajo de los asignados se marcan como **Mano de obra**: ese trabajo ya está en el
+tiempo, así que los gastos no los incluyen y no se cuenta dos veces.
 
 ## Aprobaciones {#approvals}
 
