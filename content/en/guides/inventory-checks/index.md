@@ -46,6 +46,8 @@ assets and items, count them, record parameter values on the way, and complete t
 
 1. In the **Start Inventory** stage, set **Start Inventory** to *Yes*.
 2. Confirm **Create Inventory check list**. *Generating inventory list...* shows while the list is made.
+   On a large location this takes a few minutes. If it takes longer than two minutes, a message says the list is still
+   being created: refresh the page after a few minutes to see all lines.
 
 The **Inventory Status** becomes *In Progress* and the check gets its list:
 
@@ -129,7 +131,7 @@ When **Complete Inventory** is set, the check updates the assets and items, and 
 |---|---|
 | Asset *Found* | gets its previous **Availability** back and is free again |
 | Asset *Missing* | **Availability** becomes *Missing*; it is free again, so it can be found by a later check |
-| Additional asset from another location | **Availability** becomes *Misplaced*; it moves to the checked location and is assigned to the location's primary contact |
+| Additional asset from another location | **Availability** becomes *Misplaced*; it moves to the checked location, takes that location's **Company** and is assigned to the location's primary contact |
 | A *Missing* asset that is *Found* again | **Availability** becomes *Ready for Use* |
 | **Asset Current Condition** | written to the asset's **Condition**; empty keeps the old condition |
 | Parameter **New Value** | becomes the asset's parameter value |

@@ -2,7 +2,7 @@
 title: Guía de verificaciones de inventario
 area: inventory-checks
 order: 10
-source-hash: fde4af7aab9a
+source-hash: d8a672895630
 ---
 
 Esta guía muestra cómo contar lo que hay en una ubicación con una verificación de inventario: planifica la verificación, la inicia
@@ -51,6 +51,8 @@ detalles están en [Verificaciones de inventario](../../topics/ai_inventorycheck
 1. En la etapa **Iniciar Inventario**, ponga **Iniciar inventario** en *Sí*.
 2. Confirme **Crear lista de verificación de inventario**. Mientras se crea la lista se muestra
    *Generando la lista de inventario...*.
+   En una ubicación grande esto tarda unos minutos. Si tarda más de dos minutos, un mensaje indica que la lista aún se está
+   creando: actualice la página al cabo de unos minutos para ver todas las líneas.
 
 El **Estado de inventario** pasa a *En progreso* y la verificación recibe su lista:
 
@@ -137,7 +139,7 @@ queda de solo lectura:
 |---|---|
 | Activo *Encontrado* | recupera su **Disponibilidad** anterior y vuelve a estar libre |
 | Activo *Faltante* | la **Disponibilidad** pasa a *Faltante*; vuelve a estar libre, así que una verificación posterior puede encontrarlo |
-| Activo adicional de otra ubicación | la **Disponibilidad** pasa a *Mal ubicado*; se mueve a la ubicación verificada y se asigna al contacto principal de la ubicación |
+| Activo adicional de otra ubicación | la **Disponibilidad** pasa a *Mal ubicado*; se mueve a la ubicación verificada, toma su **Empresa** y se asigna al contacto principal de la ubicación |
 | Un activo con disponibilidad *Faltante* que vuelve a estar *Encontrado* | la **Disponibilidad** pasa a *Listo para usar* |
 | **Condición actual del activo** | se escribe en la **Condición** del activo; vacía conserva la condición anterior |
 | **Nuevo valor** del parámetro | pasa a ser el valor del parámetro del activo |

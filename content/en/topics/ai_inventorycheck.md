@@ -49,7 +49,7 @@ When the counting is done, tick **Inventory Check Complete** (status *For Review
 Complete the last stage. You are warned if lines have no status; they count as *Missing*. Then:
 
 - found assets get back their previous availability; missing ones become *Missing*;
-- an additional asset from another location becomes *Misplaced*, moves to the checked location and is assigned to its primary
+- an additional asset from another location becomes *Misplaced*, moves to the checked location, takes its **Company** and is assigned to its primary
   contact;
 - the parameter values and conditions are written to the assets;
 - the assets are free again and the item stock is unblocked.
