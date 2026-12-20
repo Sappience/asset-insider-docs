@@ -14,7 +14,7 @@ una [empresa](account.md) y tiene un responsable: la persona a cargo de él.
 
 1. Abra **Activos** y seleccione **Nuevo**.
 2. Rellene **Activo** (el nombre), **Categoría** y **Grupo** – la lista de grupos ofrece solo los grupos de la categoría elegida.
-3. Rellene **Empresa**, **Ubicación** y **Cesionaria**.
+3. Rellene **Empresa**, **Ubicación** y **Responsable**.
 4. Si quiere, añada **Número de serie**, **Descripción**, **Foto del activo** y un **Activo principal**.
 5. Seleccione **Guardar**. El activo recibe su **Número interno** automáticamente.
 
@@ -29,7 +29,7 @@ arrendamiento/alquiler, e indica dónde se usa. Una vez guardado, un número de 
 
 ## Ubicación, empresa y responsable {#stakeholders}
 
-En un activo guardado, **Categoría**, **Grupo**, **Empresa**, **Ubicación**, **Cesionaria** y **Propiedad del activo** son de
+En un activo guardado, **Categoría**, **Grupo**, **Empresa**, **Ubicación**, **Responsable** y **Propiedad del activo** son de
 solo lectura: los cambian las transacciones (órdenes de transferencia, transferencias rápidas, órdenes de servicio, enajenaciones,
 arrendamientos/alquileres). Así el historial del activo queda completo.
 

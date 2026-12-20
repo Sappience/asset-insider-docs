@@ -104,7 +104,7 @@ Al enviar se crea todo de una vez:
   ubicación de la solicitud;
 - una enajenación por cada línea con **Baja de activo**.
 
-Cada línea queda vinculada a su **Ordenes de compras** u **Orden de transferencia**. A partir de aquí, los activos se reciben en
+Cada línea queda vinculada a su **Orden de compra** u **Orden de transferencia**. A partir de aquí, los activos se reciben en
 esas órdenes; vea [Recibir activos](../../topics/ai_purchaseorder.md#receive-assets) y
 [Recibir](../../topics/ai_transferorder.md#receive).
 
@@ -143,4 +143,4 @@ esperan, por ejemplo **Solicitudes de activos pendientes de aprobación**,
 | «No puede agregar más elementos.» | La solicitud ya está aprobada. Cree una nueva solicitud para los activos adicionales. |
 | «¡Una línea de solicitud de activo no tiene seleccionado el método de cumplimiento!» | Abra cada línea y elija su **Método de cumplimiento**; después envíe de nuevo. |
 | **Método de cumplimiento** no se puede cambiar | Necesita el rol de responsable de activos, de la cadena de suministro o de almacén, o la orden de la línea ya existe. |
-| La solicitud sigue **En progreso** | Algunas líneas aún no se han recibido. Abra su **Ordenes de compras** u **Orden de transferencia** y reciba allí los activos. |
+| La solicitud sigue **En progreso** | Algunas líneas aún no se han recibido. Abra su **Orden de compra** u **Orden de transferencia** y reciba allí los activos. |

@@ -81,7 +81,7 @@ Las vistas que elige se conservan para la próxima vez que abra la lista.
 
 - **En una lista:** escriba en el cuadro de búsqueda de la parte superior derecha de la lista (**Filtrar por palabra clave**) y
   pulse Intro. Busca en las columnas principales de la lista: para los activos, el nombre, **Número de serie**, **Número
-  interno**, **Categoría**, **Grupo**, **Ubicación** y **Cesionaria** (el responsable). Empiece con parte de un nombre o de un
+  interno**, **Categoría**, **Grupo**, **Ubicación** y **Responsable** (el responsable). Empiece con parte de un nombre o de un
   número.
 - **En toda la aplicación:** el cuadro de búsqueda de la parte superior de la aplicación busca en varias tablas a la vez y muestra
   los registros mientras escribe.

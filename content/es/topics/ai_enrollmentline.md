@@ -60,7 +60,7 @@ El formulario de la línea es casi todo de solo lectura – lo rellena el motor 
 
 Un plan puede tener acciones con intervalos distintos, por ejemplo una revisión mensual y un servicio anual. Cuando el plan usa la
 regla de solapamiento, un período que ya tiene una acción de intervalo más largo no recibe una de intervalo más corto: en el mes del
-servicio anual se omite la revisión mensual, porque el servicio la incluye. **Línea de registro principal** muestra la línea de la
+servicio anual se omite la revisión mensual, porque el servicio la incluye. **Línea de inscripción principal** muestra la línea de la
 que vino una acción de seguimiento.
 
 ## Guías {#guides}

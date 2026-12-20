@@ -48,7 +48,7 @@ La pestaña **General** tiene los detalles del activo:
 
 - **Detalles del activo**: el nombre, **Foto del activo**, **Descripción**, **Número de serie**, **Número interno**,
   **Categoría**, **Grupo** y el **Activo principal** al que pertenece;
-- **Interesados**: **Empresa**, **Ubicación**, **Cesionaria** (el responsable) y **Propiedad del activo**, y **En uso por**
+- **Interesados**: **Empresa**, **Ubicación**, **Responsable** (el responsable) y **Propiedad del activo**, y **En uso por**
   cuando una persona tiene el activo;
 - a la derecha, los **Activos secundarios**, las **Herramientas adjuntas** y los repuestos y consumibles usados en él.
 
@@ -78,7 +78,7 @@ Intune. Para ver las imágenes del activo, seleccione **Show Gallery** en la bar
 
 2. En **Detalles del activo**, rellene **Activo** (el nombre) y elija la **Categoría** y luego el **Grupo**. Solo se ofrecen los
    grupos de la categoría elegida.
-3. En **Interesados**, rellene **Empresa**, **Ubicación** y **Cesionaria**.
+3. En **Interesados**, rellene **Empresa**, **Ubicación** y **Responsable**.
 4. Si quiere, añada **Número de serie**, **Descripción**, **Foto del activo**, **ID de etiqueta NFC** y un **Activo principal**.
 5. Seleccione **Guardar**.
 
@@ -97,7 +97,7 @@ Abra el activo, cambie el campo y seleccione **Guardar**. Puede cambiar el nombr
 **Foto del activo**, **ID de etiqueta NFC**, **Activo principal**, y los datos de **Información de compra**, **Garantía** y
 **Ciclo vital**.
 
-**Categoría**, **Grupo**, **Empresa**, **Ubicación**, **Cesionaria** y **Propiedad del activo** son de solo lectura en un activo
+**Categoría**, **Grupo**, **Empresa**, **Ubicación**, **Responsable** y **Propiedad del activo** son de solo lectura en un activo
 guardado. Solo cambian mediante una transacción, así el historial del activo queda completo:
 
 | Para | Use |
@@ -170,7 +170,7 @@ Más en [Explorador de jerarquías](../../topics/hierarchy-explorer.md).
 ## Seguir el historial del activo {#timeline}
 
 La pestaña **Cronología (nueva)** lista los eventos del activo, del más reciente al más antiguo. Se escribe un evento cada vez
-que cambia la **Cesionaria** (el responsable), la **Ubicación**, la **Empresa**, la **Disponibilidad**, la **Condición** o
+que cambia la **Responsable** (el responsable), la **Ubicación**, la **Empresa**, la **Disponibilidad**, la **Condición** o
 **Dado de baja** del activo. Cada evento muestra qué cambió, de qué valor a qué valor, y la orden que hizo el cambio (por ejemplo
 una acción rápida o una orden de transferencia) o *Manualmente*.
 
@@ -187,7 +187,7 @@ La cronología solo muestra el historial: no se puede cambiar. Para el historial
 
 | Ve | Qué hacer |
 |---|---|
-| **Ubicación**, **Cesionaria** o **Empresa** no se pueden cambiar | Son de solo lectura en un activo guardado. Use una [acción rápida](../quick-actions/index.md), una [transferencia rápida](../quick-actions/index.md#quick-move) o una [orden de transferencia](../transfer-orders/index.md). |
+| **Ubicación**, **Responsable** o **Empresa** no se pueden cambiar | Son de solo lectura en un activo guardado. Use una [acción rápida](../quick-actions/index.md), una [transferencia rápida](../quick-actions/index.md#quick-move) o una [orden de transferencia](../transfer-orders/index.md). |
 | Se rechaza el número de serie | Ya lo tiene otro activo, una línea de orden de compra o una línea de arrendamiento/alquiler; el mensaje dice cuál. Revise el número en el activo. |
 | No se ofrece el **Grupo** que necesita | Elija primero la **Categoría** correcta: solo se ofrecen sus grupos. Un grupo que falta lo añade un administrador, vea [Categorías y grupos](../../topics/ai_group.md). |
 | *El activo está reservado para otra transacción.* | Una orden de transferencia, una orden de trabajo u otra transacción retiene el activo. **Estado de la reserva** muestra de qué tipo; termine o cancele primero esa transacción. |

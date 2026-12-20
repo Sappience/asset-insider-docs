@@ -93,7 +93,7 @@ Para detenerla sin cambiar nada, ponga **Estado de la acción rápida** en *Canc
 | Tipo de acción rápida | En cada activo |
 |---|---|
 | *Cambio de estado de disponibilidad* | **Disponibilidad** pasa a ser el estado nuevo |
-| *Cambio de asignado* | **Cesionaria** pasa a ser el nuevo responsable, y **Empresa** la empresa del responsable |
+| *Cambio de asignado* | **Responsable** pasa a ser el nuevo responsable, y **Empresa** la empresa del responsable |
 | *Cambio de condición* | **Condición** pasa a ser la condición nueva |
 | *Informe de fallo* | un informe de fallo nuevo con el mismo tipo, causa, acción y detalles |
 
@@ -113,7 +113,7 @@ and create them once that is decided; until then the steps below start from an o
 1. Abra **Movimientos rápidos** y seleccione **Nuevo**.
 2. Elija **Asignación desde** y luego **Ubicación Desde**: quién tiene ahora los activos y dónde. Solo se pueden elegir las
    ubicaciones de esa persona.
-3. Elija **Cesionario a** y luego **Ubicación a**: quién los recibe y dónde.
+3. Elija **Responsable destino** y luego **Ubicación a**: quién los recibe y dónde.
 4. Seleccione **Guardar**. El **Estado del movimiento rápido** es *En progreso*.
 
 Al cambiar una persona se borra su ubicación, así que elija primero la persona.
@@ -136,7 +136,7 @@ create sets type Outbound and status Confirmed; the mapping from the quick move 
 
 Ponga el **Estado del movimiento rápido** y guarde:
 
-- *Completado* – cada activo toma como responsable la persona de **Cesionario a**, como ubicación la de **Ubicación a** y la
+- *Completado* – cada activo toma como responsable la persona de **Responsable destino**, como ubicación la de **Ubicación a** y la
   empresa del responsable. Queda *Listo para usar* y libre de nuevo. Los artículos llegan a **Ubicación a**: el movimiento de
   salida se completa y allí se recibe en el acto un movimiento de entrada.
 - *Cancelada* – los activos quedan *Listo para usar* y libres de nuevo, y los movimientos de artículos se cancelan.
@@ -162,9 +162,9 @@ Los movimientos de artículos están en **Piezas de repuesto y consumibles → M
 | Ve | Qué hacer |
 |---|---|
 | *El activo está reservado para otra transacción.* | Una orden retiene el activo. Termine o cancele primero esa orden, o use un cambio de condición, que también funciona con activos reservados. |
-| El activo no se ofrece en la línea | En los cambios de disponibilidad y de responsable, y en las transferencias rápidas, solo se pueden elegir activos libres; en un cambio de responsable, además, solo activos de las ubicaciones del nuevo responsable; en una transferencia rápida, solo activos de **Asignación desde**. Revise **Estado de la reserva**, **Cesionaria** y **Ubicación** del activo. |
+| El activo no se ofrece en la línea | En los cambios de disponibilidad y de responsable, y en las transferencias rápidas, solo se pueden elegir activos libres; en un cambio de responsable, además, solo activos de las ubicaciones del nuevo responsable; en una transferencia rápida, solo activos de **Asignación desde**. Revise **Estado de la reserva**, **Responsable** y **Ubicación** del activo. |
 | *Para completar la acción rápida, agregue líneas primero.* | Añada al menos un activo en **Líneas de acción rápida relacionadas** y luego complétela. |
 | Se puso un valor equivocado | Una acción rápida completada no se puede cambiar. Cree una acción rápida nueva con el valor correcto. |
-| No se puede elegir **Ubicación a** | Solo se ofrecen las ubicaciones de **Cesionario a**. Vincule primero a la persona con la ubicación. |
+| No se puede elegir **Ubicación a** | Solo se ofrecen las ubicaciones de **Responsable destino**. Vincule primero a la persona con la ubicación. |
 | La cantidad del artículo muestra un aviso | Pidió más que la **Cantidad disponible** en **Ubicación Desde**. Reduzca la cantidad o mueva el resto más tarde. |
 | Los activos no cambiaron después de completar | El cambio se ejecuta en segundo plano. Actualice el activo pasado un minuto; si nada ha cambiado, pida a su administrador que revise los flujos de las acciones rápidas. |

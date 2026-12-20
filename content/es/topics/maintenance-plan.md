@@ -20,7 +20,7 @@ Los valores disponibles provienen de la tabla «Tipos de mantenimiento», donde 
 
 ### Objeto {#plan-object}
 
-Seleccione si este plan de mantenimiento se aplica a activos o a ubicaciones. La elección determina qué objetos se registran, qué campos están disponibles en las condiciones del disparador y en los filtros, y para qué se crean las acciones.
+Seleccione si este plan de mantenimiento se aplica a activos o a ubicaciones. La elección determina qué objetos se inscriben, qué campos están disponibles en las condiciones del disparador y en los filtros, y para qué se crean las acciones.
 
 El objeto solo puede elegirse mientras se crea el plan y no puede cambiarse después. Los planes basados en ubicaciones son siempre de tipo Scheduled y, además de las propias ubicaciones, puede definir condiciones para los activos situados en ellas.
 

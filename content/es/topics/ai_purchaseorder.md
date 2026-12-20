@@ -25,7 +25,7 @@ mismas.
 
 | Etapa | Qué ocurre |
 |---|---|
-| **Crear Ordenes de compras** | la orden y sus líneas |
+| **Crear Orden de compra** | la orden y sus líneas |
 | **Etapa de aprobación** | solo si se aplica una política de aprobación |
 | **Confirmación del proveedor** | confirme que el proveedor aceptó la orden |
 | **Etapa de recepción** | reciba los activos y los artículos |

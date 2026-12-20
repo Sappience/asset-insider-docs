@@ -42,7 +42,7 @@ La lista se abre en **Órdenes de compra abiertas**. Otras vistas le ayudan a se
    - si quiere, **Modo de envío** – las condiciones de entrega acordadas con el proveedor (Incoterms).
 3. Seleccione **Guardar**. La orden recibe su número, por ejemplo *AIPO-00001112*.
 
-![Una nueva orden de compra en la etapa Crear Ordenes de compras](img/new-purchase-order.png)
+![Una nueva orden de compra en la etapa Crear Orden de compra](img/new-purchase-order.png)
 
 **Proveedor** y **Enviar a la ubicación** no se pueden cambiar después de guardar por primera vez. **Modo de envío** se bloquea
 en cuanto la orden se envía para aprobación o el proveedor la confirma.

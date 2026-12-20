@@ -29,11 +29,11 @@ detalles de referencia están en [Órdenes de transferencia](../../topics/ai_tra
 2. Seleccione **Nuevo** y rellene la etapa **Crear Orden De Transferencia**:
    - **Ubicación Desde** – de dónde salen los activos y los artículos;
    - **Ubicación a** – adónde van; debe ser distinta de **Ubicación Desde**;
-   - **Cesionario a** – la persona que recibe los activos. Rellene antes **Ubicación a**: solo se puede elegir a personas
+   - **Responsable destino** – la persona que recibe los activos. Rellene antes **Ubicación a**: solo se puede elegir a personas
      vinculadas a ella.
 3. Si quiere, añada **Empresa de transporte**, **Envío planificado**, **Recepción planificada** y **Modo de envío** (las
    condiciones de entrega, por ejemplo *EXW* o *DAP*).
-4. Seleccione **Guardar**. Las ubicaciones y **Cesionario a** ya no se pueden cambiar después.
+4. Seleccione **Guardar**. Las ubicaciones y **Responsable destino** ya no se pueden cambiar después.
 
 ![Una nueva orden de transferencia: ubicaciones, responsable y datos del transporte](img/new-transfer-order.png)
 
@@ -109,7 +109,7 @@ La recepción empieza cuando la orden está en *Enviado*. Puede recibir por part
 1. Cuando llega un activo, abra su línea en **Activos** y ponga **Estado de línea** en *Recibida*. Guarde. La línea recibe
    **Recibido el**, y el activo toma:
    - **Ubicación** = **Ubicación a**, y la empresa de esa ubicación;
-   - **Cesionaria** = **Cesionario a**;
+   - **Responsable** = **Responsable destino**;
    - la disponibilidad *Listo para usar*.
 2. Reciba cada artículo en **Artículos entrantes**: ábralo, introduzca la **Cantidad a recibir** y confirme. Vea
    [Recibir inventario](../../topics/ai_itemmovement.md#receive).
@@ -150,7 +150,7 @@ La pestaña **Aprobadores** muestra a quién se pidió la aprobación, y **Gasto
 | Ve | Qué hacer |
 |---|---|
 | El activo no aparece en **Activos** | No está en **Ubicación Desde** o no está libre: está reservado o en otra transacción. Compruebe la ubicación y la disponibilidad del activo. |
-| La persona no aparece en **Cesionario a** | Solo se puede elegir a personas vinculadas a **Ubicación a**. Vincule la persona a la ubicación o elija otra. |
+| La persona no aparece en **Responsable destino** | Solo se puede elegir a personas vinculadas a **Ubicación a**. Vincule la persona a la ubicación o elija otra. |
 | No se pueden añadir **Activos** ni **Artículos salientes** | El envío ha empezado o la orden se ha enviado para aprobación. Cree una segunda orden de transferencia para lo que falta. |
 | No se puede confirmar un artículo saliente | No hay suficiente inventario disponible en **Ubicación Desde**. Reduzca la cantidad o espere a que haya inventario. |
 | **Estado de línea** no se puede poner en *Recibida* | La orden aún no está en *Enviado*: primero envíe todas las líneas de activo y confirme todos los artículos salientes. |

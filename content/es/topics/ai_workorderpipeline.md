@@ -16,7 +16,7 @@ ubicaciones crean pipelines a partir de una **plantilla de pipeline**; también 
 - **Timelines** – **Fecha de inicio esperada**, **Duración esperada** y **Fecha límite esperada**.
 - **Execution** – **Fecha de inicio real** y **Fecha de finalización real**.
 - **Reporting** y **Work Orders** – un gráfico y la lista de las órdenes de trabajo del pipeline.
-- **Origin** – el **Plan de mantenimiento**, la **Línea de registro** y la **Plantilla de pipeline** de los que viene.
+- **Origin** – el **Plan de mantenimiento**, la **Línea de inscripción** y la **Plantilla de pipeline** de los que viene.
 
 El encabezado muestra el número de órdenes de trabajo, el coste total real y el estado.
 

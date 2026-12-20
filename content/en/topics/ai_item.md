@@ -40,9 +40,10 @@ The reserved, blocked and transit quantities are recalculated when stock changes
 
 ## Price and cost {#price}
 
-- **Last Purchase Price** – the unit price, taken from the group.
+- **Last Purchase Price** – starts as the group's unit price; each purchase order of the item replaces it with that order's
+  unit price.
 - **Total Amount** – the value of the stock: received amounts minus issued amounts.
-- **Average Cost** – Total Amount ÷ Total On Hand Quantity; when there is no stock, the unit price. New movements are valued at
+- **Average Cost** – Total Amount ÷ Total On Hand Quantity; when there is no stock, the Last Purchase Price. New movements are valued at
   the average cost.
 
 ## Transactions {#transactions}

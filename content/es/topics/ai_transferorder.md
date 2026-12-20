@@ -14,7 +14,7 @@ inventario.
 ## Crear una orden de transferencia {#create}
 
 1. Abra **Órdenes de transferencia** y seleccione **Nuevo**.
-2. Rellene **Ubicación Desde**, **Ubicación a** (deben ser distintas) y **Cesionario a**: la persona que recibe los activos.
+2. Rellene **Ubicación Desde**, **Ubicación a** (deben ser distintas) y **Responsable destino**: la persona que recibe los activos.
 3. Si quiere, añada **Empresa de transporte**, **Envío planificado**, **Recepción planificada** y **Modo de envío**.
 4. Seleccione **Guardar**. Las ubicaciones y el responsable ya no se pueden cambiar después.
 5. Añada los **Activos**: solo se pueden elegir activos libres de la ubicación de origen. Cada activo queda reservado para la
@@ -52,7 +52,7 @@ aprobado, la orden pasa a *Preparado*. Una orden rechazada o con tiempo agotado 
 Ponga cada línea de activo en *Recibida* cuando llegue el activo; puede recibir por partes. Un activo recibido toma:
 
 - **Ubicación** = la ubicación de destino, y su empresa;
-- **Cesionaria** (el responsable) = la persona de **Cesionario a**;
+- **Responsable** (el responsable) = la persona de **Responsable destino**;
 - las coordenadas de la ubicación;
 - *Listo para usar* y libre.
 

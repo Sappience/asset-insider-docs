@@ -12,7 +12,7 @@ rack los días 1 y 15 de cada mes. Cada campo se explica en [Planes de mantenimi
 
 ## Véalo en dos minutos {#video}
 
-![Los planes de mantenimiento en dos minutos: la lista de planes, un plan nuevo, disparador, acciones, configuración de registro y los activos registrados](video/maintenance-plans.webm)
+![Los planes de mantenimiento en dos minutos: la lista de planes, un plan nuevo, disparador, acciones, configuración de inscripción y los activos inscritos](video/maintenance-plans.webm)
 
 ## Antes de empezar {#before}
 
@@ -34,7 +34,7 @@ rack los días 1 y 15 de cada mes. Cada campo se explica en [Planes de mantenimi
    ![La lista Planes de mantenimiento](img/plans-list.png)
 
 2. Seleccione **Nuevo**. El plan empieza en su pestaña **General**, y el recuadro de arriba muestra los pasos que vienen:
-   **Crear plan**, **Disparador**, **Acciones**, **Registro** y **Activar**, con una lista de lo que aún necesita el paso actual.
+   **Crear plan**, **Disparador**, **Acciones**, **Inscripción** y **Activar**, con una lista de lo que aún necesita el paso actual.
 3. Rellene **Nombre** y **Tipo de mantenimiento** y, si quiere, una **Descripción**.
 4. Elija el **Objeto** (*Activo* o *Ubicación*) y el **Tipo** (*Calendario* o *Evento*). Ninguno de los dos se puede cambiar una
    vez creado el plan. Los planes de ubicaciones son siempre por calendario.
@@ -101,46 +101,46 @@ Abra la pestaña **Acciones**. Un plan por calendario tiene **Frecuencias de acc
 
 ![La pestaña Acciones: una frecuencia de acción que crea una orden de trabajo dos veces al mes](img/actions.png)
 
-## Configurar el registro {#enrollment-setup}
+## Configurar la inscripción {#enrollment-setup}
 
-Abra la pestaña **Configuración de registro**. Decide cómo entran los activos en el plan y cómo salen de él:
+Abra la pestaña **Configuración de inscripción**. Decide cómo entran los activos en el plan y cómo salen de él:
 
-- **Registro**: **Permitir registro manual**, **Registrar existente** (registra los activos que coinciden al activar) y
-  **Registrar nuevo** (registra los activos que empiezan a coincidir más tarde);
-- **Nuevo registro**: si un activo puede volver, a mano o automáticamente cuando termina su ciclo;
-- **Anulación de registro**: **Permitir anulación manual del registro**, y si un activo sale cuando
+- **Inscripción**: **Permitir inscripción manual**, **Inscribir existentes** (inscribe los activos que coinciden al activar) y
+  **Inscribir nuevos** (inscribe los activos que empiezan a coincidir más tarde);
+- **Reinscripción**: si un activo puede volver, a mano o automáticamente cuando termina su ciclo;
+- **Anulación de inscripción**: **Permitir anulación manual de la inscripción**, y si un activo sale cuando
   **Las condiciones del disparador ya no se cumplen**.
 
-La **Exclusion List**, junto a las opciones, contiene los activos que el plan nunca registra por sí mismo, aunque coincidan
+La **Exclusion List**, junto a las opciones, contiene los activos que el plan nunca inscribe por sí mismo, aunque coincidan
 ([Exclusion List](../../topics/maintenance-plan.md#exclusion-list)).
 
-![La pestaña Configuración de registro con la Exclusion List](img/enrollment-setup.png)
+![La pestaña Configuración de inscripción con la Exclusion List](img/enrollment-setup.png)
 
 ## Activar el plan {#activate}
 
-1. Seleccione **Activar**. La confirmación indica cuántos activos se registrarán.
-2. Confirme. El plan muestra *Activación en curso* mientras el motor de planes registra los activos en segundo plano, y luego
+1. Seleccione **Activar**. La confirmación indica cuántos activos se inscribirán.
+2. Confirme. El plan muestra *Activación en curso* mientras el motor de planes inscribe los activos en segundo plano, y luego
    *Activado*.
 
-Cada activo registrado recibe un **registro** con sus propias **líneas**: una por acción planificada, con su fecha. Un plan con
-**Registrar nuevo** busca cada día activos que empiezan a coincidir.
+Cada activo inscrito recibe una **inscripción** con sus propias **líneas**: una por acción planificada, con su fecha. Un plan con
+**Inscribir nuevos** busca cada día activos que empiezan a coincidir.
 
 Para volver a un paso anterior antes de activar, use **Volver a …** en el recuadro de los pasos. Desbloquea de nuevo ese paso.
 <!-- CHECK: should the guide name the security role or permission needed to activate a plan? -->
 
-## Seguir los activos registrados {#enrollments}
+## Seguir los activos inscritos {#enrollments}
 
-Abra la pestaña **Registros** de un plan activado.
+Abra la pestaña **Inscripciones** de un plan activado.
 
-![La pestaña Registros de un plan activado](img/enrollments.png)
+![La pestaña Inscripciones de un plan activado](img/enrollments.png)
 
-- Los botones de estado muestran los activos **Registrados**, **Registro en curso**, **Registro anulado** y
-  **Registro fallido**.
-- Seleccione un registro para abrirlo: sus líneas con sus fechas, estados y órdenes de trabajo.
-- **Nuevo registro** registra un activo a mano (cuando el plan permite el registro manual). **Anular registro** termina un
-  registro: sus líneas que no han empezado se cancelan; las órdenes de trabajo ya creadas se quedan. **Volver a registrar**
-  registra un activo de nuevo, o reintenta un registro fallido.
-- En un plan por evento, **Activos elegibles** muestra los activos que registrará el próximo evento
+- Los botones de estado muestran los activos **Inscritos**, **Inscripción en curso**, **Inscripción anulada** y
+  **Inscripción fallida**.
+- Seleccione una inscripción para abrirla: sus líneas con sus fechas, estados y órdenes de trabajo.
+- **Nueva inscripción** inscribe un activo a mano (cuando el plan permite la inscripción manual). **Anular inscripción** termina una
+  inscripción: sus líneas que no han empezado se cancelan; las órdenes de trabajo ya creadas se quedan. **Volver a inscribir**
+  inscribe un activo de nuevo, o reintenta una inscripción fallida.
+- En un plan por evento, **Activos elegibles** muestra los activos que inscribirá el próximo evento
   ([más](../../topics/maintenance-plan.md#eligible-assets)).
 
 Para un activo, su pestaña **MPP** muestra todos sus planes, líneas, cronología y costes
@@ -178,10 +178,10 @@ Un plan activado sigue funcionando mientras usted prepara un cambio en una **ver
 
 1. Seleccione **Editar plan de mantenimiento activo**. Un banner muestra el borrador, quién lo empezó y cuándo. Hay como máximo un
    borrador por plan.
-2. Cambie lo que necesite: acciones y elementos, ramas, filtros, eventos y la configuración de registro. El tipo de disparador, el
+2. Cambie lo que necesite: acciones y elementos, ramas, filtros, eventos y la configuración de inscripción. El tipo de disparador, el
    inicio del calendario, la duración y la ventana deslizante se quedan como están. **Nombre**, **Tipo de mantenimiento** y
    **Descripción** cambian directamente, sin borrador.
-3. Seleccione **Publicar borrador** y elija a quién llegan los cambios: *Solo registros nuevos* o *Registros nuevos y existentes*
+3. Seleccione **Publicar borrador** y elija a quién llegan los cambios: *Solo inscripciones nuevas* o *Inscripciones nuevas y existentes*
    (entonces solo cambian las líneas que no han empezado). O seleccione **Cancelar borrador** para descartar los cambios.
 
 **Versiones** muestra las versiones publicadas con lo que cambió en cada una; abra una para ver su configuración, de solo lectura
@@ -189,7 +189,7 @@ Un plan activado sigue funcionando mientras usted prepara un cambio en una **ver
 
 ![El Historial de versiones de un plan](img/versions.png)
 
-Para parar un plan, seleccione **Desactivar**. Usted elige si sus activos también dejan de estar registrados; si no, sus líneas en
+Para parar un plan, seleccione **Desactivar**. Usted elige si sus activos también dejan de estar inscritos; si no, sus líneas en
 cola se siguen ejecutando ([Desactivar](../../topics/maintenance-plan.md#deactivate)). Para otro tipo de disparador u otro inicio
 del calendario, copie el plan con **Guardar como** y configure la copia.
 
@@ -198,9 +198,9 @@ del calendario, copie el plan con **Guardar como** y configure la copia.
 | Ve | Qué hacer |
 |---|---|
 | No se puede seleccionar **Confirmar disparador** | Lea la lista del recuadro de los pasos: falta un campo del calendario, la pestaña **Filtros de activo** no tiene ninguna condición o tiene una sin terminar, o los filtros no están guardados. Una línea sobre los filtros o los eventos abre su pestaña. |
-| Ningún activo coincide, o la activación dice que no se registrará ninguno | Revise los filtros con **Vista previa**. En un plan con *Fecha de parámetro (dinámica)*, los activos sin esa fecha no se registran hasta que se rellena. |
-| Un activo que coincide no está registrado | Puede estar en la **Exclusion List** del plan, o **Registrar nuevo** está desactivado. Quítelo de la lista o regístrelo con **Nuevo registro**. |
-| **Registro fallido** | Abra el registro y lea su mensaje, corrija la causa y seleccione **Volver a registrar**. <!-- CHECK: where the page shows the reason of a failed enrollment (History tab or message on the enrollment). --> |
+| Ningún activo coincide, o la activación dice que no se inscribirá ninguno | Revise los filtros con **Vista previa**. En un plan con *Fecha de parámetro (dinámica)*, los activos sin esa fecha no se inscriben hasta que se rellena. |
+| Un activo que coincide no está inscrito | Puede estar en la **Exclusion List** del plan, o **Inscribir nuevos** está desactivado. Quítelo de la lista o inscríbalo con **Nueva inscripción**. |
+| **Inscripción fallida** | Abra la inscripción y lea su mensaje, corrija la causa y seleccione **Volver a inscribir**. <!-- CHECK: where the page shows the reason of a failed enrollment (History tab or message on the enrollment). --> |
 | Una línea se queda *En cola* y no aparece ninguna orden de trabajo | A la línea aún no le ha llegado la fecha: su fecha, movida por el **Desplazamiento de la acción**, todavía no ha pasado. Revise el tipo de acción y la **Plantilla de orden de trabajo** de la acción. |
 | No se puede cambiar el plan | Hay un trabajo en marcha para él (activación, publicación, creación de órdenes de trabajo): inténtelo de nuevo cuando termine. Un plan activado se cambia con **Editar plan de mantenimiento activo**. |
-| Los cambios no llegan a los activos | El borrador aún no está publicado, o se publicó para *Solo registros nuevos*. Publíquelo de nuevo con *Registros nuevos y existentes*. |
+| Los cambios no llegan a los activos | El borrador aún no está publicado, o se publicó para *Solo inscripciones nuevas*. Publíquelo de nuevo con *Inscripciones nuevas y existentes*. |

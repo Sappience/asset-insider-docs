@@ -49,7 +49,7 @@ Ambos se vinculan con las categorías y entre sí en sus pestañas **Asociados**
 
 La configuración de costes rellena por usted el centro de costes y el tipo de transacción. En la pestaña
 **Configuración de costos** de la categoría, añada una **Configuración de costes** por **Proceso** (por ejemplo
-*Ordenes de compras*, *Orden de trabajo*, *Enajenación*, *Costo de arrendamiento*, *Ingreso por alquiler* o *Consumo de artículos*)
+*Orden de compra*, *Orden de trabajo*, *Enajenación*, *Costo de arrendamiento*, *Ingreso por alquiler* o *Consumo de artículos*)
 con su **Centro de costes** y su **Tipo de costo**. Al elegir un activo o un grupo en una orden o una transacción, estos datos se
 rellenan a partir de la configuración de su categoría. La configuración pertenece a la unidad de negocio de su centro de costes:
 añada una configuración por categoría, proceso y unidad de negocio, y la aplicación toma la de la unidad de negocio del activo.

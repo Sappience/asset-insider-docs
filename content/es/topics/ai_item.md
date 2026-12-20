@@ -3,7 +3,7 @@ title: Artículos
 keys: [ai_item]
 area: items
 order: 10
-source-hash: ed1b4a52abcb
+source-hash: 6a124d0e8f3b
 ---
 
 Los artículos son piezas de repuesto, consumibles y herramientas que se guardan en inventario. Ábralos desde
@@ -44,9 +44,10 @@ detrás.
 
 ## Precio y coste {#price}
 
-- **Último precio de compra** – el precio unitario, tomado del grupo.
+- **Último precio de compra** – empieza como el precio unitario del grupo; cada orden de compra del artículo lo
+  sustituye por el precio unitario de esa orden.
 - **Importe total** – el valor del inventario: importes recibidos menos importes entregados.
-- **Costo promedio** – Importe total ÷ Cantidad total disponible; cuando no hay inventario, el precio unitario. Los movimientos
+- **Costo promedio** – Importe total ÷ Cantidad total disponible; cuando no hay inventario, el último precio de compra. Los movimientos
   nuevos se valoran al costo promedio.
 
 ## Transacciones {#transactions}

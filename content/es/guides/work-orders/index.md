@@ -58,7 +58,7 @@ Empiece como empiece, a partir de ahí la gestiona de la misma manera.
    ![Una orden de trabajo planificada: la etapa Programación, la asignación y los cronogramas](img/work-order-planned.png)
 
 3. Abra la pestaña **Recursos**. **Asignados** tiene una fila por cada persona que necesita el trabajo, con un **Rol** y las
-   **Horas de trabajo estimadas**. Abra cada fila sin persona y elija la **Cesionaria** (la persona asignada). **Elementos**
+   **Horas de trabajo estimadas**. Abra cada fila sin persona y elija la **Responsable** (la persona asignada). **Elementos**
    muestra los artículos que consume el trabajo, tomados de la ubicación de ejecución.
 
    ![La pestaña Recursos: el asignado y el artículo del mantenimiento de una impresora](img/resources.png)

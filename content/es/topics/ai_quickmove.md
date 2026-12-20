@@ -13,7 +13,7 @@ envía.
 ## Crear una transferencia rápida {#create}
 
 1. Elija **Asignación desde** y **Ubicación Desde**: quién tiene ahora los activos y dónde.
-2. Elija **Cesionario a** y luego **Ubicación a**: quién los recibe y dónde.
+2. Elija **Responsable destino** y luego **Ubicación a**: quién los recibe y dónde.
 3. Seleccione **Guardar**.
 4. Añada los **Activos**: solo se pueden elegir activos libres del responsable de origen. Cada uno queda reservado para la
    transferencia rápida.
@@ -23,7 +23,7 @@ envía.
 
 Ponga **Estado del movimiento rápido** en:
 
-- **Completado** – cada activo toma como responsable la persona de **Cesionario a**, como ubicación la de **Ubicación a** y la
+- **Completado** – cada activo toma como responsable la persona de **Responsable destino**, como ubicación la de **Ubicación a** y la
   empresa del nuevo responsable, y vuelve a estar *Listo para usar* y libre. Los artículos se mueven.
 - **Cancelada** – los activos vuelven a estar libres y los movimientos de elementos se cancelan.
 

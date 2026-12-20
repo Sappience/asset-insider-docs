@@ -45,7 +45,7 @@ No las crea usted. Aparecen cuando el proceso llega al paso indicado.
 
 | Cuándo | Tema | Tipo de flujo de caja | Origen del costo |
 |---|---|---|---|
-| se recibe un activo comprado | Acquisition (adquisición) | *Costo* | *Ordenes de compras* |
+| se recibe un activo comprado | Acquisition (adquisición) | *Costo* | *Orden de compra* |
 | se consumen artículos en un activo | el artículo y su cantidad | *Costo* | *Consumo* |
 | se completa una orden de trabajo | las horas trabajadas por cada asignado y un **Cost Adjustment** (ajuste de coste) por cualquier diferencia con el total confirmado | *Costo* | *Orden de trabajo* |
 | se firma un contrato de arrendamiento o alquiler, y en cada periodo de pago | el pago inicial y luego cada cuota | *Costo* o *Ingresos* | *Contrato* |
@@ -102,7 +102,7 @@ a las categorías.
 
    ![La pestaña Configuración de costos de una categoría: una fila por unidad de negocio y proceso](img/cost-setup.png)
 
-2. Seleccione **Nuevo Configuración de costes** y rellene la **Categoría**, el **Proceso** – por ejemplo *Ordenes de compras*,
+2. Seleccione **Nuevo Configuración de costes** y rellene la **Categoría**, el **Proceso** – por ejemplo *Orden de compra*,
    *Orden de trabajo*, *Enajenación*, *Costo de arrendamiento*, *Ingreso por alquiler* o *Consumo de artículos* –, el
    **Centro de costes** y el **Tipo de costo**.
 3. Seleccione **Guardar**.
