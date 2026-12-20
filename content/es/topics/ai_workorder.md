@@ -3,7 +3,7 @@ title: Órdenes de trabajo
 keys: [ai_workorder, ai_task, ai_assignee, ai_failurereport, ai_workorderline, ai_bpf_workorder, work-orders, ai-dialogs]
 area: maintenance
 order: 10
-source-hash: ebdc7caeab52
+source-hash: 1e002d46031a
 ---
 
 Una orden de trabajo registra un trabajo sobre un activo: qué, dónde, quién, para cuándo y con qué coste. Se abren desde
@@ -139,11 +139,8 @@ tiempo, así que los gastos no los incluyen y no se cuenta dos veces.
 
 ## Aprobaciones {#approvals}
 
-Cuando se aplica una política de aprobación, **Enviar para aprobación** en la etapa **Aprobación** envía la orden a los aprobadores de
-la política: primero a quienes aprueban en paralelo, luego a los aprobadores secuenciales uno tras otro. **Estado de aprobación**
-muestra en qué punto está: Enviado mientras los aprobadores responden, luego Aprobado (con la **Fecha de aprobación**), Rechazado,
-Tiempo agotado o No se encontraron aprobadores. La aprobación nunca cambia el estado de la propia orden. Al terminar, **Enviar para
-aprobación** vuelve a No, así que la orden se puede enviar de nuevo.
+Cuando se aplica una política de aprobación, la etapa **Aprobación** envía la orden a sus aprobadores. **Estado de aprobación** muestra
+en qué punto está, por ejemplo Enviado, Rechazado, Tiempo agotado o No se encontraron aprobadores. Una orden rechazada se cancela.
 
 ## Origen e informes de fallo {#origin}
 

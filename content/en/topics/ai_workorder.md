@@ -135,10 +135,8 @@ in the time cost, so the expenses leave them out and it is not counted twice.
 
 ## Approvals {#approvals}
 
-When an approval policy applies, **Send for Approval** in the **Approval** stage sends the work order to the policy's approvers: first
-those who approve in parallel, then the sequential approvers one by one. **Approval Status** shows where it stands: Submitted while
-the approvers answer, then Approved (with the **Approval Date**), Rejected, Timed Out or No Approvers Found. The approval never
-changes the work order's own status. When it ends, **Send for Approval** goes back to No, so the work order can be sent again.
+When an approval policy applies, the **Approval** stage sends the work order to its approvers. **Approval Status** shows where it
+stands, for example Submitted, Rejected, Timed Out or No Approvers Found. A rejected work order is canceled.
 
 ## Origin and failure reports {#origin}
 
