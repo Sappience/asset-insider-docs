@@ -133,11 +133,6 @@ When the order is completed, a cost record is booked for each assignee's work, a
 between the confirmed and the calculated total. The records for the assignees' work are marked **Labour**: that work is already
 in the time cost, so the expenses leave them out and it is not counted twice.
 
-## Approvals {#approvals}
-
-When an approval policy applies, the **Approval** stage sends the work order to its approvers. **Approval Status** shows where it
-stands, for example Submitted, Rejected, Timed Out or No Approvers Found. A rejected work order is canceled.
-
 ## Origin and failure reports {#origin}
 
 The **Origin** tab shows where an automatic order came from: the **Trigger**, and the **Maintenance Plan**, **Enrollment Line**,
