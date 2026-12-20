@@ -2,7 +2,7 @@
 title: Guía de verificaciones de inventario
 area: inventory-checks
 order: 10
-source-hash: c499326a9e08
+source-hash: fde4af7aab9a
 ---
 
 Esta guía muestra cómo contar lo que hay en una ubicación con una verificación de inventario: planifica la verificación, la inicia
@@ -112,9 +112,8 @@ muestra los artículos de la ubicación. Su **Cantidad solicitada** es el stock 
 
 ![Artículos de la lista de inventario: cantidad solicitada y contada](img/item-counts.png)
 
-Rellene **Cantidad** para cada artículo, también cuando el recuento coincide.
-<!-- CHECK: an item row left without Quantity – the flow Item-ItemMovement-GeneralAdjustment can't work out the difference
-(sub of an empty value), so the stock is released but not adjusted. -->
+Rellene **Cantidad** para cada artículo, también cuando el recuento coincide. Un artículo sin **Cantidad** cuenta como
+no contado: su stock se libera sin cambios, sin baja de inventario.
 
 ## Revisar y completar {#complete}
 
@@ -145,9 +144,6 @@ queda de solo lectura:
 | **Foto del activo** | pasa a ser la foto del activo |
 | Artículo contado de menos | el stock se desbloquea y la diferencia se registra como **Cancelación / Castigo contable** |
 | Artículo contado de más | el stock se desbloquea y la diferencia se registra como **Poner en inventario** |
-
-<!-- CHECK: a line whose asset was already Missing before the check becomes Ready for Use also when it is marked Missing again
-(flow INV-FinalComplete, branch "If Asset Previous Condition eq Missing" doesn't look at the line status). -->
 
 Cada cambio queda registrado en el historial del activo. Más en
 [Disponibilidad, condición y reserva](../../topics/ai_asset.md#status) y [Cantidades](../../topics/ai_item.md#quantities).

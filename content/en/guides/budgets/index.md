@@ -141,5 +141,6 @@ A cost that finds no line stays without **Budget Line**: it is unbudgeted. More 
 | **P&L Center** or **Transaction Type** offers nothing | The P&L centers aren't linked to the business unit, or the transaction types to the P&L center. Check the [cost setup](../../topics/ai_cost.md#setup). |
 | A budget line isn't offered on a request line | Only lines of the request's budget and capital type with **Line Status** *Created* and an asset group are offered. A line already in a request isn't offered again. |
 | **Request** or **Disposal** isn't in the command bar | Select at least one line first. |
+| *The selected budget lines are already completed.* | None of the selected lines can be requested or disposed of any more. Select other lines. |
 | A cost has no **Budget Line** | No value line matches its business unit, P&L center, transaction type and month. Add a value line for it, or leave it as unbudgeted spending. |
 | **Total Actual Amount** doesn't show a new cost yet | Totals are refreshed in the background. Select the refresh icon next to the total. |

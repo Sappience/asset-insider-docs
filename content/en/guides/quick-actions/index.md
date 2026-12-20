@@ -53,10 +53,8 @@ transaction.* A failure report for one asset is made with a [service request](..
    | *Availability Status Change* | **New Availability Status** – *Available for Transfer*, *In Use*, *Ready for Use*, *For Warranty Repair* or *For Out Of Warranty Repair* |
    | *Assignee Change* | **New Assignee** – the person who gets the assets |
    | *Condition Change* | **New Condition** – *Operational*, *Faulty*, *Broken* or *Non-repairable* |
-   | *Failure Report* | **Failure Report** – select **+ New** and describe the failure: type, cause, action and details |
-
-   <!-- CHECK: the Failure Report lookup is filtered to show no existing records (Sdk.FRPresearch: createdon null), so only
-   "+ New" works – confirm this is how users create it. -->
+   | *Failure Report* | **Failure Report** – pick one of the assets' failure reports, or select **+ New** and describe the failure: type,
+   cause, action and details |
 
 3. Select **Save**. The type and the new value can't be changed afterwards.
 

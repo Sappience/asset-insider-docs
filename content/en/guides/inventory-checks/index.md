@@ -104,9 +104,8 @@ When **Items Counting** is on, **Inventory List Items** on the **Inventory List*
 
 ![Inventory List Items: requested and counted quantity](img/item-counts.png)
 
-Fill in **Quantity** for every item, also when the count matches.
-<!-- CHECK: an item row left without Quantity – the flow Item-ItemMovement-GeneralAdjustment can't work out the difference
-(sub of an empty value), so the stock is released but not adjusted. -->
+Fill in **Quantity** for every item, also when the count matches. An item left without **Quantity** counts as
+not counted: its stock is released unchanged, with no write-off.
 
 ## Review and complete {#complete}
 
@@ -137,9 +136,6 @@ When **Complete Inventory** is set, the check updates the assets and items, and 
 | **Asset Photo** | becomes the asset's photo |
 | Item counted lower | the stock is unblocked and the difference is booked as a **Write-off** |
 | Item counted higher | the stock is unblocked and the difference is booked as **Put in stock** |
-
-<!-- CHECK: a line whose asset was already Missing before the check becomes Ready for Use also when it is marked Missing again
-(flow INV-FinalComplete, branch "If Asset Previous Condition eq Missing" doesn't look at the line status). -->
 
 Every change is recorded on the asset's history. More in [Availability, condition and reservation](../../topics/ai_asset.md#status)
 and [Quantities](../../topics/ai_item.md#quantities).

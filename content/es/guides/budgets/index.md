@@ -2,7 +2,7 @@
 title: Guía de presupuestos
 area: budgets
 order: 10
-source-hash: 6e2579e665eb
+source-hash: 054fd0e38749
 ---
 
 Esta guía muestra cómo planificar el gasto de un año en activos y seguirlo: crea un [presupuesto](../../topics/ai_budget.md),
@@ -152,5 +152,6 @@ Un coste que no encuentra línea se queda sin **Línea presupuestaria**: no est�
 | **Centro de costes** o **Tipo de costo** no ofrece nada | Los centros de costes no están vinculados a la unidad de negocio, o los tipos de costo al centro de costes. Revise la [configuración de costes](../../topics/ai_cost.md#setup). |
 | No se ofrece una línea presupuestaria en una línea de solicitud | Solo se ofrecen líneas del presupuesto y del tipo de capital de la solicitud con **Estado de línea** *Creado* y un grupo de activos. Una línea que ya está en una solicitud no se vuelve a ofrecer. |
 | **Solicitud** o **Enajenación** no está en la barra de comandos | Seleccione primero al menos una línea. |
+| *Las líneas presupuestarias seleccionadas ya están completadas.* | Ninguna de las líneas seleccionadas se puede solicitar o enajenar ya. Seleccione otras líneas. |
 | Un coste no tiene **Línea presupuestaria** | Ninguna línea de valor coincide con su unidad de negocio, centro de costes, tipo de costo y mes. Añada una línea de valor para él o déjelo como gasto no presupuestado. |
 | **Importe total real** todavía no muestra un coste nuevo | Los totales se actualizan en segundo plano. Seleccione el icono de actualizar junto al total. |

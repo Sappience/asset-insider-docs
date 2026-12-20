@@ -2,7 +2,7 @@
 title: Guía de enajenaciones
 area: disposals
 order: 10
-source-hash: 012dba6a8181
+source-hash: 84a603950851
 ---
 
 Esta guía muestra cómo retirar un activo del uso: crea una enajenación para el activo, elige qué pasa con él, la envía para
@@ -81,6 +81,7 @@ Una enajenación completada cambia el activo por sí sola:
 
 - el activo queda marcado como **Dado de baja**, con el escenario de enajenación, y pasa a inactivo: ya no aparece en las vistas
   de activos activos;
+- su **Disponibilidad** pasa a *Dado de baja*;
 - su pestaña **Ciclo vital** muestra la enajenación en **Disposal Info**;
 - vuelve a estar libre: ninguna transacción lo retiene;
 - se quita de sus planes de mantenimiento, y sus órdenes de trabajo abiertas se cancelan con el motivo *Disposed*;

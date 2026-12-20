@@ -78,6 +78,7 @@ A completed disposal changes the asset by itself:
 
 - the asset is marked **Disposed**, with the disposal scenario, and made inactive – it no longer shows in the active asset
   views;
+- its **Availability** becomes *Disposed*;
 - its **Lifecycle** tab shows the disposal under **Disposal Info**;
 - it is free again – no transaction holds it;
 - it is taken out of its maintenance plans, and its open work orders are canceled with the reason *Disposed*;

@@ -2,7 +2,7 @@
 title: Guía de acciones rápidas
 area: quick-actions
 order: 10
-source-hash: 4169ca532bea
+source-hash: c9f54fbb0b11
 ---
 
 Esta guía muestra cómo hacer cambios sencillos en los activos sin una orden. Una **acción rápida** cambia una sola cosa en un
@@ -57,10 +57,8 @@ Si el activo está reservado, un cambio de disponibilidad o de responsable se re
    | *Cambio de estado de disponibilidad* | **Nuevo estado de disponibilidad** – *Disponible para transferencia*, *En uso*, *Listo para usar*, *Para reparación en garantía* o *Para reparación fuera de garantía* |
    | *Cambio de asignado* | **Nuevo asignado** – la persona que recibe los activos |
    | *Cambio de condición* | **Nueva condición** – *Operativo*, *Defectuoso*, *Roto* o *No reparable* |
-   | *Informe de fallo* | **Informe de fallo** – seleccione **+ Nuevo** y describa la falla: tipo, causa, acción y detalles |
-
-   <!-- CHECK: the Failure Report lookup is filtered to show no existing records (Sdk.FRPresearch: createdon null), so only
-   "+ New" works – confirm this is how users create it. -->
+   | *Informe de fallo* | **Informe de fallo** – elija uno de los informes de fallo de los activos o seleccione **+ Nuevo** y describa la
+   falla: tipo, causa, acción y detalles |
 
 3. Seleccione **Guardar**. El tipo y el valor nuevo ya no se pueden cambiar después.
 

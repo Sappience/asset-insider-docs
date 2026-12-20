@@ -2,7 +2,7 @@
 title: Ръководство за проверки на инвентара
 area: inventory-checks
 order: 10
-source-hash: c499326a9e08
+source-hash: fde4af7aab9a
 ---
 
 Това ръководство показва как с проверка на инвентара се преброява това, което е на едно местоположение: планирате проверката,
@@ -111,9 +111,8 @@ source-hash: c499326a9e08
 
 ![Артикули от списъка на инвентара: заявено и преброено количество](img/item-counts.png)
 
-Попълнете **Количество** за всеки артикул, също и когато броят съвпада.
-<!-- CHECK: an item row left without Quantity – the flow Item-ItemMovement-GeneralAdjustment can't work out the difference
-(sub of an empty value), so the stock is released but not adjusted. -->
+Попълнете **Количество** за всеки артикул, също и когато броят съвпада. Артикул без **Количество** се смята за
+непреброен: наличността му се освобождава непроменена, без отписване.
 
 ## Преглед и завършване {#complete}
 
@@ -145,9 +144,6 @@ source-hash: c499326a9e08
 | **Снимка на актив** | става снимката на актива |
 | Артикул, преброен по-малко | наличността се отблокира, а разликата се осчетоводява като **Отписване** |
 | Артикул, преброен повече | наличността се отблокира, а разликата се осчетоводява като **Прибери в наличност** |
-
-<!-- CHECK: a line whose asset was already Missing before the check becomes Ready for Use also when it is marked Missing again
-(flow INV-FinalComplete, branch "If Asset Previous Condition eq Missing" doesn't look at the line status). -->
 
 Всяка промяна се записва в историята на актива. Повече в [Наличност, състояние и резервация](../../topics/ai_asset.md#status)
 и [Количества](../../topics/ai_item.md#quantities).
