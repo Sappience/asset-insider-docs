@@ -13,7 +13,7 @@ está hecho. Los detalles están en [Solicitudes de servicio](../../topics/ai_se
 
 - Cualquiera que pueda abrir **Solicitudes de servicio** puede informar de un problema. Para crear la orden de trabajo hace falta
   el rol **AI - Maintenance Agent** o **AI - Maintenance Manager**.
-- Las listas **Categoría de servicio**, **Subcategoría de servicio** y **Tipo de falla** se configuran en los ajustes de
+- Las listas **Categoría de servicio**, **Subcategoría de servicio** y **Tipo de fallo** se configuran en los ajustes de
   mantenimiento. Vea [Categorías de servicio](../../topics/ai_servicerequest.md#categories).
 - Tenga a mano los datos del activo: su nombre o número y, si puede, una foto del problema.
 
@@ -28,7 +28,7 @@ está hecho. Los detalles están en [Solicitudes de servicio](../../topics/ai_se
    - **Prioridad** – *Bajo*, *Medio*, *Importante* o *Urgente*; ayuda al equipo de mantenimiento a decidir qué atender primero;
    - **Categoría de servicio** y luego **Subcategoría de servicio** – qué tipo de servicio hace falta. Solo se ofrecen las
      subcategorías de la categoría elegida;
-   - **Tipo de falla** – para una falla, qué ha fallado. Solo se ofrecen los tipos de falla de la subcategoría elegida;
+   - **Tipo de fallo** – para una falla, qué ha fallado. Solo se ofrecen los tipos de falla de la subcategoría elegida;
    - **Descripción** – qué ve, dónde y desde cuándo;
    - **Foto**, si ayuda.
 3. Seleccione **Guardar**. La solicitud recibe su número y el **Estado de la solicitud de servicio** *Creado*.
@@ -46,7 +46,7 @@ Mientras no la envíe, puede cambiarlo todo.
 ![La confirmación Enviar solicitud de servicio](img/submit-confirm.png)
 
 La solicitud pasa a *Enviado*: **Enviado el** muestra cuándo, y la barra del proceso de negocio pasa a la etapa **Evaluación**.
-Si rellenó un **Tipo de falla**, al mismo tiempo se crea un **Informe de fallo** para el activo, vinculado a la solicitud.
+Si rellenó un **Tipo de fallo**, al mismo tiempo se crea un **Informe de fallo** para el activo, vinculado a la solicitud.
 
 Después de enviarla, los datos ya no se pueden cambiar. Solo se puede rellenar todavía un **Activo** vacío.
 
@@ -67,7 +67,7 @@ seleccione ningún botón.
 ![Una solicitud de servicio enviada, con Crear orden de trabajo](img/submitted-request.png)
 
 1. Seleccione **Crear orden de trabajo**. Se abre una orden de trabajo nueva con el **Activo** de la solicitud, su prioridad
-   como **Prioridad de la orden de trabajo**, su descripción como **Descripción de la orden de trabajo**, su **Tipo de falla** y
+   como **Prioridad de la orden de trabajo**, su descripción como **Descripción de la orden de trabajo**, su **Tipo de fallo** y
    su **Informe de fallo** ya rellenados. Puede cambiarlos.
 2. Rellene la orden de trabajo: si quiere, una **Plantilla de la orden de trabajo**, y luego **Tipo de orden de trabajo**,
    **Prioridad de la orden de trabajo**, **Fecha de inicio esperada**, **Fecha de vencimiento esperada** y los demás campos que
@@ -146,7 +146,7 @@ them (and whether they belong in this guide) before publishing. -->
 | Ve | Qué hacer |
 |---|---|
 | No hay botón **Enviar** | La solicitud ya está enviada, o no la creó usted. Solo la persona que la creó (o un administrador) puede enviarla. |
-| **Subcategoría de servicio** o **Tipo de falla** no ofrece nada que encaje | Revise primero la **Categoría de servicio**: solo se ofrecen sus subcategorías y los tipos de falla de estas. Pida a su administrador que añada el que falta en los ajustes de mantenimiento. |
+| **Subcategoría de servicio** o **Tipo de fallo** no ofrece nada que encaje | Revise primero la **Categoría de servicio**: solo se ofrecen sus subcategorías y los tipos de falla de estas. Pida a su administrador que añada el que falta en los ajustes de mantenimiento. |
 | Necesita cambiar una solicitud enviada | Los datos quedan bloqueados después de **Enviar**. Cancélela con un motivo e informe del problema de nuevo. |
 | No hay botón **Crear orden de trabajo** | La solicitud debe estar *Enviado* y tener un **Activo**, y usted necesita el rol AI - Maintenance Agent o AI - Maintenance Manager. |
 | **No se permiten acciones manuales.** | Las etapas de la barra del proceso de negocio no se pueden mover a mano. Use **Enviar**, **Crear orden de trabajo** o **Cancelar**. |

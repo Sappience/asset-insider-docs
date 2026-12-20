@@ -17,11 +17,11 @@ envía.
 3. Seleccione **Guardar**.
 4. Añada los **Activos**: solo se pueden elegir activos libres del responsable de origen. Cada uno queda reservado para la
    transferencia rápida.
-5. Añada el inventario que se entrega en **Elementos**.
+5. Añada el inventario que se entrega en **Artículos**.
 
 ## Completar o cancelar {#status}
 
-Ponga **Estado del movimiento rápido** en:
+Ponga **Estado de la transferencia rápida** en:
 
 - **Completado** – cada activo toma como responsable la persona de **Responsable destino**, como ubicación la de **Ubicación a** y la
   empresa del nuevo responsable, y vuelve a estar *Listo para usar* y libre. Los artículos se mueven.

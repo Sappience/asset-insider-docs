@@ -7,7 +7,7 @@ source-hash: 9d75f996e66b
 ---
 
 Un movimiento de elemento registra la entrada o salida de inventario de un [artículo](ai_item.md) en una ubicación. Ábralos desde
-**Piezas de repuesto y consumibles → Movimientos de elementos**, o desde la lista **Transacciones** de un artículo. La mayoría de
+**Piezas de repuesto y consumibles → Movimientos de artículos**, o desde la lista **Transacciones** de un artículo. La mayoría de
 los movimientos los crean las transacciones (órdenes de compra, órdenes de transferencia, transferencias rápidas, órdenes de
 trabajo y verificaciones de inventario), así que rara vez se crea uno a mano.
 
@@ -18,9 +18,9 @@ trabajo y verificaciones de inventario), así que rara vez se crea uno a mano.
 | **Entrante** | el inventario llega a la ubicación (recepción de una orden de compra o de una orden de transferencia) |
 | **Saliente** | el inventario sale de la ubicación (una orden de transferencia o una transferencia rápida) |
 | **Consumo** | el inventario se usa, por ejemplo en una orden de trabajo o en un activo |
-| **Bloquear** | el inventario se congela mientras una verificación de inventario lo cuenta |
-| **Cancelación / Castigo contable** | el inventario se retira después de que un recuento encontrara menos |
-| **Poner en inventario** | el inventario se añade después de que un recuento encontrara más |
+| **Bloqueo** | el inventario se congela mientras una verificación de inventario lo cuenta |
+| **Baja contable** | el inventario se retira después de que un recuento encontrara menos |
+| **Ingreso en inventario** | el inventario se añade después de que un recuento encontrara más |
 
 **Transacción** muestra a qué transacción pertenece el movimiento.
 
@@ -60,9 +60,9 @@ Si pide más de lo disponible, el formulario le avisa.
 
 ## Recuentos de inventario {#counts}
 
-Cuando empieza una verificación de inventario, un movimiento **Bloquear** congela el inventario disponible de cada artículo que
+Cuando empieza una verificación de inventario, un movimiento **Bloqueo** congela el inventario disponible de cada artículo que
 cuenta. Cuando la verificación se completa, el inventario se libera, y la diferencia entre la cantidad contada y la esperada se
-registra como un movimiento **Poner en inventario** o **Cancelación / Castigo contable**.
+registra como un movimiento **Ingreso en inventario** o **Baja contable**.
 
 ## Cancelar un movimiento {#cancel}
 

@@ -49,14 +49,14 @@ en cuanto la orden se envía para aprobación o el proveedor la confirma.
 
 ## Añadir lo que compra {#lines}
 
-La pestaña **General** tiene dos cuadrículas: **Activos** y **Elementos**. Cada fila es un grupo que compra.
+La pestaña **General** tiene dos cuadrículas: **Activos** y **Artículos**. Cada fila es un grupo que compra.
 
-1. En **Activos** (o **Elementos**), seleccione **Nuevo**. <!-- CHECK: exact label of the subgrid's add button (New / + New Purchase Order Item) -->
+1. En **Activos** (o **Artículos**), seleccione **Nuevo**. <!-- CHECK: exact label of the subgrid's add button (New / + New Purchase Order Item) -->
 2. Elija el **Grupo**. El tipo de grupo, el **Precio unitario** y los datos de garantía se rellenan a partir del grupo.
 3. Introduzca la **Cantidad ordenada**. Para los artículos se admiten decimales y el **Precio unitario** es obligatorio.
 4. Para los activos, si quiere, rellene:
-   - **Centro de costes** y **Tipo de costo** – pasan al coste de adquisición de cada activo recibido;
-   - **Tiene garantia**, con **Duración de la garantía (en meses)** y **Proveedor de servicios de garantía** – se crea una
+   - **Centro de costes** y **Tipo de transacción** – pasan al coste de adquisición de cada activo recibido;
+   - **Tiene garantía**, con **Duración de la garantía (en meses)** y **Proveedor de servicios de garantía** – se crea una
      garantía cuando se recibe el primer activo; vea
      [Garantías desde pedidos de compra](../../topics/ai_warranty.md#from-purchase-orders);
    - los datos de la factura (**Fecha de factura**, **Número de factura**, **Enlace a la factura**) – cada activo recibido de la
@@ -68,7 +68,7 @@ La pestaña **General** tiene dos cuadrículas: **Activos** y **Elementos**. Cad
 
 ![Una orden de compra con los totales del encabezado, las etapas y las líneas de activos](img/purchase-order.png)
 
-Seleccione una fila en **Activos** o **Elementos** para abrir esa línea.
+Seleccione una fila en **Activos** o **Artículos** para abrir esa línea.
 
 ![Una línea de orden de compra: grupo, cantidad, precio y categoría](img/purchase-order-item.png)
 
@@ -130,7 +130,7 @@ Un número de serie debe ser único: no se puede guardar si otro activo u otra l
 
 ## Recibir artículos {#receive-items}
 
-1. Abra la orden de compra y seleccione la fila del artículo en **Elementos**.
+1. Abra la orden de compra y seleccione la fila del artículo en **Artículos**.
 2. Abra su **Movimiento de artículos**.
 3. Introduzca la **Cantidad a recibir** y seleccione **Confirmar**. Puede recibir por partes.
 

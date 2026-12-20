@@ -39,18 +39,18 @@ de vuelta a su panel y a los registros que abrió o ancló. Debajo, las páginas
 | **Tareas** | **Acciones rápidas**, **Solicitudes de servicio**, **Verificaciones de inventario**, **Enajenaciones** |
 | **Activos** | **Activos**, **Grupos**, **Categorías** |
 | **Partes interesadas** | **Empresas**, **Ubicaciones**, **Personas** |
-| **Piezas de repuesto y consumibles** | **Todos los artículos**, **Movimientos de elementos** |
+| **Piezas de repuesto y consumibles** | **Todos los artículos**, **Movimientos de artículos** |
 
 Solo ve las páginas que permite su rol de seguridad.
 
 El selector de áreas, en la parte inferior del mapa del sitio, cambia el área:
 
 - **Menú principal**: el trabajo diario de arriba;
-- **Ajustes**: políticas de aprobación, parámetros, presupuestos, configuración del mantenimiento, plantillas, usuarios y
+- **Configuración**: políticas de aprobación, parámetros, presupuestos, configuración del mantenimiento, plantillas, usuarios y
   equipos; sobre todo para administradores. Consulte la [Guía de administración](../administration/index.md);
 - **Ayuda y soporte**: el **Centro de ayuda**, **Acerca de** y el **Portal del Cliente**. Consulte [Obtener ayuda](#help).
 
-![El selector de áreas: Menú principal, Ajustes, Ayuda y soporte](img/area-switcher.png)
+![El selector de áreas: Menú principal, Configuración, Ayuda y soporte](img/area-switcher.png)
 
 Seleccione **≡** en la parte superior del mapa del sitio para contraerlo y dar más espacio a la página.
 
@@ -96,8 +96,8 @@ Seleccione un registro de una lista para abrir su formulario. El formulario tien
 - el **encabezado**, con el nombre del registro y algunos campos clave;
 - la **barra de comandos**, con los botones de este registro: **Guardar**, **Nuevo**, **Desactivar**, **Ayuda** y los botones del
   proceso;
-- **pestañas** que agrupan los campos: en un activo, **General**, **Información de compra**, **Garantía**, **Ciclo vital**,
-  **Parámetros**, **Informes de fallos**, **MPP**, **Mantenimiento**, **Presupuesto**, **Costes**, **Cronología (nueva)** y
+- **pestañas** que agrupan los campos: en un activo, **General**, **Información de compra**, **Garantía**, **Ciclo de vida**,
+  **Parámetros**, **Informes de fallos**, **MPP**, **Mantenimiento**, **Presupuesto**, **Costes**, **Cronología** y
   **Notas y documentos**. Más en [Activos](../../topics/ai_asset.md#tabs).
 
 ![Un formulario de activo con su encabezado, su barra de comandos y sus pestañas](img/record-form.png)

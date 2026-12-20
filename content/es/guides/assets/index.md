@@ -60,11 +60,11 @@ Las otras pestañas:
 |---|---|
 | **Información de compra** | proveedor, fechas de compra y de factura, precio, y la orden de compra o el arrendamiento/alquiler del que procede el activo |
 | **Garantía** | si el activo tiene garantía, hasta cuándo, y sus [acuerdos de garantía](../../topics/ai_warranty.md) |
-| **Ciclo vital** | las fechas del activo, su plan de baja y, una vez dado de baja, la enajenación – vea [más abajo](#lifecycle) |
+| **Ciclo de vida** | las fechas del activo, su plan de baja y, una vez dado de baja, la enajenación – vea [más abajo](#lifecycle) |
 | **Parámetros** | los valores de los [parámetros personalizados](../../topics/ai_parameter.md#values) del activo |
 | **Informes de fallos**, **MPP**, **Mantenimiento** | fallos, planes de mantenimiento y órdenes de trabajo – vea [más abajo](#maintenance) |
 | **Presupuesto**, **Costes** | líneas de presupuesto y los [costes e ingresos](../../topics/ai_cost.md) registrados en el activo |
-| **Cronología (nueva)** | el historial del activo – vea [más abajo](#timeline) |
+| **Cronología** | el historial del activo – vea [más abajo](#timeline) |
 | **Notas y documentos** | notas y archivos |
 
 **Dispositivo administrado por Intune** solo aparece cuando el activo está vinculado a un dispositivo administrado en Microsoft
@@ -95,7 +95,7 @@ add a short note? -->
 
 Abra el activo, cambie el campo y seleccione **Guardar**. Puede cambiar el nombre, **Descripción**, **Número de serie**,
 **Foto del activo**, **ID de etiqueta NFC**, **Activo principal**, y los datos de **Información de compra**, **Garantía** y
-**Ciclo vital**.
+**Ciclo de vida**.
 
 **Categoría**, **Grupo**, **Empresa**, **Ubicación**, **Responsable** y **Propiedad del activo** son de solo lectura en un activo
 guardado. Solo cambian mediante una transacción, así el historial del activo queda completo:
@@ -111,10 +111,10 @@ guardado. Solo cambian mediante una transacción, así el historial del activo q
 
 ## Planificar la vida del activo {#lifecycle}
 
-La pestaña **Ciclo vital** contiene las fechas del activo y su plan de baja.
+La pestaña **Ciclo de vida** contiene las fechas del activo y su plan de baja.
 
-1. Abra el activo y seleccione la pestaña **Ciclo vital**.
-2. En **fechas**, rellene:
+1. Abra el activo y seleccione la pestaña **Ciclo de vida**.
+2. En **Fechas**, rellene:
    - **Fecha de nacimiento**: cuándo empezó la vida del activo, por ejemplo su fecha de fabricación;
    - **Fecha de instalación**: cuándo se instaló en su emplazamiento;
    - **Primera explotación**: cuándo se puso en servicio por primera vez.
@@ -122,7 +122,7 @@ La pestaña **Ciclo vital** contiene las fechas del activo y su plan de baja.
    - **Vida total planificada [meses]**: cuántos meses desde la **Fecha de nacimiento** debe servir el activo;
    - **Periodo de uso planificado [meses]**: cuánto tiempo piensa usarlo; solo para planificar;
    - **Escenarios de enajenación**: cómo se va a dar de baja, por ejemplo *Vender*. Para *Otros*, descríbalo en
-     **Otro escenario de baja**.
+     **Otro escenario de enajenación**.
 4. Seleccione **Guardar**.
 
 ![La pestaña Ciclo vital: fechas, plan de baja y vida útil total](img/asset-lifecycle.png)
@@ -169,7 +169,7 @@ Más en [Explorador de jerarquías](../../topics/hierarchy-explorer.md).
 
 ## Seguir el historial del activo {#timeline}
 
-La pestaña **Cronología (nueva)** lista los eventos del activo, del más reciente al más antiguo. Se escribe un evento cada vez
+La pestaña **Cronología** lista los eventos del activo, del más reciente al más antiguo. Se escribe un evento cada vez
 que cambia la **Responsable** (el responsable), la **Ubicación**, la **Empresa**, la **Disponibilidad**, la **Condición** o
 **Dado de baja** del activo. Cada evento muestra qué cambió, de qué valor a qué valor, y la orden que hizo el cambio (por ejemplo
 una acción rápida o una orden de transferencia) o *Manualmente*.

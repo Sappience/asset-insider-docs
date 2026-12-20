@@ -6,7 +6,7 @@ order: 10
 source-hash: 0d425674bd82
 ---
 
-Los administradores activan funciones e integraciones opcionales con **módulos**, en **Ajustes → Configuraciones de la aplicación →
+Los administradores activan funciones e integraciones opcionales con **módulos**, en **Configuración → Configuraciones de la aplicación →
 Módulos**.
 
 ## Módulos {#modules}
@@ -25,7 +25,7 @@ Solo se usa un módulo activo; desactívelo para apagar la función.
 
 ## Ajustes {#settings}
 
-Algunos módulos tienen filas de **Ajustes** debajo: para Guías prácticas, una tabla y su guía; para Intune, un campo de Intune y el
+Algunos módulos tienen filas de **Configuración** debajo: para Guías prácticas, una tabla y su guía; para Intune, un campo de Intune y el
 parámetro que rellena. El nombre de cada ajuste debe ser único.
 
 ## Información de licencia {#licence}

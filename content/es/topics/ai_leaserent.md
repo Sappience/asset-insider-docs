@@ -21,12 +21,12 @@ El contrato se crea con el arrendamiento/alquiler cuando se guarda por primera v
 
 ## Líneas {#lines}
 
-Añada un **Elemento de alquiler/arrendamiento** por grupo: **Grupo**, **Cantidad**, **Pago** y, si quiere, datos de garantía, un
+Añada un **Artículo de alquiler/arrendamiento** por grupo: **Grupo**, **Cantidad**, **Pago** y, si quiere, datos de garantía, un
 centro de costes y un tipo de costo. Cada elemento recibe una **Línea de arrendamiento/alquiler** por unidad, donde rellena:
 
 - **Activo existente** y **Activo** – cuando el activo ya está en Asset Insider (siempre al alquilarlo a otros);
 - si no, **Nombre** y **Número de serie** del activo nuevo;
-- en un arrendamiento: **Precio del activo**, **Anticipo**, **Costos capitalizados** y **Valor residual**.
+- en un arrendamiento: **Precio del activo**, **Anticipo**, **Costes capitalizados** y **Valor residual**.
 
 ## Las etapas {#stages}
 

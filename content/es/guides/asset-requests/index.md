@@ -49,7 +49,7 @@ Añada una línea por cada activo que necesita.
    - **Grupo de activos** – el tipo de activo. El **Precio unitario** se rellena a partir del grupo y no se puede cambiar;
    - en una solicitud presupuestada, la **Línea presupuestaria** en su lugar: solo se ofrecen líneas presupuestarias abiertas con
      el tipo de capital de la solicitud. Rellena el grupo de activos y el precio unitario;
-   - en una solicitud de *Reemplazo* que no está presupuestada, la **Baja de activo**: el activo al que sustituye esta línea;
+   - en una solicitud de *Reemplazo* que no está presupuestada, la **Enajenación de activo**: el activo al que sustituye esta línea;
    - **Comentarios** para los aprobadores y para quienes cumplen la solicitud, cuando haga falta.
 3. Seleccione **Guardar y cerrar**. <!-- CHECK: button label on the quick create form (Save and Close / Save & Close) -->
 
@@ -102,7 +102,7 @@ Al enviar se crea todo de una vez:
   entrega de la solicitud;
 - una orden de transferencia por ubicación de origen para las líneas *Desde inventario*, ya aprobada y lista para enviarse a la
   ubicación de la solicitud;
-- una enajenación por cada línea con **Baja de activo**.
+- una enajenación por cada línea con **Enajenación de activo**.
 
 Cada línea queda vinculada a su **Orden de compra** u **Orden de transferencia**. A partir de aquí, los activos se reciben en
 esas órdenes; vea [Recibir activos](../../topics/ai_purchaseorder.md#receive-assets) y
@@ -125,8 +125,8 @@ esas órdenes; vea [Recibir activos](../../topics/ai_purchaseorder.md#receive-as
 | **No enviado** | todavía no se ha enviado para aprobación |
 | **En aprobación** | esperando a los aprobadores |
 | **Aprobado** / **Rechazado** | la respuesta de la aprobación; una línea que no necesita aprobación está *Aprobado* |
-| **OC creada** / **OT creada** | la solicitud se envió y la orden de compra o de transferencia existe |
-| **Orden de compra recibida** / **OT recibida** | el activo ha llegado |
+| **Orden de compra creada** / **Orden de transferencia creada** | la solicitud se envió y la orden de compra o de transferencia existe |
+| **Orden de compra recibida** / **Orden de transferencia recibida** | el activo ha llegado |
 
 **Cantidad completada** en el encabezado cuenta las líneas recibidas. Las vistas le ayudan a encontrar las solicitudes que le
 esperan, por ejemplo **Solicitudes de activos pendientes de aprobación**,

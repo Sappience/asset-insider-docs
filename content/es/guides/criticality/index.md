@@ -12,7 +12,7 @@ cada activo. También muestra cómo cambiar una configuración que ya está acti
 
 ## Antes de empezar {#before}
 
-- La configuración está en **Ajustes → Parámetros → Matriz de criticidad**. Necesita permiso para cambiar las matrices de
+- La configuración está en **Configuración → Parámetros → Matriz de criticidad**. Necesita permiso para cambiar las matrices de
   criticidad.
   <!-- CHECK: which security role(s) give create/write on Criticality Matrix and on the flow request table the page uses for Activate / Publish draft / Recalculate. -->
 - Decida según qué se juzga la criticidad de un activo. La página ofrece 10 atributos estándar – *Seguridad*, *Medio ambiente*,
@@ -21,11 +21,11 @@ cada activo. También muestra cómo cambiar una configuración que ya está acti
 - Decida qué ubicaciones o categorías deben calificarse de forma distinta al resto, por ejemplo el equipo del centro de datos o
   los vehículos. Cada una de ellas se convierte en una excepción.
 - Para calificar los activos uno a uno en lugar de con un solo valor para todos, prepare un parámetro numérico que sea estático,
-  activo y obligatorio para esos activos (**Ajustes → Parámetros → Parámetros**).
+  activo y obligatorio para esos activos (**Configuración → Parámetros → Parámetros**).
 
 ## Abrir la matriz de criticidad {#open}
 
-1. Cambie al área **Ajustes** y abra **Parámetros → Matriz de criticidad**.
+1. Cambie al área **Configuración** y abra **Parámetros → Matriz de criticidad**.
 2. El encabezado muestra el **Estado de la configuración**, el **Peso total** y la **Calificación base** de la General, y el
    número de **Excepciones**. La página tiene dos pestañas: **General** y **Excepciones**.
 
@@ -68,8 +68,8 @@ Una excepción es una matriz propia para los activos de una ubicación, de una c
    ![La pestaña Excepciones: las excepciones en orden de coincidencia, con su calificación y sus activos](img/overrides.png)
 
 2. Seleccione **Nueva excepción**. Empieza como una copia de los atributos de la General.
-3. En **Se aplica a**, elija una **Ubicación**, una **Categoría** o ambas. Active **Incluir ubicaciones secundarias** o
-   **Incluir categorías secundarias** para cubrir todo lo que hay debajo; el chip **+ hijos** muestra lo que eso cubre.
+3. En **Se aplica a**, elija una **Ubicación**, una **Categoría** o ambas. Active **Incluir sububicaciones** o
+   **Incluir subcategorías** para cubrir todo lo que hay debajo; el chip **+ hijos** muestra lo que eso cubre.
 4. **Activos en el ámbito** cuenta los activos activos que cubre ahora. Seleccione **Vista previa** para verlos.
 5. Cambie los valores y los pesos de los atributos para estos activos. La columna **General** muestra el valor y el peso de la
    General para cada atributo y resalta lo que difiere. **Adoptar** copia la versión de la General de un atributo, **Adoptar todo**

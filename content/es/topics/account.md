@@ -22,7 +22,7 @@ El **ID fiscal/IVA** debe ser único: dos empresas no pueden tener el mismo.
 ## En el formulario de la empresa {#form}
 
 - **Ubicaciones** y **Personas** – las ubicaciones y las personas de la empresa.
-- **Activos asociados** y **Elementos asociados** – lo que tiene la empresa.
+- **Activos asociados** y **Artículos asociados** – lo que tiene la empresa.
 - **Parámetros** – los valores de los [parámetros personalizados](ai_parameter.md) de la empresa.
 - **Mapa** – las ubicaciones y los activos de la empresa en el [mapa](asset-insider-map.md).
 

@@ -22,12 +22,12 @@ enajenaciones. Los detalles están en [Enajenaciones](../../topics/ai_disposal.m
 
 ## Crear una enajenación {#create}
 
-1. Abra **Tareas → Enajenaciones**. La lista muestra **Todas las eliminaciones**.
+1. Abra **Tareas → Enajenaciones**. La lista muestra **Todas las enajenaciones**.
 
    ![La lista Enajenaciones](img/disposals.png)
 
 2. Seleccione **Nuevo**.
-3. Elija el **Activo desechado**. La búsqueda encuentra activos por nombre o número interno. El activo no se puede cambiar después
+3. Elija el **Activo enajenado**. La búsqueda encuentra activos por nombre o número interno. El activo no se puede cambiar después
    de guardar.
 
    ![Una enajenación nueva: el activo desechado y el escenario de enajenación](img/new-disposal.png)
@@ -35,7 +35,7 @@ enajenaciones. Los detalles están en [Enajenaciones](../../topics/ai_disposal.m
 4. Elija **Escenarios de enajenación**, es decir, qué pasa con el activo:
    - *Vender* – rellene el **Importe de ventas** y, si quiere, el **Cliente** que lo compra;
    - *Desmontar*, *Volver* o *Desechar*;
-   - *Otros* – descríbalo en **Otro escenario de baja**.
+   - *Otros* – descríbalo en **Otro escenario de enajenación**.
 5. Si otro activo toma el relevo de este, marque **Activo sucesor disponible** y elija el **Activo sucesor**.
 6. Seleccione **Guardar**.
 
@@ -73,7 +73,7 @@ Cuando el activo se haya vendido, desechado o devuelto de verdad:
 3. Confirme que quiere completarla.
 
 El **Estado de la baja** pasa a *Completado*, y la enajenación pasa a ser de solo lectura e inactiva. La encontrará de nuevo en la
-vista **Eliminaciones completadas**.
+vista **Enajenaciones completadas**.
 
 ## Qué cambia en el activo {#asset}
 
@@ -82,7 +82,7 @@ Una enajenación completada cambia el activo por sí sola:
 - el activo queda marcado como **Dado de baja**, con el escenario de enajenación, y pasa a inactivo: ya no aparece en las vistas
   de activos activos;
 - su **Disponibilidad** pasa a *Dado de baja*;
-- su pestaña **Ciclo vital** muestra la enajenación en **Disposal Info**;
+- su pestaña **Ciclo de vida** muestra la enajenación en **Disposal Info**;
 - vuelve a estar libre: ninguna transacción lo retiene;
 - se quita de sus planes de mantenimiento, y sus órdenes de trabajo abiertas se cancelan con el motivo *Disposed*;
 - su historial recibe un evento *Dado de baja*. Vea [Cronología](../../topics/asset-timeline.md).
@@ -117,8 +117,8 @@ cree una nueva cuando haga falta.
 | **Completado** | hecha; el activo está dado de baja |
 | **Cancelada** | detenida a mano, rechazada o con tiempo agotado; el activo vuelve a estar libre |
 
-Las vistas de la lista **Enajenaciones** le ayudan a encontrarlas: **Disposiciones abiertas**, **Pendiente de aprobación**,
-**Eliminaciones completadas**, **Eliminaciones canceladas**, **Activos vendidos** y **Reemplazos**.
+Las vistas de la lista **Enajenaciones** le ayudan a encontrarlas: **Enajenaciones abiertas**, **Pendiente de aprobación**,
+**Enajenaciones completadas**, **Enajenaciones canceladas**, **Activos vendidos** y **Reemplazos**.
 
 No todas las enajenaciones se crean a mano. **Origen de la baja** muestra de dónde viene:
 

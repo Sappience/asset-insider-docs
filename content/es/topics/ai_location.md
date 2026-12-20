@@ -47,7 +47,7 @@ mantenimiento. La ubicación y el activo quedan entonces vinculados uno a uno; d
 ## En el formulario de la ubicación {#form}
 
 - **Personas**, **Políticas de aprobación** y **Órdenes de compra** enviadas aquí.
-- **Activos asociados** y **Elementos asociados** – lo que hay en la ubicación.
+- **Activos asociados** y **Artículos asociados** – lo que hay en la ubicación.
 - Pestañas **Parámetros**, **MPP**, **Garantía** y **Mapa**.
 
 ## Guías {#guides}

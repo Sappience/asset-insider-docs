@@ -95,7 +95,7 @@ Para detenerla sin cambiar nada, seleccione *Cancelada* en **Estado de la acció
 | *Cambio de condición* | **Condición** pasa a ser la condición nueva |
 | *Informe de fallo* | un informe de fallo nuevo con el mismo tipo, causa, acción y detalles |
 
-La ubicación y la reserva no cambian. Cada cambio se registra en la **Cronología (nueva)** del activo como un evento
+La ubicación y la reserva no cambian. Cada cambio se registra en la **Cronología** del activo como un evento
 *Cambio rápido* hecho por *Acción rápida*, con el valor anterior y el posterior. Vea
 [Cronología](../../topics/asset-timeline.md#events).
 
@@ -108,11 +108,11 @@ and create them once that is decided; until then the steps below start from an o
 
 ### Crear la transferencia rápida {#qm-create}
 
-1. Abra **Movimientos rápidos** y seleccione **Nuevo**.
+1. Abra **Transferencias rápidas** y seleccione **Nuevo**.
 2. Elija **Asignación desde** y luego **Ubicación Desde**: quién tiene ahora los activos y dónde. Solo se pueden elegir las
    ubicaciones de esa persona.
 3. Elija **Responsable destino** y luego **Ubicación a**: quién los recibe y dónde.
-4. Seleccione **Guardar**. El **Estado del movimiento rápido** es *En progreso*.
+4. Seleccione **Guardar**. El **Estado de la transferencia rápida** es *En progreso*.
 
 Al cambiar una persona se borra su ubicación, así que elija primero la persona.
 
@@ -121,7 +121,7 @@ Al cambiar una persona se borra su ubicación, así que elija primero la persona
 1. En **Activos**, seleccione **Nuevo Línea de movimiento rápido**, elija el **Activo** y guarde. Solo se pueden elegir activos
    libres de **Asignación desde**. Cada activo queda reservado en el acto para la transferencia rápida: **Disponibilidad**
    *Reservado*, **Estado de la reserva** *Transferencia rápida*.
-2. En **Elementos**, añada el inventario que se entrega: elija el **Artículo** en **Ubicación Desde** y la
+2. En **Artículos**, añada el inventario que se entrega: elija el **Artículo** en **Ubicación Desde** y la
    **Cantidad**. Si pide más de lo disponible, el formulario le avisa. La cantidad sale en el acto del inventario
    disponible.
 
@@ -132,7 +132,7 @@ create sets type Outbound and status Confirmed; the mapping from the quick move 
 
 ### Completar o cancelar {#qm-complete}
 
-Ponga el **Estado del movimiento rápido** y guarde:
+Ponga el **Estado de la transferencia rápida** y guarde:
 
 - *Completado* – cada activo toma como responsable la persona de **Responsable destino**, como ubicación la de **Ubicación a** y la
   empresa del responsable. Queda *Listo para usar* y libre de nuevo. Los artículos llegan a **Ubicación a**: el movimiento de
@@ -143,8 +143,8 @@ Después, la transferencia rápida pasa a inactiva y de solo lectura.
 
 ![Una transferencia rápida completada](img/quick-move-completed.png)
 
-Cada activo movido recibe en su **Cronología (nueva)** un evento *Cambio rápido de propiedad* hecho por *Transferencia rápida*.
-Los movimientos de artículos están en **Piezas de repuesto y consumibles → Movimientos de elementos**; vea
+Cada activo movido recibe en su **Cronología** un evento *Cambio rápido de propiedad* hecho por *Transferencia rápida*.
+Los movimientos de artículos están en **Piezas de repuesto y consumibles → Movimientos de artículos**; vea
 [Enviar inventario](../../topics/ai_itemmovement.md#send).
 
 ## Seguir sus cambios {#follow}
@@ -153,7 +153,7 @@ Los movimientos de artículos están en **Piezas de repuesto y consumibles → M
   **Acciones rápidas canceladas** y **Todas las acciones rápidas**.
 - Una acción rápida de un solo activo se completa y se cierra en el acto, por eso está en **Acciones rápidas completadas**;
   añade ella misma su línea.
-- La pestaña **Cronología (nueva)** de un activo muestra cada cambio, con la acción rápida o la transferencia rápida que lo hizo.
+- La pestaña **Cronología** de un activo muestra cada cambio, con la acción rápida o la transferencia rápida que lo hizo.
 
 ## Cuando algo sale mal {#troubleshooting}
 

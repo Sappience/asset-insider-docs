@@ -51,7 +51,7 @@ La orden guardada muestra tres listas en la pestaña **General**: **Activos**, *
 3. Para enviar inventario, seleccione **Nuevo Movimiento de artículos** en **Artículos salientes**, elija el **Artículo** e
    introduzca la **Cantidad**.
    <!-- CHECK: add button label and which fields the user fills in the item movement quick create (Group, Item, Quantity, dates) -->
-4. El encabezado muestra **Activos asignados** y **Elementos asignados**.
+4. El encabezado muestra **Activos asignados** y **Artículos asignados**.
 
 ![Una orden de transferencia con sus activos y artículos salientes](img/transfer-order-lines.png)
 

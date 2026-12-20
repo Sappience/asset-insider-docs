@@ -13,7 +13,7 @@ activos: cada [artículo](../../topics/ai_item.md) es el inventario de un grupo 
 ## Antes de empezar {#before}
 
 - El artículo necesita un [grupo](../../topics/ai_group.md#groups) con **Tipo de grupo** *Elementos*. El grupo da al artículo su
-  nombre, el **Tipo de elemento** (*Repuestos*, *Consumibles* o *Herramientas*), la **Unidad de medida** y el
+  nombre, el **Tipo de artículo** (*Repuestos*, *Consumibles* o *Herramientas*), la **Unidad de medida** y el
   **Precio unitario**.
 - El artículo necesita una [ubicación](../../topics/ai_location.md): el almacén, la sucursal o el puesto donde se guarda el
   inventario.
@@ -39,19 +39,19 @@ ubicación. El artículo nuevo aún no tiene inventario: el inventario llega con
 ## Ver el inventario {#stock}
 
 Abra **Piezas de repuesto y consumibles → Todos los artículos**. La lista muestra cada artículo con su ubicación,
-**Costo promedio**, unidad, **Cantidad total disponible**, **Cantidad en tránsito entrante**, **Cantidad total** y
+**Coste promedio**, unidad, **Cantidad total disponible**, **Cantidad en tránsito entrante**, **Cantidad total** y
 **Cantidad de demanda esperada**.
 
 ![La lista de todos los artículos con los iconos de demanda](img/items-list.png)
 
 - En **Cantidad de demanda esperada**, una cruz significa **Cantidades insuficientes**: se necesita más de lo que la ubicación
   tiene o espera. Una marca de verificación significa **Cantidades suficientes**.
-- Cambie la vista para ver solo una parte del inventario, por ejemplo **Objetos disponibles**, **Repuestos disponibles**,
+- Cambie la vista para ver solo una parte del inventario, por ejemplo **Artículos disponibles**, **Repuestos disponibles**,
   **Consumibles disponibles**, **Herramientas disponibles** o **Artículos en demanda**.
 
 Abra un artículo para ver su inventario en esa ubicación. El encabezado muestra la **Ubicación** y el **Grupo**; la pestaña
-**General** muestra las cantidades principales, el **Último precio de compra**, el **Costo promedio** y el **Importe total**, y
-las **Actas** (las transacciones) del artículo.
+**General** muestra las cantidades principales, el **Último precio de compra**, el **Coste promedio** y el **Importe total**, y
+las **Transacciones** (las transacciones) del artículo.
 
 ![Un artículo: ubicación, grupo, cantidades y transacciones](img/item.png)
 
@@ -109,7 +109,7 @@ su pestaña **Costes**. La lista muestra todo lo consumido en el activo.
 ## Corregir el inventario {#count}
 
 Cuando la estantería y el artículo no coinciden, cuente el inventario con una
-[verificación de inventario](../inventory-checks/index.md) con **Conteo de elementos** activado:
+[verificación de inventario](../inventory-checks/index.md) con **Conteo de artículos** activado:
 
 - cuando empieza la verificación, un movimiento *Bloquear* congela el inventario disponible de cada artículo, que aparece como
   **Cantidad bloqueada**;
@@ -124,11 +124,11 @@ if so, add the steps here. -->
 
 ## Seguir los movimientos {#follow}
 
-En el artículo, **Actas** lista sus movimientos. Se abre con **Movimientos de artículos completados**; cambie la vista para ver
+En el artículo, **Transacciones** lista sus movimientos. Se abre con **Movimientos de artículos completados**; cambie la vista para ver
 de qué se compone una cantidad: **Cantidad reservada firme**, **Cantidad en tránsito entrante**,
 **Cantidad reservada suavemente** o **Movimientos de artículos (bloqueo)**.
 
-Para ver los movimientos de todos los artículos, abra **Piezas de repuesto y consumibles → Movimientos de elementos**, por ejemplo
+Para ver los movimientos de todos los artículos, abra **Piezas de repuesto y consumibles → Movimientos de artículos**, por ejemplo
 la vista **Movimientos de artículos en progreso**.
 
 Abra un movimiento para ver qué hizo:
@@ -151,9 +151,9 @@ el propio movimiento – vea [Cancelar un movimiento](../../topics/ai_itemmoveme
 
 | Ve | Qué hacer |
 |---|---|
-| Una cruz en **Cantidad de demanda esperada** | Se necesita más de lo que la ubicación tiene o espera. Pídalo con una [orden de compra](../purchase-orders/index.md) o tráigalo de otra ubicación con una [orden de transferencia](../transfer-orders/index.md). Cambie las **Actas** del artículo a **Cantidad reservada suavemente** o **Cantidad reservada firme** para ver qué lo necesita. |
+| Una cruz en **Cantidad de demanda esperada** | Se necesita más de lo que la ubicación tiene o espera. Pídalo con una [orden de compra](../purchase-orders/index.md) o tráigalo de otra ubicación con una [orden de transferencia](../transfer-orders/index.md). Cambie las **Transacciones** del artículo a **Cantidad reservada suavemente** o **Cantidad reservada firme** para ver qué lo necesita. |
 | No puede crear el artículo: ya existe | Cada grupo tiene un solo artículo por ubicación. Abra el artículo que ya existe en esa ubicación. |
-| La **Cantidad disponible** es menor que el inventario de la estantería | Parte está reservada o bloqueada. Revise **Cantidad reservada firme** y **Cantidad bloqueada** en la pestaña **Desglose de cantidades y precios**, y sus movimientos en **Actas**. |
+| La **Cantidad disponible** es menor que el inventario de la estantería | Parte está reservada o bloqueada. Revise **Cantidad reservada firme** y **Cantidad bloqueada** en la pestaña **Desglose de cantidades y precios**, y sus movimientos en **Transacciones**. |
 | Las cantidades no cuadran justo después de un cambio | Las cantidades reservadas, bloqueadas y en tránsito se recalculan en segundo plano. Espere un momento y actualice el artículo. |
 | El inventario recibido no aparece | El movimiento aún no se ha recibido: su **Estado del movimiento** sigue en *Confirmado*. Recíbalo en la orden de compra o en la orden de transferencia. |
-| El inventario está mal y nadie sabe por qué | Siga las **Actas** del artículo para encontrar el movimiento y luego cuente el inventario con una [verificación de inventario](../inventory-checks/index.md). |
+| El inventario está mal y nadie sabe por qué | Siga las **Transacciones** del artículo para encontrar el movimiento y luego cuente el inventario con una [verificación de inventario](../inventory-checks/index.md). |

@@ -15,7 +15,7 @@ o moviendo activos del inventario. Abra las solicitudes de activos desde **Sumin
 2. Rellene **Ubicación**, **Tipo de capital** (*Crecimiento* o *Reemplazo*) y **Fecha de entrega**.
 3. Si la solicitud está en un presupuesto, marque **Presupuestado** y elija el **Presupuesto**.
 4. Seleccione **Guardar** y añada las **Líneas de solicitud de activo**: una línea por activo, con su **Grupo de activos**,
-   **Precio unitario** y, en un reemplazo, la **Baja de activo**: el activo al que sustituye.
+   **Precio unitario** y, en un reemplazo, la **Enajenación de activo**: el activo al que sustituye.
 
 Un activo a dar de baja queda reservado para la enajenación en cuanto se guarda su línea.
 

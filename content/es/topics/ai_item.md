@@ -47,7 +47,7 @@ detrás.
 - **Último precio de compra** – empieza como el precio unitario del grupo; cada orden de compra del artículo lo
   sustituye por el precio unitario de esa orden.
 - **Importe total** – el valor del inventario: importes recibidos menos importes entregados.
-- **Costo promedio** – Importe total ÷ Cantidad total disponible; cuando no hay inventario, el último precio de compra. Los movimientos
+- **Coste promedio** – Importe total ÷ Cantidad total disponible; cuando no hay inventario, el último precio de compra. Los movimientos
   nuevos se valoran al costo promedio.
 
 ## Transacciones {#transactions}

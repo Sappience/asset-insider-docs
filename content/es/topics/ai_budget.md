@@ -7,7 +7,7 @@ source-hash: d7ac9bcb4e01
 ---
 
 Un presupuesto planifica los gastos e ingresos del año en activos (activos nuevos, reemplazos y enajenaciones) mes a mes, y compara
-el plan con los costes reales. Configure los presupuestos en **Ajustes → Configuración de presupuestos**.
+el plan con los costes reales. Configure los presupuestos en **Configuración → Configuración de presupuestos**.
 
 ## Crear un presupuesto {#create}
 
@@ -28,7 +28,7 @@ presupuesto, el mes, la categoría, la unidad de negocio y el **Método presupue
 - para una línea de cantidad, la **Ubicación** y el **Tipo de capital**: *Crecimiento* (activos nuevos; necesita el grupo de
   activos), *Reemplazo* (necesita el grupo, el activo que se da de baja y el escenario de enajenación) o *Enajenación* (necesita
   el activo y el escenario);
-- **Centro de costes** y **Tipo de costo**;
+- **Centro de costes** y **Tipo de transacción**;
 - el coste y/o el ingreso presupuestado.
 
 Una línea de cantidad planifica un activo: añada una línea por activo. Para planificar más importes para el activo de una línea
@@ -63,7 +63,7 @@ En las listas de líneas presupuestarias y en los paneles del catálogo presupue
 - **Enajenación**: crea una [enajenación](ai_disposal.md) por línea, planificada y presupuestada, con el ingreso presupuestado como
   importe de venta.
 
-Sin nada seleccionado, **Solicitud no presupuestada** y **Baja no presupuestada** inician una solicitud o una enajenación fuera del
+Sin nada seleccionado, **Solicitud no presupuestada** y **Enajenación no presupuestada** inician una solicitud o una enajenación fuera del
 presupuesto.
 
 Cuando se entrega una línea de solicitud de activo presupuestada, su línea presupuestaria se completa.

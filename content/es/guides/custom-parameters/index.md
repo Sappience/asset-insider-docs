@@ -12,7 +12,7 @@ dinámico, *Battery Health*, que un equipo de flota lee cada mes en sus cortacé
 
 ## Antes de empezar {#before}
 
-- Para configurar parámetros necesita acceso al área **Ajustes**. Para crearlos y asociarlos necesita el derecho de crear y
+- Para configurar parámetros necesita acceso al área **Configuración**. Para crearlos y asociarlos necesita el derecho de crear y
   cambiar parámetros; los botones que no puede usar aparecen atenuados y su información sobre herramientas explica por qué.
 - Decida qué quiere registrar:
   - qué tablas lo necesitan: activos, empresas, ubicaciones o personas;
@@ -25,10 +25,10 @@ dinámico, *Battery Health*, que un equipo de flota lee cada mes en sus cortacé
 
 ## Crear un parámetro {#create}
 
-1. Cambie al área **Ajustes** y abra **Parámetros → Parámetros**. La lista muestra todos los parámetros con su tipo,
+1. Cambie al área **Configuración** y abra **Parámetros → Parámetros**. La lista muestra todos los parámetros con su tipo,
    comportamiento, tablas y asociaciones.
 
-   ![La lista Parámetros en Ajustes](img/parameters-list.png)
+   ![La lista Parámetros en Configuración](img/parameters-list.png)
 
 2. Seleccione **Nuevo**. La página **Nuevo parámetro** se abre en su pestaña **Detalles**.
 3. En **General**, rellene:

@@ -22,7 +22,7 @@ reparación en garantía. Los detalles de referencia están en [Garantías](../.
 ## Una garantía desde una orden de compra {#from-purchase-order}
 
 La mayoría de las garantías se crean solas. Cuando compra activos con una [orden de compra](../purchase-orders/index.md#lines),
-la línea de activos indica si tienen garantía: **Tiene garantia**, **Duración de la garantía (en meses)** y **Proveedor de
+la línea de activos indica si tienen garantía: **Tiene garantía**, **Duración de la garantía (en meses)** y **Proveedor de
 servicios de garantía**, rellenados con la garantía predeterminada del grupo. Un documento de garantía o su enlace en la línea
 también se traslada.
 
@@ -75,7 +75,7 @@ Abra el activo y su pestaña **Garantía**. En **Resumen de garantía**:
 3. Introduzca la **Duración de la garantía (en meses)** y guarde.
 
 Asset Insider calcula el resto: **Fin de garantía** es el inicio más la duración, **Días de garantía restantes** cuenta los días
-hasta ese fin, y **Tiene garantia** es *Sí* mientras la garantía está vigente.
+hasta ese fin, y **Tiene garantía** es *Sí* mientras la garantía está vigente.
 
 ![La pestaña Garantía de un activo: las fechas de garantía y los acuerdos de garantía](img/asset-warranty-tab.png)
 

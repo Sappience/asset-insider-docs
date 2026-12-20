@@ -16,7 +16,7 @@ grupo, y cada grupo pertenece a una categoría. Ábralos desde **Activos → Cat
 - **Categoría principal** crea un árbol de categorías; **Categorías secundarias** lista las que hay debajo.
 
 El formulario de la categoría reúne además lo que se configura por categoría: sus **Grupos**, **Parámetros**,
-**Tipos de fallo**, **Centros de P&L**, **Tipos de transacción**, **Políticas de aprobación** y **Configuración de costos**, y
+**Tipos de fallo**, **Centros de P&L**, **Tipos de transacción**, **Políticas de aprobación** y **Configuración de costes**, y
 lista sus activos y artículos.
 
 La criticidad de un activo se calcula a partir de su categoría y su ubicación; mover una categoría a otro padre la recalcula para
@@ -28,19 +28,19 @@ los activos que hay debajo.
 2. Rellene **Grupo**, **Categoría** y **Tipo de grupo**:
    - *Activos* – el grupo describe activos;
    - *Elementos* – el grupo describe piezas de repuesto, consumibles o herramientas que se guardan en inventario; elija el
-     **Tipo de elemento** y la **Unidad de medida**.
+     **Tipo de artículo** y la **Unidad de medida**.
 3. Si quiere, añada **Código de grupo**, **Foto de grupo**, el fabricante (**OEM**, **Nombre OEM**, **Descripción OEM**),
    **Precio unitario**, el **Proveedor de servicios de garantía** y **Duración de la garantía predeterminada (en meses)**.
 4. Seleccione **Guardar**.
 
-**Tipo de grupo** y **Tipo de elemento** no se pueden cambiar después de crear el grupo.
+**Tipo de grupo** y **Tipo de artículo** no se pueden cambiar después de crear el grupo.
 
 En el formulario del grupo:
 
 - **Proveedores** – las empresas que lo suministran.
 - **Productos compatibles** – otros grupos que funcionan con él.
 - **Parámetros** – los [parámetros personalizados](ai_parameter.md) que reciben sus activos.
-- **Activos asociados** o **Elementos asociados** – lo que pertenece al grupo.
+- **Activos asociados** o **Artículos asociados** – lo que pertenece al grupo.
 
 La foto de un grupo se copia a los activos del grupo que no tienen foto propia.
 

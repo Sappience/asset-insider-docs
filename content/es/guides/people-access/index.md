@@ -13,7 +13,7 @@ una persona puede ver y hacer. La referencia está en [Usuarios y acceso](../../
 
 - Para usar el Access Manager necesita el rol **System Administrator** o **AI - Asset Insider Manager**. Para cambiar roles
   también necesita el derecho a asignar roles: no puede dar un rol con más acceso que el suyo.
-- Los usuarios, las unidades de negocio y los equipos están en el área **Ajustes**, grupo **Sistémico**.
+- Los usuarios, las unidades de negocio y los equipos están en el área **Configuración**, grupo **Sistema**.
 - Decida para cada persona: en qué unidad de negocio trabaja, qué roles necesita allí (vea
   [Roles de seguridad](../../topics/systemuser.md#roles)) y si aprueba transacciones.
 
@@ -25,14 +25,14 @@ organización.
 1. Su administrador de Microsoft 365 crea la cuenta (o usa una existente) y le da una licencia de Power Apps o Dynamics 365.
 2. Un administrador de Power Platform añade la cuenta al entorno de Asset Insider.
    <!-- CHECK: exact path (Power Platform admin center → Environments → <env> → Settings → Users → Add user) and whether the environment uses a security group. -->
-3. Cambie al área **Ajustes** y abra **Sistémico → Usuarios**. El nuevo usuario aparece en la lista.
+3. Cambie al área **Configuración** y abra **Sistema → Usuarios**. El nuevo usuario aparece en la lista.
 
-   ![La lista Usuarios en Ajustes](img/users.png)
+   ![La lista Usuarios en Configuración](img/users.png)
 
 4. Dé al usuario al menos un rol de Asset Insider (vea [Dar acceso](#give-access)). Sin un rol, el usuario no puede abrir la
    aplicación.
 
-Cuando el usuario abre Asset Insider por primera vez, **Licencia de IA** se pone en *Sí* y el usuario ocupa una de sus licencias
+Cuando el usuario abre Asset Insider por primera vez, **Licencia de Asset Insider** se pone en *Sí* y el usuario ocupa una de sus licencias
 de Asset Insider. Más en [Usuarios](../../topics/systemuser.md#users).
 
 ## Vincular el usuario con su persona {#link-person}
@@ -41,7 +41,7 @@ Los responsables, los técnicos y los solicitantes son personas. Un usuario que 
 persona.
 
 1. Abra el usuario desde **Usuarios**.
-2. En **Configuración de Asset Insider**, rellene el campo **Contacto** con la persona del usuario. Los datos de la persona se
+2. En **Configuración de Asset Insider**, rellene el campo **Persona** con la persona del usuario. Los datos de la persona se
    muestran al lado.
 3. Seleccione **Guardar**.
 
@@ -62,7 +62,7 @@ registros de una ubicación pertenecen a esa unidad de negocio. Más en
   **Cambiar unidad de negocio**.
   <!-- CHECK: the Change Business Unit command shows on the Users list / user form in the Asset Insider app (standard command, not in the ribbon customisations). -->
 - Un equipo da sus roles a cada uno de sus miembros. Cada unidad de negocio tiene un equipo con su propio nombre. Abra
-  **Sistémico → Equipos**, abra el equipo y añada el usuario a sus miembros.
+  **Sistema → Equipos**, abra el equipo y añada el usuario a sus miembros.
   <!-- CHECK: the standard team form's member command label ("Add Existing User" / "Manage members"). -->
 
 ## Dar acceso {#give-access}

@@ -14,7 +14,7 @@ elementos, las transferencias y las órdenes de trabajo apuntan a estos registro
 
 - Necesita permiso para crear empresas, personas, ubicaciones, categorías y grupos. Para vincular personas con usuarios hace falta
   el rol *System Administrator* o *AI - Asset Insider Manager*.
-- Configure primero los **Roles** en el área **Ajustes**: cada persona necesita un **Rol principal**. Consulte
+- Configure primero los **Roles** en el área **Configuración**: cada persona necesita un **Rol principal**. Consulte
   [Encontrar los ajustes](../administration/index.md#settings-area).
 - Haga un esbozo en papel de su árbol de ubicaciones, por ejemplo *Sucursal → Planta de oficinas → Sala de servidores*, y de sus
   categorías, por ejemplo *Flota y equipos → Vehículos → Camiones y remolques*.
@@ -47,7 +47,7 @@ que trabaja.
 4. Seleccione **Guardar**.
 
 La empresa guardada muestra sus **Ubicaciones** y sus personas (en la lista con el título **Casos**); las pestañas muestran sus
-**Activos asociados**, sus **Elementos asociados** y el **Mapa**.
+**Activos asociados**, sus **Artículos asociados** y el **Mapa**.
 
 ![Una empresa con sus ubicaciones y sus personas](img/company.png)
 
@@ -92,7 +92,7 @@ Cree las ubicaciones de arriba abajo, para que cada una pueda indicar su ubicaci
 
 ![Un almacén con su ubicación principal y sus ubicaciones dependientes](img/location.png)
 
-La lista con el título **Contactos** del formulario muestra las ubicaciones que dependen de esta. Para ver el árbol completo,
+La lista con el título **Ubicaciones secundarias** del formulario muestra las ubicaciones que dependen de esta. Para ver el árbol completo,
 seleccione **Jerarquía**: el [Explorador de jerarquías](../../topics/hierarchy-explorer.md) muestra la ubicación con todo lo que
 tiene por encima y por debajo. Allí también puede mover una ubicación a otra ubicación superior con **Cambiar padre…**.
 
@@ -126,11 +126,11 @@ fallo** y sus **Políticas de aprobación**.
 2. Rellene **Grupo** y **Categoría**.
 3. Elija el **Tipo de grupo**:
    - *Activos*: para cosas que sigue una a una, por ejemplo un modelo de camión;
-   - *Elementos*: para repuestos, consumibles y herramientas en existencias; luego elija el **Tipo de elemento** (*Repuestos*,
+   - *Elementos*: para repuestos, consumibles y herramientas en existencias; luego elija el **Tipo de artículo** (*Repuestos*,
      *Consumibles* o *Herramientas*) y la **Unidad de medida**.
 4. Si quiere, añada **Código de grupo**, **Foto de grupo**, los datos del fabricante (**Nombre OEM**, **Descripción OEM**),
    **Precio unitario**, el **Proveedor de servicios de garantía** y la **Duración de la garantía predeterminada (en meses)**.
-5. Seleccione **Guardar**. **Tipo de grupo** y **Tipo de elemento** ya no se pueden cambiar después.
+5. Seleccione **Guardar**. **Tipo de grupo** y **Tipo de artículo** ya no se pueden cambiar después.
 
 ![Un grupo de elementos: tipo de grupo, tipo de elemento, unidad de medida y categoría](img/group.png)
 
@@ -143,10 +143,10 @@ categoría está en [Categorías y grupos](../../topics/ai_group.md#inheritance)
 | Ve | Qué hacer |
 |---|---|
 | Una ubicación no se puede guardar: **Contacto principal** es obligatorio | Añada primero la persona (consulte [Añadir las personas](#people)) o seleccione **+ Nuevo** en la búsqueda. |
-| Una persona no se puede guardar: **Rol principal** es obligatorio | Falta el rol. Añádalo en **Roles**, en el área **Ajustes**. |
+| Una persona no se puede guardar: **Rol principal** es obligatorio | Falta el rol. Añádalo en **Roles**, en el área **Configuración**. |
 | Se rechaza el **ID fiscal/IVA** | Otra empresa ya lo tiene. Busque esa empresa: puede ser un duplicado. |
 | Falta una ubicación en el árbol | Su **Ubicación principal** está vacía o es incorrecta. Corríjala en el formulario o con **Cambiar padre…** en el Explorador de jerarquías. |
 | Un registro aparece marcado con **Bucle** en el Explorador de jerarquías | Es antecesor de sí mismo. Asígnele otra ubicación superior. |
-| **Tipo de grupo** o **Tipo de elemento** incorrecto | No se pueden cambiar. Cree un grupo nuevo, mueva a él los activos o los elementos y desactive el grupo antiguo. |
+| **Tipo de grupo** o **Tipo de artículo** incorrecto | No se pueden cambiar. Cree un grupo nuevo, mueva a él los activos o los elementos y desactive el grupo antiguo. |
 | **Usuario asociado** informa de personas que no pudo vincular | Compruebe que el **Correo electrónico** de la persona es el nombre de inicio de sesión del usuario, o rellene **Usuario preferido** a mano. |
 | Los usuarios no ven una ubicación o sus activos | La ubicación está en otra unidad de negocio. Consulte [Unidades de negocio](../../topics/systemuser.md#business-units). |

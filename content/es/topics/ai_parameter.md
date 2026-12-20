@@ -8,7 +8,7 @@ source-hash: 4281eb50b01b
 
 Los parámetros son sus propios campos: cualquier dato que quiera registrar sobre activos, empresas, ubicaciones o personas y para el
 que la aplicación no tiene campo, como una capacidad, una matrícula o una lectura de contador. Configúrelos en
-**Ajustes → Parámetros → Parámetros**.
+**Configuración → Parámetros → Parámetros**.
 
 ## Crear un parámetro {#create}
 
@@ -40,7 +40,7 @@ filtros e informes. La columna y el valor del parámetro se mantienen iguales.
 ## Desplegables y unidades {#options}
 
 - Un parámetro *Desplegable* tiene su propia lista de opciones, en **Opciones de la lista** una vez guardado el parámetro.
-- Las unidades se guardan en **Ajustes → Parámetros → Unidades de medida** (nombre y descripción); también puede añadir una con
+- Las unidades se guardan en **Configuración → Parámetros → Unidades de medida** (nombre y descripción); también puede añadir una con
   **+** en la página del parámetro.
 
 ## Cálculos {#calculation}

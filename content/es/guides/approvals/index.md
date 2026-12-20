@@ -17,7 +17,7 @@ las [enajenaciones](../../topics/ai_disposal.md). Los ejemplos usan una orden de
 
 ## Antes de empezar {#before}
 
-- Para configurar políticas necesita acceso al área **Ajustes**.
+- Para configurar políticas necesita acceso al área **Configuración**.
 - Decida quién aprueba qué: para qué proceso (por ejemplo *Compras*), para qué ubicaciones y si todos deben aprobar o basta con la
   primera respuesta.
 - Los aprobadores responden en Aprobaciones de Power Automate (en Teams, en Outlook o en la aplicación Aprobaciones), así que
@@ -25,9 +25,9 @@ las [enajenaciones](../../topics/ai_disposal.md). Los ejemplos usan una orden de
 
 ## Crear una política de aprobación {#policy}
 
-1. Cambie al área **Ajustes** y abra **General → Políticas de aprobación**.
+1. Cambie al área **Configuración** y abra **General → Políticas de aprobación**.
 
-   ![La lista Políticas de aprobación en Ajustes](img/approval-policies.png)
+   ![La lista Políticas de aprobación en Configuración](img/approval-policies.png)
 
 2. Seleccione **Nuevo** y rellene **Detalles de la póliza**:
    - **Política de aprobación** (el nombre) y **Descripción**;

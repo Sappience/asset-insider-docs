@@ -30,7 +30,7 @@ de la etapa actual. Pasar a la etapa siguiente fija el **estado de la orden de t
 | Aprobación | solo si la orden necesita aprobación: política de aprobación, enviar para aprobación | Planificado |
 | Inicio real | **Fecha de inicio real** | Programado |
 | En progreso | **Condición del activo**, **Fecha de fin real** | En progreso |
-| Revisar | **Costo total calculado** (comprobar, no obligatorio), **Costo total confirmado**, **Cerrar orden como** | Para revisión |
+| Revisar | **Coste total calculado** (comprobar, no obligatorio), **Coste total confirmado**, **Cerrar orden como** | Para revisión |
 
 Una vez rellenada la fecha de inicio real, solo un administrador del sistema o un Asset Insider Manager puede devolver la orden a una
 etapa anterior.
@@ -108,7 +108,7 @@ La pestaña **Recursos** muestra quién hace el trabajo y qué usa:
 
 - **Asignados** – una fila por persona necesaria, con **Rol**, la persona asignada, y horas de trabajo estimadas y reales. El costo
   por hora viene del rol.
-- **Elementos** – los artículos a consumir, como movimientos de artículos desde la ubicación de la orden. Cambiar la ubicación mueve
+- **Artículos** – los artículos a consumir, como movimientos de artículos desde la ubicación de la orden. Cambiar la ubicación mueve
   los movimientos abiertos a la nueva ubicación.
 
 ## Tareas {#tasks}
@@ -126,12 +126,12 @@ hasta que se completa. **Cancelar** cancela una tarea; su activo se libera.
 
 ## Costes {#costs}
 
-La pestaña **Resumen de costos** compara el coste esperado y el real:
+La pestaña **Resumen de costes** compara el coste esperado y el real:
 
 - **Esperado** – artículos (cantidad solicitada × precio) + tiempo (horas estimadas × costo por hora) + gastos.
 - **Real** – artículos consumidos + tiempo (horas reales × costo por hora) + gastos (los registros de coste de la pestaña
   **Gastos**).
-- **Costo total confirmado** – el coste que usted confirma en la etapa Revisar.
+- **Coste total confirmado** – el coste que usted confirma en la etapa Revisar.
 
 Al completar la orden se registra un coste por el trabajo de cada asignado y un **ajuste de coste** por la diferencia entre el total
 confirmado y el calculado. Los costes del trabajo de los asignados se marcan como **Mano de obra**: ese trabajo ya está en el

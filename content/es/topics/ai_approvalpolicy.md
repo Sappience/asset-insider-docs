@@ -7,7 +7,7 @@ source-hash: d767d2ec3d78
 ---
 
 Una política de aprobación dice quién debe aprobar una transacción antes de que siga adelante. Las políticas se configuran en
-**Ajustes → General → Políticas de aprobación**. Usan aprobaciones las solicitudes de activos, las órdenes de compra, las órdenes de
+**Configuración → General → Políticas de aprobación**. Usan aprobaciones las solicitudes de activos, las órdenes de compra, las órdenes de
 transferencia, los arrendamientos/alquileres, las enajenaciones y las órdenes de trabajo.
 
 ## Crear una política {#create}

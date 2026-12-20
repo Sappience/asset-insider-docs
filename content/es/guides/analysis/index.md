@@ -42,7 +42,7 @@ La aplicación tiene un panel para cada proceso principal, por ejemplo:
 | Panel | Muestra |
 |---|---|
 | **General** | los activos por disponibilidad; las principales empresas, ubicaciones, categorías y grupos; los activos por estado |
-| **Mantenimiento - General** y **Mantenimiento - KPI** | las órdenes de trabajo y las cifras clave del mantenimiento |
+| **Órdenes de trabajo – General** y **Mantenimiento - KPI** | las órdenes de trabajo y las cifras clave del mantenimiento |
 | **Mantenimiento - Planes programados a punto de caducar** | los planes de mantenimiento que vencen pronto |
 | **Solicitudes de activos – en espera de cumplimiento** | las solicitudes de activos que aún hay que atender |
 | **Órdenes de compra - esperando número de serie** | las órdenes de compra cuyos activos aún no tienen número de serie |
@@ -124,7 +124,7 @@ Todas las listas de la aplicación (activos, órdenes de trabajo, órdenes de co
 
 1. Abra una lista, por ejemplo **Activos**, y elija una vista.
 2. Seleccione **Mostrar gráfico**. El panel de gráficos se abre junto a la lista; elija un gráfico, por ejemplo
-   **Activos por disponibilidad** o **Tiempo medio entre fallas por categoría [horas]**. Seleccione una barra o un sector para
+   **Activos por disponibilidad** o **Tiempo medio entre fallos por categoría [horas]**. Seleccione una barra o un sector para
    filtrar la lista a esos registros.
 
    ![La lista de activos con un gráfico de los activos](img/asset-chart.png)

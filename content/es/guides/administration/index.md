@@ -11,11 +11,11 @@ desactivar funciones opcionales con [módulos](../../topics/ai_module.md) y cóm
 
 ## Véalo en dos minutos {#video}
 
-![La administración en dos minutos: el área Ajustes, los módulos y sus ajustes, y su propia ayuda en Administración de ayuda](video/administration.webm)
+![La administración en dos minutos: el área Configuración, los módulos y sus ajustes, y su propia ayuda en Administración de ayuda](video/administration.webm)
 
 ## Antes de empezar {#before}
 
-- Necesita acceso al área **Ajustes**. La página **Administración de la ayuda** es para los gestores de Asset Insider.
+- Necesita acceso al área **Configuración**. La página **Administración de la ayuda** es para los gestores de Asset Insider.
 - Algunos módulos necesitan antes datos de su equipo de TI: una clave de mapa para **Azure Maps**, el sitio de SharePoint o el
   almacenamiento de Azure Blob para **Galería de imágenes**, y acceso a Intune para **Integración con Microsoft Intune**.
 - Los usuarios, las unidades de negocio, los equipos y los roles de seguridad se explican en
@@ -23,17 +23,17 @@ desactivar funciones opcionales con [módulos](../../topics/ai_module.md) y cóm
 
 ## Encontrar los ajustes {#settings-area}
 
-1. Seleccione el selector de áreas en la parte inferior del menú izquierdo y elija **Ajustes**.
+1. Seleccione el selector de áreas en la parte inferior del menú izquierdo y elija **Configuración**.
 2. El menú izquierdo muestra ahora las tablas de configuración de Asset Insider.
 
-| En el área Ajustes | Qué configura allí |
+| En el área Configuración | Qué configura allí |
 |---|---|
 | **Políticas de aprobación**, **Días no laborables** | quién aprueba qué (vea la [Guía de aprobaciones](../approvals/index.md)) y los días en que nadie trabaja |
 | **Parámetros**, **Unidades de medida**, **Matriz de criticidad** | los [parámetros](../../topics/ai_parameter.md) de los activos y la [matriz de criticidad](../../topics/criticality-matrix.md) |
 | **Presupuestos**, **Líneas presupuestarias** | los [presupuestos](../../topics/ai_budget.md) |
 | **Tipos de mantenimiento**, **Roles**, **Tipos de órdenes de trabajo**, **Categorías de servicio**, **Subcategorías de servicios**, **Tipos de fallo**, **Resoluciones**, **Causas raíz** | las listas que usan las órdenes de trabajo y las solicitudes de servicio |
 | **Plantillas de pipeline**, **Plantillas de órdenes de trabajo**, **Plantillas de tareas** | las [plantillas](../../topics/ai_workordertemplate.md) de órdenes de trabajo |
-| **Transacciones**, **Centros (Ganancias y Pérdidas)**, **Tipos de transacción** | los [costes e ingresos](../../topics/ai_cost.md) |
+| **Transacciones**, **Centros de P&L**, **Tipos de transacción** | los [costes e ingresos](../../topics/ai_cost.md) |
 | **Usuarios**, **Unidades de negocio**, **Equipos** | los [usuarios y el acceso](../../topics/systemuser.md) |
 | **Módulos** | las funciones opcionales de Asset Insider, más abajo |
 
@@ -44,9 +44,9 @@ Application Settings) show in the left menu, and the exact subarea titles of Use
 
 Un módulo activa una función o una integración opcional. Hay un módulo por cada **Tipo de módulo**.
 
-1. En el área **Ajustes**, abra **Módulos**. La lista muestra los módulos activos.
+1. En el área **Configuración**, abra **Módulos**. La lista muestra los módulos activos.
 
-   ![La lista Módulos en el área Ajustes](img/modules.png)
+   ![La lista Módulos en el área Configuración](img/modules.png)
 
 2. Seleccione **Nuevo**.
 3. Elija el **Tipo de módulo**:

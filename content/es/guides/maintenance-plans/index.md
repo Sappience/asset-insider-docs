@@ -18,9 +18,9 @@ rack los días 1 y 15 de cada mes. Cada campo se explica en [Planes de mantenimi
 
 - Los planes están en **Mantenimiento → Planes de mantenimiento**. Necesita permiso para crear y cambiar planes de mantenimiento.
 - Prepare la [plantilla de orden de trabajo](../../topics/ai_workordertemplate.md#work-order-template) del trabajo en
-  **Ajustes → Plantillas → Plantillas de órdenes de trabajo**: su tipo, tareas, personas y artículos pasan a cada orden de trabajo
+  **Configuración → Plantillas → Plantillas de órdenes de trabajo**: su tipo, tareas, personas y artículos pasan a cada orden de trabajo
   que crea el plan.
-- Cada plan necesita un **Tipo de mantenimiento** (**Ajustes → Mantenimiento → Tipos de mantenimiento**), por ejemplo
+- Cada plan necesita un **Tipo de mantenimiento** (**Configuración → Mantenimiento → Tipos de mantenimiento**), por ejemplo
   mantenimiento preventivo.
 - Decida qué cubre el plan (activos o ubicaciones) y qué lo pone en marcha:
   - *Calendario*: trabajo que se repite en fechas: una fecha de inicio para todos, o una fecha de cada activo (por ejemplo, su

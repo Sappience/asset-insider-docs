@@ -13,9 +13,9 @@ mantenimiento de una impresora en una sucursal. Cada campo se explica en [Órden
 
 - Las órdenes de trabajo están en **Mantenimiento → Órdenes de trabajo**. Necesita permiso para crear y cambiar órdenes de trabajo.
 - Prepare la [plantilla de orden de trabajo](../../topics/ai_workordertemplate.md#work-order-template) de cada trabajo estándar en
-  **Ajustes → Plantillas → Plantillas de órdenes de trabajo**: su tipo, tareas, personas y artículos pasan a cada orden de trabajo
+  **Configuración → Plantillas → Plantillas de órdenes de trabajo**: su tipo, tareas, personas y artículos pasan a cada orden de trabajo
   que la usa.
-- Las listas de las que elige una orden de trabajo se configuran en **Ajustes → Mantenimiento**:
+- Las listas de las que elige una orden de trabajo se configuran en **Configuración → Mantenimiento**:
   [tipos de órdenes de trabajo](../../topics/ai_workordertype.md#work-order-types) y [roles](../../topics/ai_workordertype.md#roles)
   con su costo por hora. Las fechas y las duraciones omiten los fines de semana y los
   [días no laborables](../../topics/ai_workordertype.md#non-working-days).
@@ -46,7 +46,7 @@ Empiece como empiece, a partir de ahí la gestiona de la misma manera.
 4. Rellene lo que pide la etapa: **Tipo de orden de trabajo**, **Fecha de inicio esperada**, **Fecha de vencimiento esperada** y
    **Duración esperada**. Introduzca dos de las tres y la tercera se calcula
    ([Fechas y duración](../../topics/ai_workorder.md#dates)).
-5. Si quiere, dele un **Nombre de la orden de trabajo** y revise **Prioridad**, **Tipo de falla** y
+5. Si quiere, dele un **Nombre de la orden de trabajo** y revise **Prioridad**, **Tipo de fallo** y
    **Descripción de la orden de trabajo**.
 6. Seleccione **Guardar**. La orden de trabajo recibe su número y el estado *Creado*.
 
@@ -58,7 +58,7 @@ Empiece como empiece, a partir de ahí la gestiona de la misma manera.
    ![Una orden de trabajo planificada: la etapa Programación, la asignación y los cronogramas](img/work-order-planned.png)
 
 3. Abra la pestaña **Recursos**. **Asignados** tiene una fila por cada persona que necesita el trabajo, con un **Rol** y las
-   **Horas de trabajo estimadas**. Abra cada fila sin persona y elija la **Responsable** (la persona asignada). **Elementos**
+   **Horas de trabajo estimadas**. Abra cada fila sin persona y elija la **Responsable** (la persona asignada). **Artículos**
    muestra los artículos que consume el trabajo, tomados de la ubicación de ejecución.
 
    ![La pestaña Recursos: el asignado y el artículo del mantenimiento de una impresora](img/resources.png)
@@ -94,9 +94,9 @@ hace falta se puede cancelar con **Cancelar**.
 
 1. En la etapa **En Progreso**, rellene **Condición del activo** (la condición en la que queda el activo) y
    **Fecha de fin real**. Luego seleccione **Fase siguiente**. La orden de trabajo está *Para revisión*.
-2. En la etapa **Revisar**, compruebe el **Costo total calculado** e introduzca el **Costo total confirmado**.
-   El **Costo total calculado** se rellena cuando se calculan los costes; no hace falta esperarlo. La pestaña
-   **Resumen de costos** pone uno junto a otro el coste esperado y el real de artículos, tiempo y gastos
+2. En la etapa **Revisar**, compruebe el **Coste total calculado** e introduzca el **Coste total confirmado**.
+   El **Coste total calculado** se rellena cuando se calculan los costes; no hace falta esperarlo. La pestaña
+   **Resumen de costes** pone uno junto a otro el coste esperado y el real de artículos, tiempo y gastos
    ([Costes](../../topics/ai_workorder.md#costs)).
 
    ![La pestaña Resumen de costos de una orden de trabajo completada](img/cost-overview.png)

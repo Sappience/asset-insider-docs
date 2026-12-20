@@ -18,7 +18,7 @@ mismas.
 3. Seleccione **Guardar**.
 4. Añada lo que compra:
    - **Activos** – un grupo de tipo *Activos*, la cantidad y el precio unitario;
-   - **Elementos** – un grupo de tipo *Elementos*, la cantidad y el precio unitario.
+   - **Artículos** – un grupo de tipo *Elementos*, la cantidad y el precio unitario.
    En cada línea puede añadir datos de garantía, un centro de costes y un tipo de costo.
 
 ## Las etapas {#stages}

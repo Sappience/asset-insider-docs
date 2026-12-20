@@ -14,7 +14,7 @@ paso, puede registrar valores de parámetros. Abra las verificaciones de inventa
 1. Abra **Verificaciones de inventario** y seleccione **Nuevo**.
 2. Elija la **Ubicación de inventario**. **Contacto principal de ubicación** se rellena desde la ubicación.
 3. Si quiere, indique **Fecha de inicio de inventario** y **Fecha de vencimiento del inventario**.
-4. Elija qué se verifica: **Verificación física de activos**, **Conteo de elementos** o ambos.
+4. Elija qué se verifica: **Verificación física de activos**, **Conteo de artículos** o ambos.
 5. Seleccione **Guardar**.
 6. Si quiere, acote la verificación en **Categorías de inventario** (se incluyen las subcategorías) y elija en
    **Parámetros de inventario** los parámetros que se registran.

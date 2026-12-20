@@ -7,12 +7,12 @@ source-hash: 5e908b45bcf9
 ---
 
 Una plantilla describe un trabajo estándar una sola vez, para que cada orden de trabajo de ese trabajo empiece igual: el tipo, las
-personas, los artículos y los pasos. Las plantillas están en **Ajustes → Plantillas**. Los planes de mantenimiento las usan para
+personas, los artículos y los pasos. Las plantillas están en **Configuración → Plantillas**. Los planes de mantenimiento las usan para
 crear sus órdenes, y los usuarios eligen una en una orden nueva.
 
 ## Plantillas de órdenes de trabajo {#work-order-template}
 
-**Ajustes → Plantillas → Plantillas de órdenes de trabajo.**
+**Configuración → Plantillas → Plantillas de órdenes de trabajo.**
 
 - **Plantilla de la orden de trabajo** – el nombre.
 - **Detalles** – **Tipo de orden de trabajo**, **Prioridad de la orden de trabajo** y **Descripción**.
@@ -35,7 +35,7 @@ personalizado indica el **Parámetro** cuyo valor recoge. Con un **Grupo asociad
 ## Plantillas de asignado {#assignees}
 
 Las personas que necesita el trabajo, por **Rol**: **Número de asignados**, **Horas de trabajo estimadas (por asignado)** y **Costo
-por hora**. **Costo total estimado** = horas × costo por hora × número de asignados. La orden recibe una fila de asignado por persona.
+por hora**. **Coste total estimado** = horas × costo por hora × número de asignados. La orden recibe una fila de asignado por persona.
 
 ## Plantillas de artículos {#items}
 
@@ -44,7 +44,7 @@ total estimado** = cantidad × precio unitario. La orden recibe un movimiento de
 
 ## Plantillas de pipeline {#pipeline-template}
 
-**Ajustes → Plantillas → Plantillas de pipeline.** El modelo de los [pipelines](ai_workorderpipeline.md) que un plan de
+**Configuración → Plantillas → Plantillas de pipeline.** El modelo de los [pipelines](ai_workorderpipeline.md) que un plan de
 mantenimiento crea en una ubicación: **Plantilla de pipeline** (nombre), **Descripción**, **Prioridad del pipeline** y **Duración
 esperada**.
 

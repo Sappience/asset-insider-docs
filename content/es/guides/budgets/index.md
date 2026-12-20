@@ -12,7 +12,7 @@ los [costes](../../topics/ai_cost.md) reales.
 
 ## Antes de empezar {#before}
 
-- Para configurar presupuestos necesita acceso al área **Ajustes**.
+- Para configurar presupuestos necesita acceso al área **Configuración**.
 - El año presupuestario empieza en el **Primer mes del año fiscal** del [módulo](../../topics/ai_module.md#modules)
   Presupuestación. Revíselo antes de crear el primer presupuesto.
 - Los costes se asignan a los presupuestos mediante **centros de costes** y **tipos de costo**. Configúrelos primero, como se
@@ -25,9 +25,9 @@ los [costes](../../topics/ai_cost.md) reales.
 
 ## Crear un presupuesto {#create}
 
-1. Cambie al área **Ajustes** y abra **Configuración de presupuestos → Presupuestos**.
+1. Cambie al área **Configuración** y abra **Configuración de presupuestos → Presupuestos**.
 
-   ![La lista Presupuestos en Ajustes](img/budgets.png)
+   ![La lista Presupuestos en Configuración](img/budgets.png)
 
 2. Seleccione **Nuevo**, elija el **Año** y seleccione **Guardar**.
 
@@ -62,15 +62,15 @@ Añada una línea por cada compra, enajenación o importe planificado.
 2. En **Líneas presupuestarias**, seleccione **Nuevo Línea presupuestaria**. El presupuesto, el mes, la categoría, la unidad de
    negocio y el método vienen de la unidad.
 3. Rellene:
-   - **Centro de costes** (solo se ofrecen los centros de la unidad de negocio) y **Tipo de costo**;
+   - **Centro de costes** (solo se ofrecen los centros de la unidad de negocio) y **Tipo de transacción**;
    - **Tipo de presupuestación**: *Cantidad* o *Valor*;
    - **Nivel de presupuestación**: *Grupo* (y *Categoría* para de arriba hacia abajo) para las líneas de cantidad; *Categoría*,
      *Grupo* o *Activo* para las líneas de valor. Para una línea de valor, elija el **Grupo de activos** o el **Activo** que pide;
    - para una línea de cantidad, la **Ubicación** y el **Tipo de capital**:
      - *Crecimiento*: el **Grupo de activos** que comprar;
-     - *Reemplazo*: el **Grupo de activos** que comprar, la **Baja de activo** (el activo al que sustituye) y los
+     - *Reemplazo*: el **Grupo de activos** que comprar, la **Enajenación de activo** (el activo al que sustituye) y los
        **Escenarios de enajenación**;
-     - *Enajenación*: la **Baja de activo** y los **Escenarios de enajenación**.
+     - *Enajenación*: la **Enajenación de activo** y los **Escenarios de enajenación**.
    - **Importe total presupuestado (coste)** y/o **Importe total presupuestado (ingresos)**. Para *Crecimiento* y *Reemplazo*, el
      coste se rellena a partir del precio del grupo de activos.
 4. Seleccione **Guardar y cerrar**.
@@ -133,7 +133,7 @@ Los costes encuentran solos su línea presupuestaria, como **Línea presupuestar
 
 - la compra del activo de una solicitud presupuestada se imputa a la línea presupuestaria de esa solicitud;
 - cualquier otro coste (reparaciones, órdenes de trabajo, artículos consumidos, pagos de arrendamiento) se imputa a una línea de
-  *Valor* de la unidad de negocio del activo con el mismo **Centro de costes**, el mismo **Tipo de costo** y el mismo mes: la
+  *Valor* de la unidad de negocio del activo con el mismo **Centro de costes**, el mismo **Tipo de transacción** y el mismo mes: la
   línea propia del activo, si no la de su grupo, y si no la de su categoría.
 
 **Importe total real (coste)** e **(ingresos)** en la línea y en la unidad muestran entonces lo gastado junto a lo planificado. Se
@@ -149,7 +149,7 @@ Un coste que no encuentra línea se queda sin **Línea presupuestaria**: no est�
 | El presupuesto no tiene **Meses presupuestarios** | Se añaden poco después de guardar. Actualice el formulario. Si siguen sin aparecer, compruebe que el módulo Presupuestación tiene un **Primer mes del año fiscal**. |
 | Un error de duplicado al guardar un presupuesto | Ya existe un presupuesto para ese año. Ábralo. |
 | Un error de duplicado al guardar una unidad presupuestaria | El mes ya tiene una unidad para esa unidad de negocio, categoría de activo y método presupuestario. Añada las líneas a esa unidad. |
-| **Centro de costes** o **Tipo de costo** no ofrece nada | Los centros de costes no están vinculados a la unidad de negocio, o los tipos de costo al centro de costes. Revise la [configuración de costes](../../topics/ai_cost.md#setup). |
+| **Centro de costes** o **Tipo de transacción** no ofrece nada | Los centros de costes no están vinculados a la unidad de negocio, o los tipos de costo al centro de costes. Revise la [configuración de costes](../../topics/ai_cost.md#setup). |
 | No se ofrece una línea presupuestaria en una línea de solicitud | Solo se ofrecen líneas del presupuesto y del tipo de capital de la solicitud con **Estado de línea** *Creado* y un grupo de activos. Una línea que ya está en una solicitud no se vuelve a ofrecer. |
 | **Solicitud** o **Enajenación** no está en la barra de comandos | Seleccione primero al menos una línea. |
 | *Las líneas presupuestarias seleccionadas ya están completadas.* | Ninguna de las líneas seleccionadas se puede solicitar o enajenar ya. Seleccione otras líneas. |

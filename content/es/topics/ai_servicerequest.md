@@ -17,7 +17,7 @@ evalúa y la convierte en una [orden de trabajo](ai_workorder.md). Abra las soli
    - **Activo** – el activo afectado, si lo hay;
    - **Prioridad** – *Bajo*, *Medio*, *Importante* o *Urgente*;
    - **Categoría de servicio** y **Subcategoría de servicio** – qué tipo de servicio hace falta;
-   - **Tipo de falla** – opcional, para una falla;
+   - **Tipo de fallo** – opcional, para una falla;
    - **Descripción**, y una **Foto** si ayuda.
 3. Seleccione **Guardar** y luego **Enviar**.
 

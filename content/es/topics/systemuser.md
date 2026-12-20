@@ -7,15 +7,15 @@ source-hash: d11997a43331
 ---
 
 Lo que cada usuario puede ver y hacer en Asset Insider depende de su **unidad de negocio** y de sus **roles de seguridad**. Gestione
-los usuarios, las unidades de negocio y los equipos en el área **Ajustes**, grupo **Sistémico**, y los roles con el **Access Manager**.
+los usuarios, las unidades de negocio y los equipos en el área **Configuración**, grupo **Sistema**, y los roles con el **Access Manager**.
 
 ## Usuarios {#users}
 
 Un usuario es una persona que inicia sesión en Asset Insider. Además de los datos estándar del usuario, el formulario de usuario
 muestra:
 
-- **Licencia de IA**: se marca cuando el usuario abre Asset Insider; los usuarios con licencia cuentan para el límite de la licencia;
-- **Contacto**: el registro de persona de este usuario, que se usa donde el usuario aparece como responsable;
+- **Licencia de Asset Insider**: se marca cuando el usuario abre Asset Insider; los usuarios con licencia cuentan para el límite de la licencia;
+- **Persona**: el registro de persona de este usuario, que se usa donde el usuario aparece como responsable;
 - los **Equipos** y los **Roles de seguridad** del usuario.
 
 ## Unidades de negocio {#business-units}

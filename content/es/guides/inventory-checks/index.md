@@ -30,7 +30,7 @@ detalles están en [Verificaciones de inventario](../../topics/ai_inventorycheck
    partir de la ubicación.
 3. Indique la **Fecha de inicio de inventario** y la **Fecha de vencimiento del inventario**.
 4. En la etapa **Iniciar Inventario** de la barra del proceso de negocio, elija qué se verifica: ponga
-   **Verificación física de activos**, **Conteo de elementos** o ambos en *Sí*.
+   **Verificación física de activos**, **Conteo de artículos** o ambos en *Sí*.
 
    ![Una verificación de inventario nueva con la etapa Iniciar Inventario abierta](img/new-check.png)
 
@@ -44,7 +44,7 @@ detalles están en [Verificaciones de inventario](../../topics/ai_inventorycheck
    ![Una verificación planificada: ubicación, fechas, filtro de categorías y filtro de parámetros](img/check-general.png)
 
 **Iniciar inventario** sigue bloqueado hasta que la verificación se guarda con **Verificación física de activos** o
-**Conteo de elementos** en *Sí*.
+**Conteo de artículos** en *Sí*.
 
 ## Iniciar la verificación {#start}
 
@@ -105,7 +105,7 @@ Deje un parámetro vacío para conservar el valor actual del activo. Más sobre 
 
 ## Contar los artículos {#items}
 
-Cuando **Conteo de elementos** está activado, **Artículos de la lista de inventario**, en la pestaña **Lista de inventario**,
+Cuando **Conteo de artículos** está activado, **Artículos de la lista de inventario**, en la pestaña **Lista de inventario**,
 muestra los artículos de la ubicación. Su **Cantidad solicitada** es el stock que estaba disponible cuando empezó la verificación.
 
 1. Cuente cada artículo en la estantería.
@@ -144,8 +144,8 @@ queda de solo lectura:
 | **Condición actual del activo** | se escribe en la **Condición** del activo; vacía conserva la condición anterior |
 | **Nuevo valor** del parámetro | pasa a ser el valor del parámetro del activo |
 | **Foto del activo** | pasa a ser la foto del activo |
-| Artículo contado de menos | el stock se desbloquea y la diferencia se registra como **Cancelación / Castigo contable** |
-| Artículo contado de más | el stock se desbloquea y la diferencia se registra como **Poner en inventario** |
+| Artículo contado de menos | el stock se desbloquea y la diferencia se registra como **Baja contable** |
+| Artículo contado de más | el stock se desbloquea y la diferencia se registra como **Ingreso en inventario** |
 
 Cada cambio queda registrado en el historial del activo. Más en
 [Disponibilidad, condición y reserva](../../topics/ai_asset.md#status) y [Cantidades](../../topics/ai_item.md#quantities).
@@ -157,14 +157,14 @@ Cada cambio queda registrado en el historial del activo. Más en
 - En una verificación completada, la pestaña **Lista de inventario** conserva cada línea con su estado, condición y notas.
 - Para seguir los activos que faltan, abra **Activos** y filtre **Disponibilidad** por *Faltante*; los mal ubicados, por
   *Mal ubicado*.
-- Los ajustes de artículos aparecen en la lista **Actas** del artículo, como movimientos **Cancelación / Castigo contable** y
-  **Poner en inventario**.
+- Los ajustes de artículos aparecen en la lista **Transacciones** del artículo, como movimientos **Baja contable** y
+  **Ingreso en inventario**.
 
 ## Cuando algo sale mal {#troubleshooting}
 
 | Ve | Qué hacer |
 |---|---|
-| **Iniciar inventario** está bloqueado | Guarde primero la verificación, con **Verificación física de activos** o **Conteo de elementos** en *Sí*. |
+| **Iniciar inventario** está bloqueado | Guarde primero la verificación, con **Verificación física de activos** o **Conteo de artículos** en *Sí*. |
 | La lista está vacía, o un activo no aparece | Solo se listan los activos libres de la ubicación (de las categorías elegidas). Un activo reservado por otra transacción o enajenado se deja fuera. Termine la otra transacción o añada el activo como [línea adicional](#additional). |
 | No se puede cambiar la ubicación | La verificación ya ha empezado. Cree una nueva verificación para la otra ubicación. |
 | No se puede marcar **Verificación de inventario completada** o **Completar inventario** | Mueva primero la barra del proceso de negocio a esa etapa, con **Fase siguiente**. |

@@ -25,9 +25,9 @@ El activo queda reservado para la enajenación en cuanto esta se crea.
 ## Crear una enajenación {#create}
 
 1. Abra **Enajenaciones** y seleccione **Nuevo**.
-2. Elija el **Activo desechado**. No se puede cambiar después de guardar.
+2. Elija el **Activo enajenado**. No se puede cambiar después de guardar.
 3. En **Escenarios de enajenación**, elija *Vender*, *Desmontar*, *Volver*, *Desechar* u *Otros* (descríbalo en
-   **Otro escenario de baja**).
+   **Otro escenario de enajenación**).
 4. Para *Vender*, rellene el **Cliente** y el **Importe de ventas** y, si quiere, el centro de costes y el tipo de coste.
 5. Si un activo nuevo toma el relevo, marque **Activo sucesor disponible** y elija el **Activo sucesor**.
 6. Seleccione **Guardar**.
