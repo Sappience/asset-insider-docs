@@ -2,7 +2,7 @@
 title: Ръководство за гаранции
 area: warranties
 order: 10
-source-hash: 867bff9b433c
+source-hash: 1e94d9ff85c0
 ---
 
 Това ръководство показва как работят гаранциите в Asset Insider: как се създава гаранция – при получаване на поръчка за покупка
@@ -27,13 +27,10 @@ source-hash: 867bff9b433c
 също се пренася.
 
 Когато първият актив от този ред бъде [получен](../purchase-orders/index.md#receive-assets), Asset Insider създава една гаранция
-*Основно* за реда и свързва с нея всеки актив, получен по реда. Вижте
+*Основно* за реда и свързва с нея всеки актив, получен по реда: активите се виждат в **Активи** на гаранцията и всеки актив
+получава **Начало на гаранцията** (денят на получаване), **Продължителност на гаранцията (в месеци)** и **Доставчик на
+гаранционно обслужване**. Вижте
 [Гаранции от поръчки за покупка](../../topics/ai_warranty.md#from-purchase-orders).
-
-<!-- CHECK: in dev-ai the purchase order flow (PO - Create Asset) links the received assets to the warranty only through the
-Warranty to Asset table. The warranty's Assets grid and the asset's Warranty Agreements grid use another relationship and stay
-empty, and the asset's Warranty Start, Warranty Duration (in months) and Warranty Service Provider are not filled in. Confirm
-what users should see before publishing; until it is fixed, users must fill in the asset's warranty dates themselves. -->
 
 ## Ръчно създаване на гаранция {#create}
 

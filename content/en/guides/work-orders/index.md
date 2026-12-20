@@ -87,7 +87,8 @@ canceled with **Cancel** instead.
 
 1. On the **In Progress** stage, fill in **Asset Condition** – the condition the asset is left in – and **Actual End Date**.
    Then select **Next Stage**. The work order is *For Review*.
-2. On the **Review** stage, check the **Calculated Total Cost** and enter the **Confirmed Total Cost**. The **Cost Overview** tab
+2. On the **Review** stage, check the **Calculated Total Cost** and enter the **Confirmed Total Cost**.
+   **Calculated Total Cost** fills in once the costs are calculated; you don't have to wait for it. The **Cost Overview** tab
    sets the expected and actual cost of items, time and expenses side by side ([Costs](../../topics/ai_workorder.md#costs)).
 
    ![The Cost Overview tab of a completed work order](img/cost-overview.png)
@@ -103,9 +104,6 @@ A completed work order is read-only. The asset takes the work order's **Asset Co
 consumed, the values of custom-parameter tasks are written to the asset, and the time of each person is booked as a cost
 ([What happens at each status](../../topics/ai_workorder.md#status-effects)). A service request linked to the work order is
 completed too. When the work order came from a maintenance plan, its status flows back to the plan's line.
-
-<!-- CHECK: in dev-ai the Review stage of a work order completed with Close Order As stayed active (not finished): the stage
-requires Calculated Total Cost, which stays empty until its rollup columns are calculated. Confirm what users see. -->
 
 ## Cancel or mark as missed {#cancel}
 

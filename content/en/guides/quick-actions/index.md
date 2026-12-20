@@ -133,7 +133,6 @@ Set **Quick Move Status** and save:
   *Ready for Use* and free again. The items arrive at **Location To**: the outbound movement is completed and an inbound
   movement there is received at once.
 - *Canceled* – the assets are *Ready for Use* and free again, and the item movements are canceled.
-  <!-- CHECK: the item flow has no branch for a canceled outbound movement – confirm that cancelling returns the stock. -->
 
 The quick move then becomes inactive and read-only.
 

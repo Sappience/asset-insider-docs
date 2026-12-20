@@ -2,7 +2,7 @@
 title: Guía de órdenes de trabajo
 area: maintenance
 order: 10
-source-hash: e90fbd354aa3
+source-hash: 781688a57cdd
 ---
 
 Esta guía sigue una orden de trabajo de principio a fin: la crea, la planifica y asigna a las personas, hace el trabajo y lo
@@ -94,7 +94,8 @@ hace falta se puede cancelar con **Cancelar**.
 
 1. En la etapa **En Progreso**, rellene **Condición del activo** (la condición en la que queda el activo) y
    **Fecha de fin real**. Luego seleccione **Fase siguiente**. La orden de trabajo está *Para revisión*.
-2. En la etapa **Revisar**, compruebe el **Costo total calculado** e introduzca el **Costo total confirmado**. La pestaña
+2. En la etapa **Revisar**, compruebe el **Costo total calculado** e introduzca el **Costo total confirmado**.
+   El **Costo total calculado** se rellena cuando se calculan los costes; no hace falta esperarlo. La pestaña
    **Resumen de costos** pone uno junto a otro el coste esperado y el real de artículos, tiempo y gastos
    ([Costes](../../topics/ai_workorder.md#costs)).
 
@@ -112,9 +113,6 @@ los artículos se consumen, los valores de las tareas de parámetro personalizad
 persona se registra como coste ([Qué ocurre en cada estado](../../topics/ai_workorder.md#status-effects)). Una solicitud de servicio
 vinculada a la orden también se completa. Cuando la orden de trabajo viene de un plan de mantenimiento, su estado vuelve a la línea
 del plan.
-
-<!-- CHECK: in dev-ai the Review stage of a work order completed with Close Order As stayed active (not finished): the stage
-requires Calculated Total Cost, which stays empty until its rollup columns are calculated. Confirm what users see. -->
 
 ## Cancelar o marcar como no realizada {#cancel}
 

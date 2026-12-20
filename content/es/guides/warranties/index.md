@@ -2,7 +2,7 @@
 title: Guía de garantías
 area: warranties
 order: 10
-source-hash: 867bff9b433c
+source-hash: 1e94d9ff85c0
 ---
 
 Esta guía muestra cómo funcionan las garantías en Asset Insider: cómo se crea una garantía (al recibir una orden de compra o a
@@ -27,13 +27,10 @@ servicios de garantía**, rellenados con la garantía predeterminada del grupo. 
 también se traslada.
 
 Cuando se [recibe](../purchase-orders/index.md#receive-assets) el primer activo de esa línea, Asset Insider crea una garantía
-*Principal* para la línea y vincula a ella cada activo recibido de la línea. Consulte
+*Principal* para la línea y vincula a ella cada activo recibido de la línea: los activos aparecen en **Activos** de la
+garantía y cada activo recibe **Inicio de garantía** (el día en que se recibe), **Duración de la garantía (en meses)** y
+**Proveedor de servicios de garantía**. Consulte
 [Garantías desde pedidos de compra](../../topics/ai_warranty.md#from-purchase-orders).
-
-<!-- CHECK: in dev-ai the purchase order flow (PO - Create Asset) links the received assets to the warranty only through the
-Warranty to Asset table. The warranty's Assets grid and the asset's Warranty Agreements grid use another relationship and stay
-empty, and the asset's Warranty Start, Warranty Duration (in months) and Warranty Service Provider are not filled in. Confirm
-what users should see before publishing; until it is fixed, users must fill in the asset's warranty dates themselves. -->
 
 ## Crear una garantía a mano {#create}
 

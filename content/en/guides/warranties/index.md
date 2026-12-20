@@ -24,13 +24,9 @@ says whether they have a warranty: **Has Warranty**, **Warranty Duration (in mon
 filled in from the group's default warranty. A warranty document or its link on the line goes with it.
 
 When the first asset of that line is [received](../purchase-orders/index.md#receive-assets), Asset Insider creates one *Main*
-warranty for the line and links every asset received from it. See
+warranty for the line and links every asset received from it: the assets show in the warranty's **Assets**, and each
+asset gets **Warranty Start** (the day it is received), **Warranty Duration (in months)** and **Warranty Service Provider**. See
 [Warranties from purchase orders](../../topics/ai_warranty.md#from-purchase-orders).
-
-<!-- CHECK: in dev-ai the purchase order flow (PO - Create Asset) links the received assets to the warranty only through the
-Warranty to Asset table. The warranty's Assets grid and the asset's Warranty Agreements grid use another relationship and stay
-empty, and the asset's Warranty Start, Warranty Duration (in months) and Warranty Service Provider are not filled in. Confirm
-what users should see before publishing; until it is fixed, users must fill in the asset's warranty dates themselves. -->
 
 ## Create a warranty by hand {#create}
 

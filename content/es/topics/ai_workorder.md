@@ -3,7 +3,7 @@ title: Órdenes de trabajo
 keys: [ai_workorder, ai_task, ai_assignee, ai_failurereport, ai_workorderline, ai_bpf_workorder, work-orders, ai-dialogs]
 area: maintenance
 order: 10
-source-hash: ffb1a63e386b
+source-hash: ebdc7caeab52
 ---
 
 Una orden de trabajo registra un trabajo sobre un activo: qué, dónde, quién, para cuándo y con qué coste. Se abren desde
@@ -30,7 +30,7 @@ de la etapa actual. Pasar a la etapa siguiente fija el **estado de la orden de t
 | Aprobación | solo si la orden necesita aprobación: política de aprobación, enviar para aprobación | Planificado |
 | Inicio real | **Fecha de inicio real** | Programado |
 | En progreso | **Condición del activo**, **Fecha de fin real** | En progreso |
-| Revisar | **Costo total calculado** (comprobar), **Costo total confirmado**, **Cerrar orden como** | Para revisión |
+| Revisar | **Costo total calculado** (comprobar, no obligatorio), **Costo total confirmado**, **Cerrar orden como** | Para revisión |
 
 Una vez rellenada la fecha de inicio real, solo un administrador del sistema o un Asset Insider Manager puede devolver la orden a una
 etapa anterior.

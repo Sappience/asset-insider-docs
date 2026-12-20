@@ -2,7 +2,7 @@
 title: Guía de acciones rápidas
 area: quick-actions
 order: 10
-source-hash: 581c69bf140f
+source-hash: 4169ca532bea
 ---
 
 Esta guía muestra cómo hacer cambios sencillos en los activos sin una orden. Una **acción rápida** cambia una sola cosa en un
@@ -140,7 +140,6 @@ Ponga el **Estado del movimiento rápido** y guarde:
   empresa del responsable. Queda *Listo para usar* y libre de nuevo. Los artículos llegan a **Ubicación a**: el movimiento de
   salida se completa y allí se recibe en el acto un movimiento de entrada.
 - *Cancelada* – los activos quedan *Listo para usar* y libres de nuevo, y los movimientos de artículos se cancelan.
-  <!-- CHECK: the item flow has no branch for a canceled outbound movement – confirm that cancelling returns the stock. -->
 
 Después, la transferencia rápida pasa a inactiva y de solo lectura.
 

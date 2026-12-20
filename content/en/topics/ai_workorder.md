@@ -29,7 +29,7 @@ current stage can be changed. Moving to the next stage sets the **Work Order Sta
 | Approval | only when the order needs approval: approval policy, send for approval | Planned |
 | Actual Start | **Actual Start Date** | Scheduled |
 | In Progress | **Asset Condition**, **Actual End Date** | In Progress |
-| Review | **Calculated Total Cost** (check), **Confirmed Total Cost**, **Close Order As** | For Review |
+| Review | **Calculated Total Cost** (check, not required), **Confirmed Total Cost**, **Close Order As** | For Review |
 
 Once the actual start date is filled in, only a System Administrator or an Asset Insider Manager can move the order back to an
 earlier stage.
