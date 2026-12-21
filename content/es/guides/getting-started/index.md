@@ -2,7 +2,7 @@
 title: Guía de primeros pasos
 area: getting-started
 order: 1
-source-hash: 7c9552f97287
+source-hash: 608269518ac4
 ---
 
 Esta guía es un recorrido de primer día por Asset Insider: abre la aplicación, se orienta en el mapa del sitio, trabaja con listas
@@ -145,7 +145,7 @@ derecha, en el tema de la pantalla en la que está; por ejemplo, *Activos* en un
 El panel sigue abierto mientras trabaja; ciérrelo con **✕**. Páginas como **Planes de mantenimiento**, **Mapa** y **Cronología
 de activos** tienen su propio botón **Ayuda** con el mismo panel.
 
-<!-- PICTURE LATER: help-pane.png (shot list "later") once the Help button shows on forms – needs the ribbon metadata regeneration in dev-ai, Dimitar decides when. -->
+![El panel Ayuda junto a un formulario de activo](img/help-pane.png)
 
 **El Centro de ayuda.** Cambie al área **Ayuda y soporte** y abra **Centro de ayuda**. Busque en la ayuda, o elija un área en
 **Ayuda por área** para ver sus temas y sus **Guías**. El Centro de ayuda también muestra las **Novedades** de su versión.

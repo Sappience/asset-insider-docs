@@ -135,7 +135,7 @@ the topic of the screen you are on – for example *Assets* on an asset. In the 
 The pane stays open while you work; close it with **✕**. Pages such as **Maintenance Plans**, **Map** and **Timeline** have
 their own **Help** button with the same pane.
 
-<!-- PICTURE LATER: help-pane.png (shot list "later") once the Help button shows on forms – needs the ribbon metadata regeneration in dev-ai, Dimitar decides when. -->
+![The Help pane next to an asset form](img/help-pane.png)
 
 **The Help Center.** Switch the area to **Help and Support** and open **Help Center**. Search the help, or pick an area under
 **Help by area** to see its topics and **Guides**. The Help Center also shows **What's new** in your release.
