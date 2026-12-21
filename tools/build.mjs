@@ -9,9 +9,9 @@ import { ROOT, CONFIG, walk, readText, parse, stringify, sections, links, slug, 
 
 const OUT = path.join(ROOT, '_site');
 const UI = {
-  en: { topics: 'Help topics', guides: 'Guides', release: 'Release', sample: 'Sample page – the real help comes with the release.', fallback: 'This page is not translated yet – shown in English.', version: 'Version', home: 'Home', search: 'Search', noResults: 'No results', name: 'English', more: 'More', updated: 'Last updated:', report: 'Report a problem' },
-  bg: { topics: 'Помощни теми', guides: 'Ръководства', release: 'Версия', sample: 'Примерна страница – истинската помощ идва с версията.', fallback: 'Страницата още не е преведена – показана на английски.', version: 'Версия', home: 'Начало', search: 'Търсене', noResults: 'Няма резултати', name: 'Български', more: 'Още', updated: 'Последна промяна:', report: 'Съобщете за проблем' },
-  es: { topics: 'Temas de ayuda', guides: 'Guías', release: 'Versión', sample: 'Página de ejemplo: la ayuda real llega con la versión.', fallback: 'Esta página aún no está traducida; se muestra en inglés.', version: 'Versión', home: 'Inicio', search: 'Buscar', noResults: 'Sin resultados', name: 'Español', more: 'Más', updated: 'Última actualización:', report: 'Informar de un problema' },
+  en: { topics: 'Help topics', guides: 'Guides', release: 'Release', sample: 'Sample page – the real help comes with the release.', fallback: 'This page is not translated yet – shown in English.', version: 'Version', home: 'Home', search: 'Search', noResults: 'No results', name: 'English', more: 'More', updated: 'Last updated:', report: 'Report a problem', menu: 'Menu', onPage: 'On this page', skip: 'Skip to content', searchHelp: 'Search the help', startHere: 'Start here', startText: 'New to Asset Insider? The Getting started guide shows you around the app.', areas: 'Help by area', videos: 'Watch it in two minutes', guide: 'Guide', topicsN: (n) => (n === 1 ? '1 topic' : `${n} topics`), demo: 'Request a demo', contact: 'Contact us', privacy: 'Privacy policy', cookies: 'Cookies policy', close: 'Close', video: 'Video', captions: 'English' },
+  bg: { topics: 'Помощни теми', guides: 'Ръководства', release: 'Версия', sample: 'Примерна страница – истинската помощ идва с версията.', fallback: 'Страницата още не е преведена – показана на английски.', version: 'Версия', home: 'Начало', search: 'Търсене', noResults: 'Няма резултати', name: 'Български', more: 'Още', updated: 'Последна промяна:', report: 'Съобщете за проблем', menu: 'Меню', onPage: 'На тази страница', skip: 'Към съдържанието', searchHelp: 'Търсене в помощта', startHere: 'Започнете оттук', startText: 'Нови сте в Asset Insider? Ръководството „Първи стъпки“ ви показва приложението.', areas: 'Помощ по области', videos: 'Вижте го за две минути', guide: 'Ръководство', topicsN: (n) => (n === 1 ? '1 тема' : `${n} теми`), demo: 'Заявете демонстрация', contact: 'Свържете се с нас', privacy: 'Политика за поверителност', cookies: 'Политика за бисквитките', close: 'Затвори', video: 'Видео', captions: 'Български' },
+  es: { topics: 'Temas de ayuda', guides: 'Guías', release: 'Versión', sample: 'Página de ejemplo: la ayuda real llega con la versión.', fallback: 'Esta página aún no está traducida; se muestra en inglés.', version: 'Versión', home: 'Inicio', search: 'Buscar', noResults: 'Sin resultados', name: 'Español', more: 'Más', updated: 'Última actualización:', report: 'Informar de un problema', menu: 'Menú', onPage: 'En esta página', skip: 'Ir al contenido', searchHelp: 'Buscar en la ayuda', startHere: 'Empiece aquí', startText: '¿Es nuevo en Asset Insider? La guía Primeros pasos le muestra la aplicación.', areas: 'Ayuda por área', videos: 'Véalo en dos minutos', guide: 'Guía', topicsN: (n) => (n === 1 ? '1 tema' : `${n} temas`), demo: 'Solicitar una demostración', contact: 'Contacto', privacy: 'Política de privacidad', cookies: 'Política de cookies', close: 'Cerrar', video: 'Vídeo', captions: 'Español' },
 };
 const ui = (lang) => UI[lang] || UI.en;
 
@@ -40,6 +40,15 @@ const marked = new Marked({
   },
 });
 
+/** A paragraph with only a video "image" → a player with controls and the captions next to it (<name>.vtt), when there. */
+function videos(html, { lang, hasFile }) {
+  return html.replace(/<p><img src="([^"]+\.(?:webm|mp4))" alt="([^"]*)"[^>]*><\/p>/g, (_, src, alt) => {
+    const vtt = src.replace(/\.(webm|mp4)$/, '.vtt');
+    const track = hasFile(vtt) ? `<track kind="captions" src="${vtt}" srclang="${lang}" label="${esc(ui(lang).captions)}" default>` : '';
+    return `<figure class="video"><video controls preload="metadata" playsinline src="${src}" aria-label="${alt}">${track}</video><figcaption><span class="badge">${esc(ui(lang).video)}</span> ${alt}<span class="dur"></span></figcaption></figure>`;
+  });
+}
+
 /** Markdown body → HTML: fixed section ids, link ids as data-link-id. */
 function render(body) {
   let inCode = false;
@@ -60,44 +69,100 @@ function render(body) {
   return marked.parse(src).replace(/<a href="(https?:\/\/[^"]+)"/g, '<a href="$1" target="_blank" rel="noopener"');
 }
 
+const areaName = (id, lang) => (CONFIG.areaNames?.[lang] || {})[id] || (CONFIG.areaNames?.en || {})[id] || id;
+const LINKS = CONFIG.siteLinks || {};
+const ext = (href, text) => `<a href="${esc(href)}" target="_blank" rel="noopener">${esc(text)}</a>`;
+
+/** "On this page": the h2 sections of the page, when there are two or more. */
+function toc(html, u) {
+  const items = [...html.matchAll(/<h2 id="([^"]+)">([\s\S]*?) <a class="anchor"/g)].map((m) => ({ id: m[1], text: m[2].replace(/<[^>]+>/g, '') }));
+  return items.length < 2 ? '' : `<nav class="toc" aria-label="${esc(u.onPage)}"><h2>${esc(u.onPage)}</h2><ul>${items.map((i) => `<li><a href="#${esc(i.id)}">${i.text}</a></li>`).join('')}</ul></nav>`;
+}
+
+/** The home page: search, Start here, What's new, the areas with their guide and topics, the videos. */
+function home({ title, intro, nav, lang, up }) {
+  const u = ui(lang);
+  const href = (rel) => up + rel.replace(/\.md$/, '.html');
+  const start = nav.areas.find((a) => a.id === 'getting-started')?.guide;
+  const whatsNew = nav.pages.find((p) => p.rel === 'whats-new.md');
+  const tiles = nav.areas.filter((a) => a.id !== 'getting-started').map((a) => {
+    const main = a.guide || a.topics[0];
+    return `<li class="tile"><a href="${href(main.rel)}"><strong>${esc(a.name)}</strong><span>${[a.guide ? esc(u.guide) : '', a.topics.length ? esc(u.topicsN(a.topics.length)) : ''].filter(Boolean).join(' · ')}</span></a></li>`;
+  }).join('');
+  const vids = nav.videos.map((v) => `<li><a class="vcard" href="${href(v.rel)}#video"><span class="play" aria-hidden="true"></span><strong>${esc(v.name)}</strong></a></li>`).join('');
+  return `<section class="hero">
+  <h1>${esc(title)}</h1>
+  ${intro}
+  <div class="hero-search"><input class="q" type="search" placeholder="${esc(u.searchHelp)}" aria-label="${esc(u.searchHelp)}" data-results="hero-results" data-none="${esc(u.noResults)}"><ul id="hero-results" class="results" hidden></ul></div>
+  <div class="cards">
+    ${start ? `<a class="card start" href="${href(start.rel)}"><small>${esc(u.startHere)}</small><strong>${esc(start.title)}</strong><span>${esc(u.startText)}</span></a>` : ''}
+    ${whatsNew ? `<a class="card" href="${href(whatsNew.rel)}"><small>${esc(u.release)} ${esc(CONFIG.current)}</small><strong>${esc(whatsNew.title)}</strong></a>` : ''}
+  </div>
+</section>
+<h2 id="areas">${esc(u.areas)}</h2>
+<ul class="tiles">${tiles}</ul>
+${vids ? `<h2 id="videos">${esc(u.videos)}</h2><ul class="vcards">${vids}</ul>` : ''}`;
+}
+
 function page({ title, html, lang, version, versions, rel, nav, meta, depth, updated }) {
   const up = '../'.repeat(depth);
   const u = ui(lang);
-  const navList = (items) => items.map((i) => `<li><a href="${up}${i.rel.replace(/\.md$/, '.html')}"${i.rel === rel ? ' aria-current="page"' : ''}>${esc(i.title)}</a></li>`).join('');
-  const langs = CONFIG.languages.map((l) => `<a href="${up}../${l}/${rel.replace(/\.md$/, '.html')}" lang="${l}"${l === lang ? ' aria-current="true"' : ''}>${esc(ui(l).name)}</a>`).join(' · ');
+  const isHome = rel === 'index.md';
+  const link = (i) => `<li><a href="${up}${i.rel.replace(/\.md$/, '.html')}"${i.rel === rel ? ' aria-current="page"' : ''}>${esc(i.title)}</a></li>`;
+  const areaNav = nav.areas.map((a) => {
+    const items = [a.guide, ...a.topics].filter(Boolean);
+    const open = items.some((i) => i.rel === rel);
+    return `<details${open ? ' open' : ''}><summary>${esc(a.name)}</summary><ul>${items.map(link).join('')}</ul></details>`;
+  }).join('');
+  const langs = CONFIG.languages.map((l) => `<a href="${up}../${l}/${rel.replace(/\.md$/, '.html')}" lang="${l}" hreflang="${l}"${l === lang ? ' aria-current="true"' : ''} title="${esc(ui(l).name)}"><span class="lname">${esc(ui(l).name)}</span><span class="lcode">${l.toUpperCase()}</span></a>`).join('');
   const vers = versions.map((v) => `<option value="${up}../../${v}/${lang}/index.html"${v === version ? ' selected' : ''}>${v}</option>`).join('');
   const banners = [meta.status === 'sample' ? `<p class="note">${esc(u.sample)}</p>` : '', meta.fallback ? `<p class="note">${esc(u.fallback)}</p>` : ''].join('');
+  const onPage = isHome ? '' : toc(html, u);
+  const foot = [LINKS.website && ext(LINKS.website, 'assetinsider.ai'), LINKS.demo && ext(LINKS.demo, u.demo), LINKS.contact && ext(LINKS.contact, u.contact),
+    CONFIG.feedbackUrl && ext(CONFIG.feedbackUrl, u.report), LINKS.privacy && ext(LINKS.privacy, u.privacy), LINKS.cookies && ext(LINKS.cookies, u.cookies)].filter(Boolean).map((a) => `<li>${a}</li>`).join('');
   return `<!DOCTYPE html>
 <html lang="${lang}">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>${esc(title)} – Asset Insider ${esc(version)}</title>
+<link rel="icon" type="image/png" href="${up}../../assets/icon.png">
+<link rel="apple-touch-icon" href="${up}../../assets/icon.png">
+<meta name="theme-color" content="#0f2f4f">
+<link rel="stylesheet" href="${up}../../assets/fonts/fonts.css">
 <link rel="stylesheet" href="${up}../../assets/site.css">
 <link rel="alternate" type="text/markdown" href="${esc(path.posix.basename(rel))}">
 </head>
-<body>
+<body${isHome ? ' class="home"' : ''}>
+<a class="skip" href="#content">${esc(u.skip)}</a>
 <header class="top">
-  <a class="brand" href="${up}index.html">Asset Insider <span>${esc(u.home)}</span></a>
-  <label class="ver">${esc(u.version)} <select onchange="location.href=this.value">${vers}</select></label>
-  <nav class="langs">${langs}</nav>
+  <button class="menu" type="button" aria-expanded="false" aria-controls="nav">${esc(u.menu)}</button>
+  <a class="brand" href="${up}index.html"><img src="${up}../../assets/logo.png" alt="Asset Insider" width="215" height="24"><span>${esc(u.home)}</span></a>
+  <div class="tools">
+    <label class="ver">${esc(u.version)} <select onchange="location.href=this.value">${vers}</select></label>
+    <nav class="langs" aria-label="Language">${langs}</nav>
+  </div>
 </header>
 <div class="wrap">
-<aside>
-  <input id="q" type="search" placeholder="${esc(u.search)}" aria-label="${esc(u.search)}" data-index="${up}search-index.json" data-up="${up}" data-none="${esc(u.noResults)}">
-  <ul id="results" hidden></ul>
-  <h2>${esc(u.topics)}</h2><ul>${navList(nav.topics)}</ul>
-  <h2>${esc(u.guides)}</h2><ul>${navList(nav.guides)}</ul>
-  ${nav.pages.length ? `<h2>${esc(u.more)}</h2><ul>${navList(nav.pages)}</ul>` : ''}
+<aside id="nav">
+  <input class="q" type="search" placeholder="${esc(u.search)}" aria-label="${esc(u.search)}" data-results="results" title="/" data-none="${esc(u.noResults)}">
+  <ul id="results" class="results" hidden></ul>
+  <nav aria-label="${esc(u.areas)}">${areaNav}
+  ${nav.pages.length ? `<details${nav.pages.some((p) => p.rel === rel) ? ' open' : ''}><summary>${esc(u.more)}</summary><ul>${nav.pages.map(link).join('')}</ul></details>` : ''}</nav>
 </aside>
-<main>
-${banners}<h1>${esc(title)}</h1>
-${html}
-<footer class="page-foot">${[updated ? `${esc(u.updated)} <time datetime="${updated}">${esc(longDate(updated, lang))}</time>` : '',
-    CONFIG.feedbackUrl ? `<a href="${esc(CONFIG.feedbackUrl)}" target="_blank" rel="noopener">${esc(u.report)}</a>` : ''].filter(Boolean).join(' · ')}</footer>
+<main id="content" tabindex="-1">
+${banners}${isHome ? '' : `<h1>${esc(title)}</h1>\n`}${isHome ? home({ title, intro: (html.match(/<p>[\s\S]*?<\/p>/) || [""])[0], nav, lang, up }) : html}
+<div class="page-foot">${[updated ? `${esc(u.updated)} <time datetime="${updated}">${esc(longDate(updated, lang))}</time>` : '',
+    CONFIG.feedbackUrl ? ext(CONFIG.feedbackUrl, u.report) : ''].filter(Boolean).join(' · ')}</div>
 </main>
+${onPage}
 </div>
+<footer class="site-foot">
+  <div class="inner"><a class="foot-brand" href="${up}index.html"><img src="${up}../../assets/icon.png" alt="" width="28" height="28"> Asset Insider</a><ul>${foot}</ul><p>© ${new Date().getUTCFullYear()} Asset Insider</p></div>
+</footer>
+<div class="zoom" hidden role="dialog" aria-label="${esc(u.close)}"><button type="button" aria-label="${esc(u.close)}">✕</button><img alt=""></div>
 <script src="${up}../../assets/search.js"></script>
+<script src="${up}../../assets/site.js"></script>
 </body>
 </html>
 `;
@@ -105,7 +170,8 @@ ${html}
 
 fs.rmSync(OUT, { recursive: true, force: true });
 fs.mkdirSync(path.join(OUT, 'assets'), { recursive: true });
-for (const f of ['site.css', 'search.js']) fs.copyFileSync(path.join(ROOT, 'tools/site', f), path.join(OUT, 'assets', f));
+for (const f of ['site.css', 'search.js', 'site.js', 'logo.png', 'icon.png']) fs.copyFileSync(path.join(ROOT, 'tools/site', f), path.join(OUT, 'assets', f));
+fs.cpSync(path.join(ROOT, 'tools/site/fonts'), path.join(OUT, 'assets/fonts'), { recursive: true }); // Source Sans Pro, the assetinsider.ai font (make-fonts.mjs)
 
 const list = trees();
 const versions = list.map((t) => t.version).reverse();
@@ -136,15 +202,22 @@ for (const t of list) {
     }
     const sort = (a, b) => (+a.meta.order || 999) - (+b.meta.order || 999) || a.meta.title.localeCompare(b.meta.title);
     const nav = {
-      topics: docs.filter((d) => d.kind === 'topic').sort(sort).map((d) => ({ rel: d.rel, title: d.meta.title })),
-      guides: docs.filter((d) => d.kind === 'guide' && d.rel.endsWith('/index.md')).sort(sort).map((d) => ({ rel: d.rel, title: d.meta.title })),
+      topics: docs.filter((d) => d.kind === 'topic').sort(sort).map((d) => ({ rel: d.rel, title: d.meta.title, area: d.meta.area })),
+      guides: docs.filter((d) => d.kind === 'guide' && d.rel.endsWith('/index.md')).sort(sort).map((d) => ({ rel: d.rel, title: d.meta.title, area: d.meta.area })),
       pages: docs.filter((d) => d.kind === 'page' && d.rel !== 'index.md').sort(sort).map((d) => ({ rel: d.rel, title: d.meta.title })),
     };
+    // the sidebar and the home page: per area (docs.json order) its guide and its topics A to Z in this language; topics without an area under More
+    const byTitle = (a, b) => a.title.localeCompare(b.title, lang);
+    nav.areas = (CONFIG.areas || []).map((id) => ({ id, name: areaName(id, lang), guide: nav.guides.find((g) => g.area === id), topics: nav.topics.filter((p) => p.area === id).sort(byTitle) }))
+      .filter((a) => a.guide || a.topics.length);
+    nav.pages = [...nav.pages, ...nav.topics.filter((p) => !(CONFIG.areas || []).includes(p.area)).sort(byTitle)];
+    nav.videos = docs.filter((d) => d.kind === 'guide' && /\]\(video\/[^)]+\.(webm|mp4)\)/.test(d.body))
+      .map((d) => ({ rel: d.rel, name: d.meta.area ? areaName(d.meta.area, lang) : d.meta.title })).sort((a, b) => a.name.localeCompare(b.name, lang));
     const index = [], linkIds = {}, keyPages = {};
     for (const d of docs) {
       const depth = d.rel.split('/').length - 1;
       fs.writeFileSync(path.join(out, d.rel.replace(/\.md$/, '.html')),
-        page({ title: d.meta.title, html: render(d.body), lang, version: t.version, versions, rel: d.rel, nav, meta: d.meta, depth, updated: d.updated }), 'utf8');
+        page({ title: d.meta.title, html: videos(render(d.body), { lang, hasFile: (src) => fs.existsSync(path.join(out, path.posix.dirname(d.rel), src)) }), lang, version: t.version, versions, rel: d.rel, nav, meta: d.meta, depth, updated: d.updated }), 'utf8');
       count++;
       const keys = d.kind === 'topic' ? [].concat(d.meta.keys || []) : [];
       const key = keys[0] || null;

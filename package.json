@@ -13,5 +13,8 @@
   },
   "dependencies": {
     "marked": "18.4.1"
+  },
+  "devDependencies": {
+    "@fontsource/source-sans-pro": "^5.3.1"
   }
 }

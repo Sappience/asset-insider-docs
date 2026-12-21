@@ -1,7 +1,6 @@
 ---
 title: Asset Insider help
 order: 0
-status: sample
 ---
 
 Help for Asset Insider, the asset management app on Microsoft Dataverse.

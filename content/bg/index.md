@@ -1,7 +1,6 @@
 ---
 title: Помощ за Asset Insider
 order: 0
-status: sample
 source-hash: 4691d360def6
 ---
 
