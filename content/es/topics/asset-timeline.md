@@ -13,7 +13,7 @@ Solo muestra el historial; no se puede cambiar.
 ## Qué se registra {#events}
 
 Se escribe un evento cada vez que cambia **Responsable**, **Ubicación**, **Empresa**, **Disponibilidad**, **Condición** o
-**Dado de baja** de un activo. Cada evento muestra:
+**Enajenado** de un activo. Cada evento muestra:
 
 - el tipo de evento y la orden que hizo el cambio (por ejemplo, una orden de transferencia), o *Manualmente*;
 - los valores anteriores y posteriores;

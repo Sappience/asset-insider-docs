@@ -39,7 +39,7 @@ enajenaciones. Los detalles están en [Enajenaciones](../../topics/ai_disposal.m
 5. Si otro activo toma el relevo de este, marque **Activo sucesor disponible** y elija el **Activo sucesor**.
 6. Seleccione **Guardar**.
 
-La enajenación recibe su número, por ejemplo *AIDI-00001014*, el **Estado de la baja** *Solicitado* y el **Origen de la baja**
+La enajenación recibe su número, por ejemplo *AIDI-00001014*, el **Estado de la enajenación** *Solicitado* y el **Origen de la enajenación**
 *Manualmente*. El activo queda reservado para la enajenación: otras transacciones ya no pueden usarlo. La enajenación también
 copia el número interno y el número de serie del activo.
 
@@ -72,22 +72,22 @@ Cuando el activo se haya vendido, desechado o devuelto de verdad:
 2. Marque **Completo**.
 3. Confirme que quiere completarla.
 
-El **Estado de la baja** pasa a *Completado*, y la enajenación pasa a ser de solo lectura e inactiva. La encontrará de nuevo en la
+El **Estado de la enajenación** pasa a *Completado*, y la enajenación pasa a ser de solo lectura e inactiva. La encontrará de nuevo en la
 vista **Enajenaciones completadas**.
 
 ## Qué cambia en el activo {#asset}
 
 Una enajenación completada cambia el activo por sí sola:
 
-- el activo queda marcado como **Dado de baja**, con el escenario de enajenación, y pasa a inactivo: ya no aparece en las vistas
+- el activo queda marcado como **Enajenado**, con el escenario de enajenación, y pasa a inactivo: ya no aparece en las vistas
   de activos activos;
-- su **Disponibilidad** pasa a *Dado de baja*;
+- su **Disponibilidad** pasa a *Enajenado*;
 - su pestaña **Ciclo de vida** muestra la enajenación en **Disposal Info**;
 - vuelve a estar libre: ninguna transacción lo retiene;
 - se quita de sus planes de mantenimiento, y sus órdenes de trabajo abiertas se cancelan con el motivo *Disposed*;
-- su historial recibe un evento *Dado de baja*. Vea [Cronología](../../topics/asset-timeline.md).
+- su historial recibe un evento *Enajenado*. Vea [Cronología](../../topics/asset-timeline.md).
 
-![La pestaña Ciclo vital de un activo dado de baja](img/asset-lifecycle.png)
+![La pestaña Ciclo vital de un activo enajenado](img/asset-lifecycle.png)
 
 En una venta, el importe de ventas se registra como ingreso: aparece una línea de coste *Sold* en la pestaña **Costes** de la
 enajenación y en el activo. Vea [Transacciones creadas automáticamente](../../topics/ai_cost.md#automatic). Otros costes de la
@@ -103,24 +103,24 @@ Para detener una enajenación que todavía está *Solicitado*:
 2. Marque **Cancelar**.
 3. Confirme que quiere cancelarla.
 
-El **Estado de la baja** pasa a *Cancelada* y el activo vuelve a estar libre. Una enajenación cancelada no se puede volver a usar:
+El **Estado de la enajenación** pasa a *Cancelada* y el activo vuelve a estar libre. Una enajenación cancelada no se puede volver a usar:
 cree una nueva cuando haga falta.
 
 ## Seguir sus enajenaciones {#follow}
 
-**Estado de la baja** muestra en qué punto está una enajenación:
+**Estado de la enajenación** muestra en qué punto está una enajenación:
 
-| Estado de la baja | Significa |
+| Estado de la enajenación | Significa |
 |---|---|
 | **Solicitado** | creada; el activo está reservado; espera la aprobación o que se complete |
 | **En progreso** | aprobada; espera que se complete |
-| **Completado** | hecha; el activo está dado de baja |
+| **Completado** | hecha; el activo está enajenado |
 | **Cancelada** | detenida a mano, rechazada o con tiempo agotado; el activo vuelve a estar libre |
 
 Las vistas de la lista **Enajenaciones** le ayudan a encontrarlas: **Enajenaciones abiertas**, **Pendiente de aprobación**,
 **Enajenaciones completadas**, **Enajenaciones canceladas**, **Activos vendidos** y **Reemplazos**.
 
-No todas las enajenaciones se crean a mano. **Origen de la baja** muestra de dónde viene:
+No todas las enajenaciones se crean a mano. **Origen de la enajenación** muestra de dónde viene:
 
 - *Manualmente* – creada a mano, desde una línea presupuestaria o desde una
   [solicitud de activo](../asset-requests/index.md#fulfil) que reemplaza un activo;

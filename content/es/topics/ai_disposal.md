@@ -11,10 +11,10 @@ Una enajenación retira un activo del uso: vendido, desechado, devuelto, perdido
 
 ## De dónde vienen las enajenaciones {#origin}
 
-**Origen de la baja** muestra cómo se creó una enajenación:
+**Origen de la enajenación** muestra cómo se creó una enajenación:
 
 - **Manualmente** – creada a mano o desde una línea presupuestaria;
-- **Propuesta** – propuesta cada día para los activos libres que han llegado al final de su vida prevista (**Baja planificada**
+- **Propuesta** – propuesta cada día para los activos libres que han llegado al final de su vida prevista (**Enajenación planificada**
   está marcada);
 - **Automáticamente** – desde una [solicitud de activo](ai_assetrequest.md) que reemplaza un activo, o cuando la condición de un
   activo pasa a *No reparable*, o su disponibilidad pasa a *Perdido*, *Vendido* o *Reemplazar* (por ejemplo, tras un reemplazo
@@ -42,7 +42,7 @@ o con tiempo agotado se cancela.
 
 Marque **Completado** y confirme. Entonces el activo:
 
-- queda marcado como dado de baja, con el escenario de enajenación, y pasa a inactivo;
+- queda marcado como enajenado, con el escenario de enajenación, y pasa a inactivo;
 - se quita de sus planes de mantenimiento; sus órdenes de trabajo abiertas se cancelan;
 - en una venta, el importe de ventas se registra como ingreso.
 

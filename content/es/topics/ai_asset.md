@@ -41,7 +41,7 @@ arrendamientos/alquileres). Así el historial del activo queda completo.
 El encabezado muestra tres cosas:
 
 - **Disponibilidad** – lo que hace el activo: *Listo para usar*, *Reservado*, *En uso*, *En tránsito*, *Para inspección*,
-  *Faltante*, *Perdido*, *Dado de baja* y más.
+  *Faltante*, *Perdido*, *Enajenado* y más.
 - **Condición** – *Operativo*, *Defectuoso*, *Roto* o *No reparable*. Las órdenes de trabajo la fijan al completarse.
 - **Estado de la reserva** – la transacción que retiene el activo: *Libre*, *Orden de transferencia*, *Orden de trabajo*,
   *Transferencia rápida*, *Orden de servicio*, *Para inventario*, *Enajenación* o *Arrendamiento/Alquiler*.
@@ -77,7 +77,7 @@ condición y baja, con el valor anterior y el posterior y la orden que lo hizo. 
 
 - **Información de compra** – proveedor, fechas, precio, factura y la orden de compra de la que procede el activo.
 - **Garantía** – la garantía del activo y sus acuerdos de garantía. Vea [Garantías](ai_warranty.md).
-- **Ciclo de vida** – fechas, vida útil total, el plan de baja y la enajenación una vez que el activo se ha dado de baja.
+- **Ciclo de vida** – fechas, vida útil total, el plan de enajenación y la enajenación una vez que el activo se ha dado de baja.
 - **Informes de fallos**, **MPP** y **Mantenimiento** – fallos, planes de mantenimiento y las cifras de mantenimiento y las
   órdenes de trabajo del activo. Vea [Órdenes de trabajo](ai_workorder.md).
 - **Presupuesto** y **Costes** – líneas de presupuesto y los costes registrados en el activo.

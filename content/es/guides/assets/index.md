@@ -60,7 +60,7 @@ Las otras pestañas:
 |---|---|
 | **Información de compra** | proveedor, fechas de compra y de factura, precio, y la orden de compra o el arrendamiento/alquiler del que procede el activo |
 | **Garantía** | si el activo tiene garantía, hasta cuándo, y sus [acuerdos de garantía](../../topics/ai_warranty.md) |
-| **Ciclo de vida** | las fechas del activo, su plan de baja y, una vez dado de baja, la enajenación – vea [más abajo](#lifecycle) |
+| **Ciclo de vida** | las fechas del activo, su plan de enajenación y, una vez dado de baja, la enajenación – vea [más abajo](#lifecycle) |
 | **Parámetros** | los valores de los [parámetros personalizados](../../topics/ai_parameter.md#values) del activo |
 | **Informes de fallos**, **MPP**, **Mantenimiento** | fallos, planes de mantenimiento y órdenes de trabajo – vea [más abajo](#maintenance) |
 | **Presupuesto**, **Costes** | líneas de presupuesto y los [costes e ingresos](../../topics/ai_cost.md) registrados en el activo |
@@ -111,7 +111,7 @@ guardado. Solo cambian mediante una transacción, así el historial del activo q
 
 ## Planificar la vida del activo {#lifecycle}
 
-La pestaña **Ciclo de vida** contiene las fechas del activo y su plan de baja.
+La pestaña **Ciclo de vida** contiene las fechas del activo y su plan de enajenación.
 
 1. Abra el activo y seleccione la pestaña **Ciclo de vida**.
 2. En **Fechas**, rellene:
@@ -125,13 +125,13 @@ La pestaña **Ciclo de vida** contiene las fechas del activo y su plan de baja.
      **Otro escenario de enajenación**.
 4. Seleccione **Guardar**.
 
-![La pestaña Ciclo vital: fechas, plan de baja y vida útil total](img/asset-lifecycle.png)
+![La pestaña Ciclo vital: fechas, plan de enajenación y vida útil total](img/asset-lifecycle.png)
 
 **Vida útil total** cuenta desde la **Primera explotación**, o desde **Creado en** cuando está vacía.
 <!-- CHECK: Total Lifetime is a number of minutes (formula DiffInMinutes), and the form shows no unit – say "minutes" here? -->
 
 Con una **Vida total planificada** y unos **Escenarios de enajenación**, se propone una [enajenación](../disposals/index.md)
-para un activo libre cuando llega a esa edad. **Disposal Info** muestra la enajenación una vez que el activo se ha dado de baja, y
+para un activo libre cuando llega a esa edad. **Información de la enajenación** muestra la enajenación una vez que el activo se ha dado de baja, y
 **Activo reemplazado** o **Activo de reemplazo** cuando una reparación lo sustituyó.
 
 ## Seguir el mantenimiento y los costes {#maintenance}
@@ -171,7 +171,7 @@ Más en [Explorador de jerarquías](../../topics/hierarchy-explorer.md).
 
 La pestaña **Cronología** lista los eventos del activo, del más reciente al más antiguo. Se escribe un evento cada vez
 que cambia la **Responsable** (el responsable), la **Ubicación**, la **Empresa**, la **Disponibilidad**, la **Condición** o
-**Dado de baja** del activo. Cada evento muestra qué cambió, de qué valor a qué valor, y la orden que hizo el cambio (por ejemplo
+**Enajenado** del activo. Cada evento muestra qué cambió, de qué valor a qué valor, y la orden que hizo el cambio (por ejemplo
 una acción rápida o una orden de transferencia) o *Manualmente*.
 
 ![La pestaña Cronología de un activo: su adquisición y dos cambios de condición](img/asset-timeline.png)

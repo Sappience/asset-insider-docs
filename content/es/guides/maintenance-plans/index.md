@@ -64,7 +64,7 @@ Abra la pestaña **Disparador**.
    añade otro grupo. Los campos de búsqueda también pueden usar *Por debajo de*, por ejemplo todos los activos por debajo de una
    ubicación ([más](../../topics/maintenance-plan.md#conditions)).
 3. Seleccione **Guardar filtros**. El recuento muestra cuántos activos coinciden ahora; **Vista previa** los muestra.
-4. Deje activado **Excluir activos dados de baja**, salvo que el plan también sea para activos dados de baja.
+4. Deje activado **Excluir activos enajenados**, salvo que el plan también sea para activos enajenados.
 5. Para dar un trabajo distinto a algunos activos (por ejemplo, a los críticos), active **Bifurcación**. El plan recibe entonces
    un paso **Bifurcación** ([Bifurcación](../../topics/maintenance-plan.md#branching)).
 6. Cuando la lista de arriba esté en verde, seleccione **Confirmar disparador**. Se comprueba el disparador y se abre la pestaña

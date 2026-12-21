@@ -151,9 +151,9 @@ Una vez seleccionada, se define una rama para cada valor relevante. Al registrar
 - Los activos cuyo valor no coincide con ninguna rama siguen la rama alternativa, para que ningún caso quede sin cubrir. Lo mismo ocurre cuando la característica está vacía en el activo, así que elija una que se mantenga de forma fiable.
 - Para características de tipo conjunto de opciones y búsqueda, todas las ramas pueden generarse automáticamente, una por cada valor disponible.
 
-### Excluir activos dados de baja {#exclude-disposed-assets}
+### Excluir activos enajenados {#exclude-disposed-assets}
 
-Determina si los activos dados de baja se incluyen en las condiciones siguientes.
+Determina si los activos enajenados se incluyen en las condiciones siguientes.
 
 ### Trigger conditions {#conditions}
 
