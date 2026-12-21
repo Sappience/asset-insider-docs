@@ -1,61 +1,61 @@
 WEBVTT
 
 1
-00:00:05.320 --> 00:00:12.400
-Las políticas de aprobación deciden quién aprueba qué. Están en Ajustes → General → Políticas de aprobación.
+00:00:05.280 --> 00:00:12.720
+Las políticas de aprobación deciden quién aprueba qué. Están en Configuración → General → Políticas de aprobación.
 
 2
-00:00:12.400 --> 00:00:19.320
+00:00:12.720 --> 00:00:19.640
 Cada política es para un proceso: compras, transferencias, enajenaciones, arrendamiento/alquiler o solicitudes de activos.
 
 3
-00:00:23.000 --> 00:00:30.480
+00:00:23.280 --> 00:00:30.920
 Los detalles de la política: el proceso, la ubicación para la que es, Global o Local y, si se quiere, una categoría.
 
 4
-00:00:30.480 --> 00:00:35.000
+00:00:30.920 --> 00:00:35.440
 El tipo de aprobación: todos deben aprobar, o decide la primera respuesta.
 
 5
-00:00:35.000 --> 00:00:42.360
+00:00:35.440 --> 00:00:42.800
 Cuando una transacción recibe su ubicación, se usa la política más específica: local antes que global, con categoría antes que sin ella.
 
 6
-00:00:42.360 --> 00:00:51.480
+00:00:42.800 --> 00:00:51.880
 Los Usuarios de aprobación son los aprobadores de esta política.
 
 7
-00:00:51.480 --> 00:00:58.360
+00:00:51.880 --> 00:00:58.760
 Un aprobador es un usuario o un rol: todas las personas con ese rol de seguridad en la unidad de negocio de la ubicación.
 
 8
-00:00:58.360 --> 00:01:07.200
+00:00:58.760 --> 00:01:07.600
 A los aprobadores en paralelo se les pregunta a la vez; a los secuenciales, uno tras otro, en el orden de la Secuencia de aprobación.
 
 9
-00:01:10.000 --> 00:01:19.680
+00:01:10.400 --> 00:01:20.120
 Aquí, una orden de compra. Su ubicación – y su categoría – eligen la política que corresponde.
 
 10
-00:01:19.680 --> 00:01:24.000
+00:01:20.120 --> 00:01:24.400
 La política aparece en la Etapa De Aprobación de la barra del proceso.
 
 11
-00:01:24.000 --> 00:01:29.840
+00:01:24.400 --> 00:01:30.240
 Ponga Enviar para aprobación en Sí y guarde: se pregunta a los aprobadores enseguida.
 
 12
-00:01:32.640 --> 00:01:37.440
+00:01:33.040 --> 00:01:37.880
 La pestaña Aprobadores muestra a quién se preguntó, en qué orden y su respuesta.
 
 13
-00:01:37.440 --> 00:01:44.960
+00:01:37.880 --> 00:01:45.400
 El Estado de aprobación muestra en qué punto está: Enviado, Aprobado, Rechazado, Tiempo agotado – o No se encontraron aprobadores cuando la política no encontró a nadie.
 
 14
-00:01:47.760 --> 00:01:56.680
+00:01:48.200 --> 00:01:57.080
 Los aprobadores responden en Aprobaciones de Power Automate – en Teams, Outlook o la aplicación Aprobaciones – con un comentario cuando hace falta.
 
 15
-00:01:56.680 --> 00:02:02.800
+00:01:57.080 --> 00:02:03.160
 Para pasar una solicitud abierta a otra persona, por ejemplo durante unas vacaciones, rellene Reasignar a.

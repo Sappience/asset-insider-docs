@@ -1,7 +1,7 @@
 WEBVTT
 
 1
-00:00:05.360 --> 00:00:13.120
+00:00:05.320 --> 00:00:13.120
 Los planes de mantenimiento crean el trabajo planificado de sus activos. Están en Mantenimiento → Planes de mantenimiento.
 
 2
@@ -9,25 +9,25 @@ Los planes de mantenimiento crean el trabajo planificado de sus activos. Están 
 Cada fila es un plan, con su estado y su configuración.
 
 3
-00:00:19.480 --> 00:00:26.280
+00:00:19.520 --> 00:00:26.320
 Un plan empieza con un nombre, un tipo de mantenimiento, el objeto (activo o ubicación) y si es programado o por evento.
 
 4
-00:00:26.280 --> 00:00:31.800
+00:00:26.320 --> 00:00:31.840
 El cuadro de pasos muestra lo que viene: Crear plan, Disparador, Acciones, Inscripción y Activar.
 
 5
-00:00:45.120 --> 00:00:57.000
+00:00:45.080 --> 00:00:56.800
 El Disparador indica cuándo se ejecuta el plan y qué activos cubre: las condiciones de Filtros de activo.
 
 6
-00:00:57.000 --> 00:01:07.480
+00:00:56.800 --> 00:01:07.280
 Las acciones dicen qué hace el plan: aquí una orden de trabajo desde una plantilla, cada mes los días 1 y 15.
 
 7
-00:01:07.480 --> 00:01:17.240
+00:01:07.280 --> 00:01:17.120
 Configuración de inscripción decide cómo entran y salen los activos del plan.
 
 8
-00:01:17.240 --> 00:01:23.760
+00:01:17.120 --> 00:01:23.640
 Una vez activado el plan, cada activo que coincide recibe una inscripción, con una línea y una orden de trabajo por cada acción planificada.

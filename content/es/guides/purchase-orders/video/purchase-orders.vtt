@@ -1,45 +1,45 @@
 WEBVTT
 
 1
-00:00:05.320 --> 00:00:12.280
+00:00:05.280 --> 00:00:12.240
 Las órdenes de compra compran activos y artículos a un proveedor. Están en Suministro → Órdenes de compra.
 
 2
-00:00:12.280 --> 00:00:17.400
+00:00:12.240 --> 00:00:17.360
 Cada orden está Abierta mientras está en curso y Entregada cuando se ha recibido todo.
 
 3
-00:00:26.800 --> 00:00:30.840
+00:00:26.240 --> 00:00:30.240
 Elija el Proveedor: la empresa a la que compra.
 
 4
-00:00:30.840 --> 00:00:37.120
+00:00:30.240 --> 00:00:36.600
 Enviar a la ubicación es donde entrega el proveedor. También elige la política de aprobación.
 
 5
-00:00:37.120 --> 00:00:41.760
+00:00:36.600 --> 00:00:41.200
 Esperado el es cuándo espera la entrega. Guarde y la orden recibe su número.
 
 6
-00:00:45.400 --> 00:00:51.680
-Activos y Elementos contienen lo que compra: una fila por grupo, con la cantidad pedida y el precio unitario.
+00:00:44.920 --> 00:00:51.160
+Activos y Artículos contienen lo que compra: una fila por grupo, con la cantidad pedida y el precio unitario.
 
 7
-00:00:51.680 --> 00:00:56.160
+00:00:51.160 --> 00:00:55.640
 El encabezado suma las cantidades pedidas y recibidas y el importe total.
 
 8
-00:00:58.960 --> 00:01:10.640
+00:00:58.440 --> 00:01:10.080
 Cuando se aplica una política de aprobación, la orden pasa primero por la etapa de aprobación; el vídeo de aprobaciones muestra cómo.
 
 9
-00:01:10.640 --> 00:01:18.080
+00:01:10.080 --> 00:01:17.520
 Cuando el proveedor acepta la orden, ponga Confirmado por el proveedor en Sí: la orden se prepara para la recepción.
 
 10
-00:01:21.760 --> 00:01:27.800
+00:01:21.160 --> 00:01:27.240
 Los activos se reciben uno a uno: en la línea del activo, escriba cada Número de serie y marque Recibido.
 
 11
-00:01:27.800 --> 00:01:35.440
+00:01:27.240 --> 00:01:34.840
 El activo se crea en la ubicación de envío, con su proveedor, precio y garantía. Los artículos se reciben en su movimiento de artículos.
