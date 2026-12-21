@@ -1,6 +1,7 @@
 // Builds the static site into _site/ (FORMAT.md § Site addresses). Usage: node tools/build.mjs
 // Per release and language: the Markdown as is (what the app reads), an HTML page per Markdown page, images and media,
 // search-index.json and links.json. A page missing in a language is filled with the English one (front matter fallback: en).
+import crypto from 'node:crypto';
 import fs from 'node:fs';
 import { execSync } from 'node:child_process';
 import path from 'node:path';
@@ -104,6 +105,9 @@ function home({ title, intro, nav, lang, up }) {
 ${vids ? `<h2 id="videos">${esc(u.videos)}</h2><ul class="vcards">${vids}</ul>` : ''}`;
 }
 
+// a stamp on the stylesheet and script links, so a browser loads the new ones after a change (GitHub Pages lets browsers keep files 10 min)
+const ASSET_V = crypto.createHash("sha1").update(["site.css", "search.js", "site.js", "fonts/fonts.css"].map(f => fs.readFileSync(path.join(ROOT, "tools/site", f))).join("")).digest("hex").slice(0, 8);
+
 function page({ title, html, lang, version, versions, rel, nav, meta, depth, updated }) {
   const up = '../'.repeat(depth);
   const u = ui(lang);
@@ -129,8 +133,8 @@ function page({ title, html, lang, version, versions, rel, nav, meta, depth, upd
 <link rel="icon" type="image/png" href="${up}../../assets/icon.png">
 <link rel="apple-touch-icon" href="${up}../../assets/icon.png">
 <meta name="theme-color" content="#0f2f4f">
-<link rel="stylesheet" href="${up}../../assets/fonts/fonts.css">
-<link rel="stylesheet" href="${up}../../assets/site.css">
+<link rel="stylesheet" href="${up}../../assets/fonts/fonts.css?v=${ASSET_V}">
+<link rel="stylesheet" href="${up}../../assets/site.css?v=${ASSET_V}">
 <link rel="alternate" type="text/markdown" href="${esc(path.posix.basename(rel))}">
 </head>
 <body${isHome ? ' class="home"' : ''}>
@@ -161,8 +165,8 @@ ${onPage}
   <div class="inner"><a class="foot-brand" href="${up}index.html"><img src="${up}../../assets/icon.png" alt="" width="28" height="28"> Asset Insider</a><ul>${foot}</ul><p>© ${new Date().getUTCFullYear()} Asset Insider</p></div>
 </footer>
 <div class="zoom" hidden role="dialog" aria-label="${esc(u.close)}"><button type="button" aria-label="${esc(u.close)}">✕</button><img alt=""></div>
-<script src="${up}../../assets/search.js"></script>
-<script src="${up}../../assets/site.js"></script>
+<script src="${up}../../assets/search.js?v=${ASSET_V}"></script>
+<script src="${up}../../assets/site.js?v=${ASSET_V}"></script>
 </body>
 </html>
 `;
