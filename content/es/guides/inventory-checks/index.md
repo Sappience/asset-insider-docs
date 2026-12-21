@@ -36,9 +36,9 @@ detalles están en [Verificaciones de inventario](../../topics/ai_inventorycheck
 
 5. Seleccione **Guardar**. La verificación recibe su número, por ejemplo *AINV-00001010*.
 6. Si quiere, acote la verificación:
-   - en **Categorías de inventario**, añada categorías a **Mando SG nuevo** (el filtro de categorías): solo se cuentan los activos
+   - en **Categorías de inventario**, añada categorías a **Filtro de categoría**: solo se cuentan los activos
      de esas categorías y de sus subcategorías;
-   - en **Parámetros de inventario**, añada parámetros a **Categorías** (el filtro de parámetros): sus valores se registran en cada
+   - en **Parámetros de inventario**, añada parámetros a **Filtro de parámetro**: sus valores se registran en cada
      activo.
 
    ![Una verificación planificada: ubicación, fechas, filtro de categorías y filtro de parámetros](img/check-general.png)
