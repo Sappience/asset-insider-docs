@@ -3,7 +3,7 @@ title: Verificaciones de inventario
 keys: [ai_inventorycheck, ai_inventoryline, ai_inventorycheckparametervalue, new_inventorycheck]
 area: inventory-checks
 order: 10
-source-hash: 091855ca244c
+source-hash: 57d947a2c5f6
 ---
 
 Una verificación de inventario cuenta los activos y artículos de una ubicación, encuentra lo que falta o está mal ubicado y, de
@@ -12,7 +12,7 @@ paso, puede registrar valores de parámetros. Abra las verificaciones de inventa
 ## Preparar una verificación {#create}
 
 1. Abra **Verificaciones de inventario** y seleccione **Nuevo**.
-2. Elija la **Ubicación de inventario**. **Contacto principal de ubicación** se rellena desde la ubicación.
+2. Elija la **Ubicación de inventario**. **Persona principal de la ubicación** se rellena desde la ubicación.
 3. Si quiere, indique **Fecha de inicio de inventario** y **Fecha de vencimiento del inventario**.
 4. Elija qué se verifica: **Verificación física de activos**, **Conteo de artículos** o ambos.
 5. Seleccione **Guardar**.

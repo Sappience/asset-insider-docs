@@ -25,7 +25,7 @@ work orders all point to these records, so set them up first and in this order.
 | Step | Why first |
 |---|---|
 | 1. [Companies](#companies) | locations and people belong to a company |
-| 2. [People](#people) | every location needs a **Primary Contact** |
+| 2. [People](#people) | every location needs a **Primary Person** |
 | 3. [Locations](#locations) | assets and items are kept at a location |
 | 4. [Categories and groups](#categories) | every asset and item belongs to a group |
 
@@ -81,7 +81,7 @@ Create the locations from the top down, so each one can name its parent.
    - **Company** – usually your own organisation;
    - **Location Behavior** – *Physical* for a real place, *Functional* for a role such as *In repair*;
    - **Location Type** – for example *Office*, *Warehouse*, *Store* or *Server Room*;
-   - **Primary Contact** – the person responsible.
+   - **Primary Person** – the person responsible.
 3. For every location below the top level, choose the **Parent Location**.
 4. Add the address, and **Latitude** and **Longitude** to place the location on the
    [map](../../topics/asset-insider-map.md). They are not looked up from the address.
@@ -138,7 +138,7 @@ supply the group. What assets take from their group and category is in
 
 | You see | What to do |
 |---|---|
-| A location can't be saved: **Primary Contact** is required | Add the person first (see [Add the people](#people)), or select **+ New** in the lookup. |
+| A location can't be saved: **Primary Person** is required | Add the person first (see [Add the people](#people)), or select **+ New** in the lookup. |
 | A person can't be saved: **Main Role** is required | The role is missing. Add it under **Roles** in the **Settings** area. |
 | The **Tax/VAT ID** is refused | Another company already has it. Search for that company – it may be a duplicate. |
 | A location is missing from the tree | Its **Parent Location** is empty or wrong. Fix it on the form or with **Change parent…** in the Hierarchy Explorer. |

@@ -3,7 +3,7 @@ title: Ubicaciones
 keys: [ai_location]
 area: master-data
 order: 30
-source-hash: 355e80deaeba
+source-hash: 2430823655ad
 ---
 
 Una ubicación es un lugar donde se guardan activos y artículos: un emplazamiento, un edificio, un almacén, una sala. Abra las
@@ -17,7 +17,7 @@ ubicaciones desde **Partes interesadas → Ubicaciones**.
    - **Empresa** – la empresa a la que pertenece la ubicación;
    - **Comportamiento de ubicación** – *Físico* (un lugar real) o *Funcional* (un papel, por ejemplo *En reparación*);
    - **Tipo de ubicación** – por ejemplo *Almacén*, *Oficina*, *Sala* o *Planta de producción*;
-   - **Contacto principal** – la persona responsable.
+   - **Persona principal** – la persona responsable.
 3. Si quiere, elija una **Ubicación principal** y añada la dirección, el teléfono y el correo electrónico.
 4. Seleccione **Guardar**.
 

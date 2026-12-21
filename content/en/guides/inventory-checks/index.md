@@ -24,7 +24,7 @@ assets and items, count them, record parameter values on the way, and complete t
 
    ![The Inventory Checks list](img/inventory-checks.png)
 
-2. Choose the **Inventory Location**. **Location Primary Contact** is filled in from the location.
+2. Choose the **Inventory Location**. **Location Primary Person** is filled in from the location.
 3. Set the **Inventory Start Date** and **Inventory Due Date**.
 4. In the **Start Inventory** stage of the business process bar, choose what to check: set **Assets Physical Verification**,
    **Items Counting**, or both, to *Yes*.
@@ -131,7 +131,7 @@ When **Complete Inventory** is set, the check updates the assets and items, and 
 |---|---|
 | Asset *Found* | gets its previous **Availability** back and is free again |
 | Asset *Missing* | **Availability** becomes *Missing*; it is free again, so it can be found by a later check |
-| Additional asset from another location | **Availability** becomes *Misplaced*; it moves to the checked location, takes that location's **Company** and is assigned to the location's primary contact |
+| Additional asset from another location | **Availability** becomes *Misplaced*; it moves to the checked location, takes that location's **Company** and is assigned to the location's primary person |
 | A *Missing* asset that is *Found* again | **Availability** becomes *Ready for Use* |
 | **Asset Current Condition** | written to the asset's **Condition**; empty keeps the old condition |
 | Parameter **New Value** | becomes the asset's parameter value |

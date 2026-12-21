@@ -3,7 +3,7 @@ title: Órdenes de compra
 keys: [ai_purchaseorder, ai_purchaseorderitem, ai_purchaseorderline, new_purchaseorder]
 area: purchase-orders
 order: 10
-source-hash: fc88f324b4e4
+source-hash: 46947804477c
 ---
 
 Una orden de compra compra activos y artículos a un proveedor y los entrega en una ubicación. Abra las órdenes de compra desde
@@ -51,7 +51,7 @@ Al confirmar que el proveedor aceptó la orden, se preparan las líneas de recep
 Los activos se reciben uno a uno. En cada línea de la orden de compra, introduzca el **Número de serie** y marque **Recibida**. El
 activo se crea en el acto:
 
-- en la ubicación de destino, con la empresa de la ubicación y su contacto principal como responsable;
+- en la ubicación de destino, con la empresa de la ubicación y su persona principal como responsable;
 - con el grupo, la categoría, el proveedor, el número de serie, el precio de compra y los datos de la factura;
 - con una garantía, si la línea la tiene, y un coste de adquisición.
 

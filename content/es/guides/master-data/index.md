@@ -2,7 +2,7 @@
 title: Guía de datos maestros
 area: master-data
 order: 10
-source-hash: 62985825c6af
+source-hash: f256a95572cb
 ---
 
 Esta guía es para el administrador que configura los datos maestros que usa todo lo demás en Asset Insider: las
@@ -26,7 +26,7 @@ elementos, las transferencias y las órdenes de trabajo apuntan a estos registro
 | Paso | Por qué primero |
 |---|---|
 | 1. [Empresas](#companies) | las ubicaciones y las personas pertenecen a una empresa |
-| 2. [Personas](#people) | cada ubicación necesita una persona en **Contacto principal** |
+| 2. [Personas](#people) | cada ubicación necesita una **Persona principal** |
 | 3. [Ubicaciones](#locations) | los activos y los elementos se guardan en una ubicación |
 | 4. [Categorías y grupos](#categories) | cada activo y cada elemento pertenecen a un grupo |
 
@@ -84,7 +84,7 @@ Cree las ubicaciones de arriba abajo, para que cada una pueda indicar su ubicaci
    - **Empresa**: normalmente su propia organización;
    - **Comportamiento de ubicación**: *Físico* para un lugar real, *Funcional* para una función como *En reparación*;
    - **Tipo de ubicación**: por ejemplo *Oficina*, *Almacén* o *Sala de servidores*;
-   - **Contacto principal**: la persona responsable.
+   - **Persona principal**: la persona responsable.
 3. Para cada ubicación por debajo del nivel superior, elija la **Ubicación principal** (la ubicación de la que depende).
 4. Añada la dirección, y la **Latitud** y la **Longitud** para situar la ubicación en el
    [mapa](../../topics/asset-insider-map.md). No se obtienen a partir de la dirección.
@@ -142,7 +142,7 @@ categoría está en [Categorías y grupos](../../topics/ai_group.md#inheritance)
 
 | Ve | Qué hacer |
 |---|---|
-| Una ubicación no se puede guardar: **Contacto principal** es obligatorio | Añada primero la persona (consulte [Añadir las personas](#people)) o seleccione **+ Nuevo** en la búsqueda. |
+| Una ubicación no se puede guardar: **Persona principal** es obligatorio | Añada primero la persona (consulte [Añadir las personas](#people)) o seleccione **+ Nuevo** en la búsqueda. |
 | Una persona no se puede guardar: **Rol principal** es obligatorio | Falta el rol. Añádalo en **Roles**, en el área **Configuración**. |
 | Se rechaza el **ID fiscal/IVA** | Otra empresa ya lo tiene. Busque esa empresa: puede ser un duplicado. |
 | Falta una ubicación en el árbol | Su **Ubicación principal** está vacía o es incorrecta. Corríjala en el formulario o con **Cambiar padre…** en el Explorador de jerarquías. |

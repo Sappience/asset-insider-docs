@@ -3,7 +3,7 @@ title: Поръчки за покупка
 keys: [ai_purchaseorder, ai_purchaseorderitem, ai_purchaseorderline, new_purchaseorder]
 area: purchase-orders
 order: 10
-source-hash: fc88f324b4e4
+source-hash: 46947804477c
 ---
 
 Поръчката за покупка купува активи и артикули от доставчик и ги доставя до местоположение. Отворете поръчките за покупка от

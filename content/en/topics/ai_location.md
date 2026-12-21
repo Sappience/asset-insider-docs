@@ -16,7 +16,7 @@ A location is a place where assets and items are kept: a site, a building, a war
    - **Company** – the company the location belongs to;
    - **Location Behavior** – *Physical* (a real place) or *Functional* (a role, for example *In repair*);
    - **Location Type** – for example *Warehouse*, *Office*, *Room* or *Production Plant*;
-   - **Primary Contact** – the person responsible.
+   - **Primary Person** – the person responsible.
 3. Optionally choose a **Parent Location** and add the address, phone and email.
 4. Select **Save**.
 

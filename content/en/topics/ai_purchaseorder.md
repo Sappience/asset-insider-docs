@@ -48,7 +48,7 @@ When you confirm the vendor's acceptance, the receiving lines are prepared:
 Assets are received one by one. On each purchase order line, enter the **Serial Number** and tick **Received**. The asset is
 created at once:
 
-- at the ship-to location, with the location's company and primary contact as assignee;
+- at the ship-to location, with the location's company and primary person as assignee;
 - with the group, category, vendor, serial number, purchase price and invoice details;
 - with a warranty, when the line has one, and an acquisition cost.
 

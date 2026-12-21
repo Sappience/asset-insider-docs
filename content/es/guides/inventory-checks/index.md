@@ -2,7 +2,7 @@
 title: Guía de verificaciones de inventario
 area: inventory-checks
 order: 10
-source-hash: d8a672895630
+source-hash: f77a084c1d94
 ---
 
 Esta guía muestra cómo contar lo que hay en una ubicación con una verificación de inventario: planifica la verificación, la inicia
@@ -26,7 +26,7 @@ detalles están en [Verificaciones de inventario](../../topics/ai_inventorycheck
 
    ![La lista Verificaciones de inventario](img/inventory-checks.png)
 
-2. Elija la **Ubicación de inventario**. **Contacto principal de ubicación** (la persona responsable de la ubicación) se rellena a
+2. Elija la **Ubicación de inventario**. **Persona principal de la ubicación** (la persona responsable de la ubicación) se rellena a
    partir de la ubicación.
 3. Indique la **Fecha de inicio de inventario** y la **Fecha de vencimiento del inventario**.
 4. En la etapa **Iniciar Inventario** de la barra del proceso de negocio, elija qué se verifica: ponga
@@ -139,7 +139,7 @@ queda de solo lectura:
 |---|---|
 | Activo *Encontrado* | recupera su **Disponibilidad** anterior y vuelve a estar libre |
 | Activo *Faltante* | la **Disponibilidad** pasa a *Faltante*; vuelve a estar libre, así que una verificación posterior puede encontrarlo |
-| Activo adicional de otra ubicación | la **Disponibilidad** pasa a *Mal ubicado*; se mueve a la ubicación verificada, toma su **Empresa** y se asigna al contacto principal de la ubicación |
+| Activo adicional de otra ubicación | la **Disponibilidad** pasa a *Mal ubicado*; se mueve a la ubicación verificada, toma su **Empresa** y se asigna a la persona principal de la ubicación |
 | Un activo con disponibilidad *Faltante* que vuelve a estar *Encontrado* | la **Disponibilidad** pasa a *Listo para usar* |
 | **Condición actual del activo** | se escribe en la **Condición** del activo; vacía conserva la condición anterior |
 | **Nuevo valor** del parámetro | pasa a ser el valor del parámetro del activo |

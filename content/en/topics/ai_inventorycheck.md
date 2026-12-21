@@ -11,7 +11,7 @@ on the way. Open inventory checks from **Actions → Inventory Checks**.
 ## Set up a check {#create}
 
 1. Open **Inventory Checks** and select **New**.
-2. Choose the **Inventory Location**. **Location Primary Contact** is filled in from the location.
+2. Choose the **Inventory Location**. **Location Primary Person** is filled in from the location.
 3. Optionally set **Inventory Start Date** and **Inventory Due Date**.
 4. Choose what to check: **Assets Physical Verification**, **Items Counting**, or both.
 5. Select **Save**.
