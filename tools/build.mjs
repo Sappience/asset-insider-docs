@@ -85,11 +85,14 @@ function home({ title, intro, nav, lang, up }) {
   const u = ui(lang);
   const href = (rel) => up + rel.replace(/\.md$/, '.html');
   const start = nav.areas.find((a) => a.id === 'getting-started')?.guide;
-  const whatsNew = nav.pages.find((p) => p.rel === 'whats-new.md');
-  const tiles = nav.areas.filter((a) => a.id !== 'getting-started').map((a) => {
+  const whatsNew = nav.whatsNew;
+  const tile = (a) => {
     const main = a.guide || a.topics[0];
     return `<li class="tile"><a href="${href(main.rel)}"><strong>${esc(a.name)}</strong><span>${[a.guide ? esc(u.guide) : '', a.topics.length ? esc(u.topicsN(a.topics.length)) : ''].filter(Boolean).join(' · ')}</span></a></li>`;
-  }).join('');
+  };
+  const groups = nav.sections.length ? nav.sections.map((s) => ({ name: s.name, areas: s.areas.filter((a) => a.id !== 'getting-started') })).filter((s) => s.areas.length)
+    : [{ name: '', areas: nav.areas.filter((a) => a.id !== 'getting-started') }];
+  const tiles = groups.map((s) => `${s.name ? `<h3 class="sec-title">${esc(s.name)}</h3>` : ''}<ul class="tiles">${s.areas.map(tile).join('')}</ul>`).join('');
   const vids = nav.videos.map((v) => `<li><a class="vcard" href="${href(v.rel)}#video"><span class="play" aria-hidden="true"></span><strong>${esc(v.name)}</strong></a></li>`).join('');
   return `<section class="hero">
   <h1>${esc(title)}</h1>
@@ -101,7 +104,7 @@ function home({ title, intro, nav, lang, up }) {
   </div>
 </section>
 <h2 id="areas">${esc(u.areas)}</h2>
-<ul class="tiles">${tiles}</ul>
+${tiles}
 ${vids ? `<h2 id="videos">${esc(u.videos)}</h2><ul class="vcards">${vids}</ul>` : ''}`;
 }
 
@@ -113,11 +116,14 @@ function page({ title, html, lang, version, versions, rel, nav, meta, depth, upd
   const u = ui(lang);
   const isHome = rel === 'index.md';
   const link = (i) => `<li><a href="${up}${i.rel.replace(/\.md$/, '.html')}"${i.rel === rel ? ' aria-current="page"' : ''}>${esc(i.title)}</a></li>`;
-  const areaNav = nav.areas.map((a) => {
+  const areaDetails = (a) => {
     const items = [a.guide, ...a.topics].filter(Boolean);
     const open = items.some((i) => i.rel === rel);
     return `<details${open ? ' open' : ''}><summary>${esc(a.name)}</summary><ul>${items.map(link).join('')}</ul></details>`;
-  }).join('');
+  };
+  const areaNav = nav.sections.length
+    ? nav.sections.map((s) => `<div class="sec"><p class="sec-title">${esc(s.name)}</p>${s.areas.map(areaDetails).join('')}${s.pages.length ? `<ul class="plain">${s.pages.map(link).join('')}</ul>` : ''}</div>`).join('')
+    : nav.areas.map(areaDetails).join('');
   const langs = CONFIG.languages.map((l) => `<a href="${up}../${l}/${rel.replace(/\.md$/, '.html')}" lang="${l}" hreflang="${l}"${l === lang ? ' aria-current="true"' : ''} title="${esc(ui(l).name)}"><span class="lname">${esc(ui(l).name)}</span><span class="lcode">${l.toUpperCase()}</span></a>`).join('');
   const vers = versions.map((v) => `<option value="${up}../../${v}/${lang}/index.html"${v === version ? ' selected' : ''}>${v}</option>`).join('');
   const banners = [meta.status === 'sample' ? `<p class="note">${esc(u.sample)}</p>` : '', meta.fallback ? `<p class="note">${esc(u.fallback)}</p>` : ''].join('');
@@ -215,6 +221,13 @@ for (const t of list) {
     nav.areas = (CONFIG.areas || []).map((id) => ({ id, name: areaName(id, lang), guide: nav.guides.find((g) => g.area === id), topics: nav.topics.filter((p) => p.area === id).sort(byTitle) }))
       .filter((a) => a.guide || a.topics.length);
     nav.pages = [...nav.pages, ...nav.topics.filter((p) => !(CONFIG.areas || []).includes(p.area)).sort(byTitle)];
+    // sections (docs.json, as the app's menu): a heading over their areas, plus pages such as What's new; pages in no section stay under More
+    nav.sections = (CONFIG.sections || []).map((s) => ({ id: s.id, name: s.names?.[lang] || s.names?.en || s.id,
+      areas: s.areas.map((id) => nav.areas.find((a) => a.id === id)).filter(Boolean),
+      pages: (s.pages || []).map((r) => nav.pages.find((p) => p.rel === r)).filter(Boolean) })).filter((s) => s.areas.length || s.pages.length);
+    const inSection = new Set(nav.sections.flatMap((s) => s.pages.map((p) => p.rel)));
+    nav.pages = nav.pages.filter((p) => !inSection.has(p.rel));
+    nav.whatsNew = docs.find((d) => d.rel === 'whats-new.md') && { rel: 'whats-new.md', title: docs.find((d) => d.rel === 'whats-new.md').meta.title };
     nav.videos = docs.filter((d) => d.kind === 'guide' && /\]\(video\/[^)]+\.(webm|mp4)\)/.test(d.body))
       .map((d) => ({ rel: d.rel, name: d.meta.area ? areaName(d.meta.area, lang) : d.meta.title })).sort((a, b) => a.name.localeCompare(b.name, lang));
     const index = [], linkIds = {}, keyPages = {};

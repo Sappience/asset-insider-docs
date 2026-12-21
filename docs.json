@@ -12,25 +12,25 @@
   "feedbackUrl": "https://support.sappience.digital/tickets-view/new",
   "areas": [
     "getting-started",
-    "master-data",
     "assets",
     "items",
-    "custom-parameters",
+    "master-data",
     "asset-requests",
     "purchase-orders",
     "transfer-orders",
     "approvals",
     "maintenance",
     "maintenance-plans",
+    "warranties",
     "quick-actions",
     "service-requests",
     "inventory-checks",
     "disposals",
-    "warranties",
-    "criticality",
     "budgets",
     "cost-revenue",
     "analysis",
+    "custom-parameters",
+    "criticality",
     "people-access",
     "administration"
   ],
@@ -45,7 +45,7 @@
       "purchase-orders": "Purchase orders",
       "transfer-orders": "Transfer orders",
       "approvals": "Approvals",
-      "maintenance": "Maintenance",
+      "maintenance": "Work orders",
       "maintenance-plans": "Maintenance plans and enrollments",
       "quick-actions": "Quick actions",
       "service-requests": "Service requests",
@@ -69,7 +69,7 @@
       "purchase-orders": "Поръчки за покупка",
       "transfer-orders": "Поръчки за трансфер",
       "approvals": "Одобрения",
-      "maintenance": "Поддръжка",
+      "maintenance": "Работни карти",
       "maintenance-plans": "Планове за поддръжка и включвания",
       "quick-actions": "Бързи действия",
       "service-requests": "Заявки за обслужване",
@@ -93,7 +93,7 @@
       "purchase-orders": "Pedidos de compra",
       "transfer-orders": "Órdenes de transferencia",
       "approvals": "Aprobaciones",
-      "maintenance": "Mantenimiento",
+      "maintenance": "Órdenes de trabajo",
       "maintenance-plans": "Planes de mantenimiento e inscripciones",
       "quick-actions": "Acciones rápidas",
       "service-requests": "Solicitudes de servicio",
@@ -108,6 +108,104 @@
       "administration": "Administración y configuración"
     }
   },
+  "sections": [
+    {
+      "id": "start",
+      "names": {
+        "en": "Start",
+        "bg": "Начало",
+        "es": "Inicio"
+      },
+      "areas": [
+        "getting-started"
+      ],
+      "pages": [
+        "whats-new.md",
+        "glossary.md"
+      ]
+    },
+    {
+      "id": "assets",
+      "names": {
+        "en": "Assets and master data",
+        "bg": "Активи и основни данни",
+        "es": "Activos y datos maestros"
+      },
+      "areas": [
+        "assets",
+        "items",
+        "master-data"
+      ]
+    },
+    {
+      "id": "supply",
+      "names": {
+        "en": "Supply",
+        "bg": "Снабдяване",
+        "es": "Suministro"
+      },
+      "areas": [
+        "asset-requests",
+        "purchase-orders",
+        "transfer-orders",
+        "approvals"
+      ]
+    },
+    {
+      "id": "maintenance",
+      "names": {
+        "en": "Maintenance",
+        "bg": "Поддръжка",
+        "es": "Mantenimiento"
+      },
+      "areas": [
+        "maintenance",
+        "maintenance-plans",
+        "warranties"
+      ]
+    },
+    {
+      "id": "actions",
+      "names": {
+        "en": "Actions",
+        "bg": "Действия",
+        "es": "Acciones"
+      },
+      "areas": [
+        "quick-actions",
+        "service-requests",
+        "inventory-checks",
+        "disposals"
+      ]
+    },
+    {
+      "id": "finance",
+      "names": {
+        "en": "Finance and analysis",
+        "bg": "Финанси и анализ",
+        "es": "Finanzas y análisis"
+      },
+      "areas": [
+        "budgets",
+        "cost-revenue",
+        "analysis"
+      ]
+    },
+    {
+      "id": "settings",
+      "names": {
+        "en": "Settings",
+        "bg": "Настройки",
+        "es": "Configuración"
+      },
+      "areas": [
+        "custom-parameters",
+        "criticality",
+        "people-access",
+        "administration"
+      ]
+    }
+  ],
   "siteLinks": {
     "website": "https://assetinsider.ai/",
     "demo": "https://assetinsider.ai/demo/",
