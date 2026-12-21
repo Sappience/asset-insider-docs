@@ -10,10 +10,6 @@ approvers, send a transaction for approval and follow its answer. Approvals are 
 [transfer orders](../../topics/ai_transferorder.md), [lease/rent](../../topics/ai_leaserent.md) and
 [disposals](../../topics/ai_disposal.md). The examples use a purchase order.
 
-## Watch it in two minutes {#video}
-
-![Approvals in two minutes: policies, approvers, sending a purchase order for approval and following the answer](video/approvals.webm)
-
 ## Before you start {#before}
 
 - Setting up policies needs access to the **Settings** area.

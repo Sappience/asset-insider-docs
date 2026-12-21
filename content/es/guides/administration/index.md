@@ -2,16 +2,12 @@
 title: Guía de administración
 area: administration
 order: 10
-source-hash: 133a4fbecd51
+source-hash: f7d9ed8b86ba
 ---
 
 Esta guía es para el administrador que configura Asset Insider para la organización: dónde están los ajustes, cómo activar y
 desactivar funciones opcionales con [módulos](../../topics/ai_module.md) y cómo adaptar la ayuda a su organización en la página
 [Administración de la ayuda](../../topics/help-admin.md).
-
-## Véalo en dos minutos {#video}
-
-![La administración en dos minutos: el área Configuración, los módulos y sus ajustes, y su propia ayuda en Administración de ayuda](video/administration.webm)
 
 ## Antes de empezar {#before}
 

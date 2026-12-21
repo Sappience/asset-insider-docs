@@ -8,10 +8,6 @@ This guide is for the administrator who sets up Asset Insider for the organisati
 optional features on and off with [modules](../../topics/ai_module.md), and how to adapt the help to your organisation on the
 [Help administration](../../topics/help-admin.md) page.
 
-## Watch it in two minutes {#video}
-
-![Administration in two minutes: the Settings area, modules and their settings, and your own help on Help administration](video/administration.webm)
-
 ## Before you start {#before}
 
 - You need access to the **Settings** area. The **Help administration** page is for Asset Insider managers.

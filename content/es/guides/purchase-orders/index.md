@@ -2,7 +2,7 @@
 title: Guía de órdenes de compra
 area: purchase-orders
 order: 10
-source-hash: 970810c95d82
+source-hash: 87ec70251c4a
 ---
 
 Esta guía muestra cómo comprar activos y artículos con una orden de compra: crea la orden, añade lo que compra, la envía para
@@ -10,10 +10,6 @@ aprobación cuando se aplica una política, registra la confirmación del provee
 Las [solicitudes de activos](../../topics/ai_assetrequest.md) aprobadas crean órdenes de compra por sí mismas; en ese caso usted
 sigue a partir de la confirmación del proveedor. Los detalles de referencia están en
 [Órdenes de compra](../../topics/ai_purchaseorder.md).
-
-## Véalo en dos minutos {#video}
-
-![Las órdenes de compra en dos minutos: crear una orden, añadir lo que compra, aprobación y confirmación del proveedor, recibir los activos](video/purchase-orders.webm)
 
 ## Antes de empezar {#before}
 

@@ -2,7 +2,7 @@
 title: Guía de aprobaciones
 area: approvals
 order: 10
-source-hash: 6983a43b470a
+source-hash: 02d5f83dff99
 ---
 
 Esta guía muestra cómo configurar las aprobaciones y cómo pasa por ellas una transacción: crea una política de aprobación, añade
@@ -10,10 +10,6 @@ los aprobadores, envía una transacción para aprobación y sigue su respuesta. 
 [solicitudes de activos](../../topics/ai_assetrequest.md), las [órdenes de compra](../../topics/ai_purchaseorder.md),
 las [órdenes de transferencia](../../topics/ai_transferorder.md), los [arrendamientos/alquileres](../../topics/ai_leaserent.md) y
 las [enajenaciones](../../topics/ai_disposal.md). Los ejemplos usan una orden de compra.
-
-## Véalo en dos minutos {#video}
-
-![Las aprobaciones en dos minutos: políticas, aprobadores, enviar una orden de compra para aprobación y seguir la respuesta](video/approvals.webm)
 
 ## Antes de empezar {#before}
 
