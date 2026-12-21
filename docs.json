@@ -206,6 +206,13 @@
       ]
     }
   ],
+  "popular": [
+    "guides/getting-started/index.md",
+    "topics/ai_asset.md",
+    "guides/purchase-orders/index.md",
+    "guides/approvals/index.md",
+    "guides/maintenance-plans/index.md"
+  ],
   "siteLinks": {
     "website": "https://assetinsider.ai/",
     "demo": "https://assetinsider.ai/demo/",
