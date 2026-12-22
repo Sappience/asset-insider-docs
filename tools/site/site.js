@@ -7,8 +7,8 @@
     menu.setAttribute('aria-expanded', open ? 'true' : 'false');
   });
 
-  // section menus: a click opens one (and closes the others); Esc, a click outside or leaving with Tab closes it
-  var menus = document.querySelectorAll('.secnav .sm > button');
+  // section menus and the language list: a click opens one (and closes the others); Esc, a click outside or leaving with Tab closes it
+  var menus = document.querySelectorAll('.secnav .sm > button, .lang > button');
   function shut(except) {
     menus.forEach(function (b) { if (b !== except) { b.setAttribute('aria-expanded', 'false'); document.getElementById(b.getAttribute('aria-controls')).hidden = true; } });
   }
@@ -35,7 +35,7 @@
   document.addEventListener('click', function () { shut(null); });
   document.addEventListener('keydown', function (ev) {
     if (ev.key !== 'Escape') return;
-    var open = document.querySelector('.secnav .sm > button[aria-expanded="true"]');
+    var open = Array.prototype.find.call(menus, function (b) { return b.getAttribute('aria-expanded') === 'true'; });
     if (open) { shut(null); open.focus(); }
   });
 
