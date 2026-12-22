@@ -18,7 +18,6 @@ a:hover { color: var(--blue); }
 .top { position: sticky; top: 0; z-index: 20; display: flex; align-items: center; gap: 16px; padding: 10px 24px; background: #fff; border-bottom: 1px solid var(--line); border-top: 3px solid transparent; border-image: var(--grad) 1; border-image-slice: 1 0 0 0; }
 .brand { display: flex; align-items: center; gap: 12px; text-decoration: none; }
 .brand img { height: 24px; width: auto; display: block; }
-.brand span { color: var(--muted); font-weight: 600; padding-left: 12px; border-left: 1px solid var(--line); }
 .tools { flex: 1; display: flex; align-items: center; justify-content: flex-end; gap: 14px; font-size: 15px; }
 .lang { position: relative; flex: none; }
 .lang > button { font: inherit; font-weight: 600; color: var(--navy); background: #fff; border: 1.6px solid var(--border); border-radius: var(--radius); padding: 5px 10px; cursor: pointer; display: flex; align-items: center; gap: 7px; }
@@ -156,7 +155,6 @@ h3.sec-title { font-size: 14px; font-weight: 700; letter-spacing: .07em; text-tr
   .hero { margin: -20px -18px 8px; padding: 28px 18px 24px; }
   .hero h1 { font-size: 32px; }
   h1 { font-size: 30px; }
-  .brand span { display: none; }
   .tools { gap: 10px; font-size: 14px; }
   .lname { display: none; }
   .lcode { display: inline; }

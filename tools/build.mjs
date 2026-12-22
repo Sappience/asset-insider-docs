@@ -177,7 +177,7 @@ function page({ title, html, lang, version, rel, nav, meta, depth, updated }) {
 <a class="skip" href="#content">${esc(u.skip)}</a>
 <header class="top">
   <button class="menu" type="button" aria-expanded="false" aria-controls="nav">${esc(u.menu)}</button>
-  <a class="brand" href="${up}index.html"><img src="${up}../../assets/logo.png" alt="Asset Insider" width="215" height="24"><span>${esc(u.home)}</span></a>
+  <a class="brand" href="${up}index.html" aria-label="Asset Insider – ${esc(u.home)}" title="${esc(u.home)}"><img src="${up}../../assets/logo.png" alt="Asset Insider" width="215" height="24"></a>
   <div class="tools">
     <div class="top-search"><input class="q" type="search" placeholder="${esc(u.searchHelp)}" aria-label="${esc(u.searchHelp)}" data-results="top-results" data-none="${esc(u.noResults)}"><ul id="top-results" class="results" hidden></ul></div>
     <nav class="lang" aria-label="${esc(u.language)}"><button type="button" aria-expanded="false" aria-controls="lang-list" aria-label="${esc(u.language)}: ${esc(u.name)}">${GLOBE}<span class="lname">${esc(u.name)}</span><span class="lcode">${lang.toUpperCase()}</span>${CHEVRON}</button><ul id="lang-list" class="lang-list" hidden>${langs}</ul></nav>
