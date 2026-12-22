@@ -14,14 +14,12 @@ a:hover { color: var(--blue); }
 .skip { position: absolute; left: 8px; top: -60px; z-index: 50; background: var(--navy); color: #fff; padding: 8px 14px; border-radius: var(--radius); }
 .skip:focus { top: 8px; }
 
-/* header: logo, version, languages; a thin brand gradient on top */
+/* header: logo, search, languages; a thin brand gradient on top */
 .top { position: sticky; top: 0; z-index: 20; display: flex; align-items: center; gap: 16px; padding: 10px 24px; background: #fff; border-bottom: 1px solid var(--line); border-top: 3px solid transparent; border-image: var(--grad) 1; border-image-slice: 1 0 0 0; }
 .brand { display: flex; align-items: center; gap: 12px; text-decoration: none; }
 .brand img { height: 24px; width: auto; display: block; }
 .brand span { color: var(--muted); font-weight: 600; padding-left: 12px; border-left: 1px solid var(--line); }
 .tools { margin-left: auto; display: flex; align-items: center; gap: 18px; font-size: 15px; }
-.ver { color: var(--muted); }
-.ver select { font: inherit; color: var(--text); border: 1px solid var(--border); border-radius: 6px; padding: 2px 6px; background: #fff; }
 .langs { display: flex; gap: 4px; }
 .langs a { padding: 3px 8px; border-radius: 6px; text-decoration: none; }
 .langs a[aria-current] { background: var(--tint); color: var(--navy); font-weight: 600; }
@@ -152,7 +150,6 @@ h3.sec-title { font-size: 14px; font-weight: 700; letter-spacing: .07em; text-tr
   h1 { font-size: 30px; }
   .brand span { display: none; }
   .tools { gap: 10px; font-size: 14px; }
-  .ver { display: none; }
   .lname { display: none; }
   .lcode { display: inline; }
   .top { padding: 8px 14px; gap: 10px; }
@@ -165,7 +162,7 @@ h3.sec-title { font-size: 14px; font-weight: 700; letter-spacing: .07em; text-tr
 .top-search input.q { padding-top: 6px; padding-bottom: 6px; }
 .top-search .results { position: absolute; left: 0; right: 0; top: 100%; z-index: 40; margin-top: 4px; }
 .secnav { position: sticky; top: 57px; z-index: 19; background: #fff; border-bottom: 1px solid var(--line); }
-.secnav > ul { list-style: none; margin: 0 auto; padding: 0 16px; max-width: 1400px; display: flex; gap: 2px; }
+.secnav > ul { list-style: none; margin: 0; padding: 0 16px; display: flex; gap: 2px; }
 .sm { position: relative; }
 .sm > button { font: inherit; font-size: 15.5px; font-weight: 600; color: var(--navy); background: none; border: 0; padding: 11px 12px 9px; cursor: pointer; display: flex; align-items: center; gap: 6px; border-bottom: 3px solid transparent; }
 .sm > button svg { color: var(--muted); transition: transform .15s; }
@@ -173,7 +170,6 @@ h3.sec-title { font-size: 14px; font-weight: 700; letter-spacing: .07em; text-tr
 .sm > button[aria-expanded="true"] svg { transform: rotate(180deg); }
 .sm.here > button { border-bottom-color: var(--blue); }
 .mega { position: absolute; left: 0; top: 100%; z-index: 30; min-width: 280px; max-width: min(900px, 92vw); width: max-content; background: #fff; border: 1px solid var(--border); border-radius: 0 0 var(--radius) var(--radius); box-shadow: 0 16px 40px rgba(16, 53, 91, .14); padding: 16px 20px 18px; }
-.sm:nth-last-child(-n+3) .mega { left: auto; right: 0; }
 .mega-h { display: flex; align-items: center; gap: 8px; margin: 0 0 10px; color: var(--navy); font-weight: 700; font-size: 17px; }
 .mega-h .ico { color: var(--blue); }
 .mcols { display: grid; grid-template-columns: repeat(var(--cols, 3), minmax(180px, 220px)); gap: 12px 28px; }
@@ -185,7 +181,7 @@ h3.sec-title { font-size: 14px; font-weight: 700; letter-spacing: .07em; text-tr
 
 /* desktop: the grouped topics and the search live in the header, so no left sidebar; the page and "On this page" share the width */
 @media (min-width: 901px) {
-  body.sectioned aside { display: none; }
+  body.sectioned aside, .hero-search { display: none; }
   body.sectioned .wrap { grid-template-columns: minmax(0, 1fr); max-width: 1200px; }
   body.sectioned main { margin: 0 auto; width: 100%; }
   html { scroll-padding-top: 120px; }

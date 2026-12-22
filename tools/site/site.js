@@ -12,6 +12,12 @@
   function shut(except) {
     menus.forEach(function (b) { if (b !== except) { b.setAttribute('aria-expanded', 'false'); document.getElementById(b.getAttribute('aria-controls')).hidden = true; } });
   }
+  // the panel opens under its button, moved left only as far as it needs to stay on the screen
+  function place(b, panel) {
+    panel.style.left = '0';
+    var over = panel.getBoundingClientRect().right - (document.documentElement.clientWidth - 12);
+    if (over > 0) panel.style.left = -Math.min(over, b.getBoundingClientRect().left - 12) + 'px';
+  }
   menus.forEach(function (b) {
     var panel = document.getElementById(b.getAttribute('aria-controls'));
     b.addEventListener('click', function (ev) {
@@ -20,8 +26,10 @@
       shut(b);
       b.setAttribute('aria-expanded', open ? 'true' : 'false');
       panel.hidden = !open;
+      if (open) place(b, panel);
     });
     panel.addEventListener('click', function (ev) { ev.stopPropagation(); });
+    window.addEventListener('resize', function () { if (!panel.hidden) place(b, panel); });
     b.parentNode.addEventListener('focusout', function (ev) { if (!b.parentNode.contains(ev.relatedTarget)) { b.setAttribute('aria-expanded', 'false'); panel.hidden = true; } });
   });
   document.addEventListener('click', function () { shut(null); });
@@ -34,7 +42,7 @@
   // "/" jumps to the search box (not while typing in a field)
   document.addEventListener('keydown', function (ev) {
     if (ev.key !== '/' || /^(input|textarea|select)$/i.test(ev.target.tagName)) return;
-    var q = document.querySelector('.hero-search input.q') || (getComputedStyle(document.querySelector('.top-search') || document.body).display !== 'none' && document.querySelector('.top-search input.q')) || document.querySelector('aside input.q');
+    var q = Array.prototype.find.call(document.querySelectorAll('.top-search input.q, .hero-search input.q, aside input.q'), function (i) { return i.offsetParent; }) || document.querySelector('aside input.q');
     if (!q) return;
     ev.preventDefault();
     if (q.closest('aside') && !document.body.classList.contains('nav-open') && getComputedStyle(nav).display === 'none') menu.click();

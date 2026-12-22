@@ -10,9 +10,9 @@ import { ROOT, CONFIG, walk, readText, parse, stringify, sections, links, slug, 
 
 const OUT = path.join(ROOT, '_site');
 const UI = {
-  en: { topics: 'Help topics', guides: 'Guides', release: 'Release', sample: 'Sample page – the real help comes with the release.', fallback: 'This page is not translated yet – shown in English.', version: 'Version', home: 'Home', search: 'Search', noResults: 'No results', name: 'English', more: 'More', updated: 'Last updated:', report: 'Report a problem', menu: 'Menu', onPage: 'On this page', skip: 'Skip to content', searchHelp: 'Search the help', startHere: 'Start here', startText: 'New to Asset Insider? The Getting started guide shows you around the app.', areas: 'Help by area', videos: 'Watch it in two minutes', guide: 'Guide', topicsN: (n) => (n === 1 ? '1 topic' : `${n} topics`), demo: 'Request a demo', contact: 'Contact us', privacy: 'Privacy policy', cookies: 'Cookies policy', sectionsNav: 'Sections', close: 'Close', video: 'Video', captions: 'English' },
-  bg: { topics: 'Помощни теми', guides: 'Ръководства', release: 'Версия', sample: 'Примерна страница – истинската помощ идва с версията.', fallback: 'Страницата още не е преведена – показана на английски.', version: 'Версия', home: 'Начало', search: 'Търсене', noResults: 'Няма резултати', name: 'Български', more: 'Още', updated: 'Последна промяна:', report: 'Съобщете за проблем', menu: 'Меню', onPage: 'На тази страница', skip: 'Към съдържанието', searchHelp: 'Търсене в помощта', startHere: 'Започнете оттук', startText: 'Нови сте в Asset Insider? Ръководството „Първи стъпки“ ви показва приложението.', areas: 'Помощ по области', videos: 'Вижте го за две минути', guide: 'Ръководство', topicsN: (n) => (n === 1 ? '1 тема' : `${n} теми`), demo: 'Заявете демонстрация', contact: 'Свържете се с нас', privacy: 'Политика за поверителност', cookies: 'Политика за бисквитките', sectionsNav: 'Раздели', close: 'Затвори', video: 'Видео', captions: 'Български' },
-  es: { topics: 'Temas de ayuda', guides: 'Guías', release: 'Versión', sample: 'Página de ejemplo: la ayuda real llega con la versión.', fallback: 'Esta página aún no está traducida; se muestra en inglés.', version: 'Versión', home: 'Inicio', search: 'Buscar', noResults: 'Sin resultados', name: 'Español', more: 'Más', updated: 'Última actualización:', report: 'Informar de un problema', menu: 'Menú', onPage: 'En esta página', skip: 'Ir al contenido', searchHelp: 'Buscar en la ayuda', startHere: 'Empiece aquí', startText: '¿Es nuevo en Asset Insider? La guía Primeros pasos le muestra la aplicación.', areas: 'Ayuda por área', videos: 'Véalo en dos minutos', guide: 'Guía', topicsN: (n) => (n === 1 ? '1 tema' : `${n} temas`), demo: 'Solicitar una demostración', contact: 'Contacto', privacy: 'Política de privacidad', cookies: 'Política de cookies', sectionsNav: 'Secciones', close: 'Cerrar', video: 'Vídeo', captions: 'Español' },
+  en: { topics: 'Help topics', guides: 'Guides', release: 'Release', sample: 'Sample page – the real help comes with the release.', fallback: 'This page is not translated yet – shown in English.', home: 'Home', search: 'Search', noResults: 'No results', name: 'English', more: 'More', updated: 'Last updated:', report: 'Report a problem', menu: 'Menu', onPage: 'On this page', skip: 'Skip to content', searchHelp: 'Search the help', startHere: 'Start here', startText: 'New to Asset Insider? The Getting started guide shows you around the app.', areas: 'Help by area', videos: 'Watch it in two minutes', guide: 'Guide', topicsN: (n) => (n === 1 ? '1 topic' : `${n} topics`), demo: 'Request a demo', contact: 'Contact us', privacy: 'Privacy policy', cookies: 'Cookies policy', sectionsNav: 'Sections', close: 'Close', video: 'Video', captions: 'English' },
+  bg: { topics: 'Помощни теми', guides: 'Ръководства', release: 'Версия', sample: 'Примерна страница – истинската помощ идва с версията.', fallback: 'Страницата още не е преведена – показана на английски.', home: 'Начало', search: 'Търсене', noResults: 'Няма резултати', name: 'Български', more: 'Още', updated: 'Последна промяна:', report: 'Съобщете за проблем', menu: 'Меню', onPage: 'На тази страница', skip: 'Към съдържанието', searchHelp: 'Търсене в помощта', startHere: 'Започнете оттук', startText: 'Нови сте в Asset Insider? Ръководството „Първи стъпки“ ви показва приложението.', areas: 'Помощ по области', videos: 'Вижте го за две минути', guide: 'Ръководство', topicsN: (n) => (n === 1 ? '1 тема' : `${n} теми`), demo: 'Заявете демонстрация', contact: 'Свържете се с нас', privacy: 'Политика за поверителност', cookies: 'Политика за бисквитките', sectionsNav: 'Раздели', close: 'Затвори', video: 'Видео', captions: 'Български' },
+  es: { topics: 'Temas de ayuda', guides: 'Guías', release: 'Versión', sample: 'Página de ejemplo: la ayuda real llega con la versión.', fallback: 'Esta página aún no está traducida; se muestra en inglés.', home: 'Inicio', search: 'Buscar', noResults: 'Sin resultados', name: 'Español', more: 'Más', updated: 'Última actualización:', report: 'Informar de un problema', menu: 'Menú', onPage: 'En esta página', skip: 'Ir al contenido', searchHelp: 'Buscar en la ayuda', startHere: 'Empiece aquí', startText: '¿Es nuevo en Asset Insider? La guía Primeros pasos le muestra la aplicación.', areas: 'Ayuda por área', videos: 'Véalo en dos minutos', guide: 'Guía', topicsN: (n) => (n === 1 ? '1 tema' : `${n} temas`), demo: 'Solicitar una demostración', contact: 'Contacto', privacy: 'Política de privacidad', cookies: 'Política de cookies', sectionsNav: 'Secciones', close: 'Cerrar', video: 'Vídeo', captions: 'Español' },
 };
 const ui = (lang) => UI[lang] || UI.en;
 
@@ -137,7 +137,7 @@ function sectionMenus({ nav, rel, up, u }) {
 // a stamp on the stylesheet and script links, so a browser loads the new ones after a change (GitHub Pages lets browsers keep files 10 min)
 const ASSET_V = crypto.createHash("sha1").update(["site.css", "search.js", "site.js", "fonts/fonts.css"].map(f => fs.readFileSync(path.join(ROOT, "tools/site", f))).join("")).digest("hex").slice(0, 8);
 
-function page({ title, html, lang, version, versions, rel, nav, meta, depth, updated }) {
+function page({ title, html, lang, version, rel, nav, meta, depth, updated }) {
   const up = '../'.repeat(depth);
   const u = ui(lang);
   const isHome = rel === 'index.md';
@@ -151,7 +151,6 @@ function page({ title, html, lang, version, versions, rel, nav, meta, depth, upd
     ? nav.sections.map((s) => `<div class="sec${s.areas.some((a) => [a.guide, ...a.topics].some((i) => i && i.rel === rel)) || s.pages.some((p) => p.rel === rel) ? ' here' : ''}"><p class="sec-title">${esc(s.name)}</p>${s.areas.map(areaDetails).join('')}${s.pages.length ? `<ul class="plain">${s.pages.map(link).join('')}</ul>` : ''}</div>`).join('')
     : nav.areas.map(areaDetails).join('');
   const langs = CONFIG.languages.map((l) => `<a href="${up}../${l}/${rel.replace(/\.md$/, '.html')}" lang="${l}" hreflang="${l}"${l === lang ? ' aria-current="true"' : ''} title="${esc(ui(l).name)}"><span class="lname">${esc(ui(l).name)}</span><span class="lcode">${l.toUpperCase()}</span></a>`).join('');
-  const vers = versions.map((v) => `<option value="${up}../../${v}/${lang}/index.html"${v === version ? ' selected' : ''}>${v}</option>`).join('');
   const banners = [meta.status === 'sample' ? `<p class="note">${esc(u.sample)}</p>` : '', meta.fallback ? `<p class="note">${esc(u.fallback)}</p>` : ''].join('');
   const onPage = isHome ? '' : toc(html, u);
   const foot = [LINKS.website && ext(LINKS.website, 'assetinsider.ai'), LINKS.demo && ext(LINKS.demo, u.demo), LINKS.contact && ext(LINKS.contact, u.contact),
@@ -174,9 +173,8 @@ function page({ title, html, lang, version, versions, rel, nav, meta, depth, upd
 <header class="top">
   <button class="menu" type="button" aria-expanded="false" aria-controls="nav">${esc(u.menu)}</button>
   <a class="brand" href="${up}index.html"><img src="${up}../../assets/logo.png" alt="Asset Insider" width="215" height="24"><span>${esc(u.home)}</span></a>
-  ${isHome ? '' : `<div class="top-search"><input class="q" type="search" placeholder="${esc(u.searchHelp)}" aria-label="${esc(u.searchHelp)}" data-results="top-results" data-none="${esc(u.noResults)}"><ul id="top-results" class="results" hidden></ul></div>`}
+  <div class="top-search"><input class="q" type="search" placeholder="${esc(u.searchHelp)}" aria-label="${esc(u.searchHelp)}" data-results="top-results" data-none="${esc(u.noResults)}"><ul id="top-results" class="results" hidden></ul></div>
   <div class="tools">
-    <label class="ver">${esc(u.version)} <select onchange="location.href=this.value">${vers}</select></label>
     <nav class="langs" aria-label="Language">${langs}</nav>
   </div>
 </header>
@@ -262,7 +260,7 @@ for (const t of list) {
     for (const d of docs) {
       const depth = d.rel.split('/').length - 1;
       fs.writeFileSync(path.join(out, d.rel.replace(/\.md$/, '.html')),
-        page({ title: d.meta.title, html: videos(render(d.body), { lang, hasFile: (src) => fs.existsSync(path.join(out, path.posix.dirname(d.rel), src)) }), lang, version: t.version, versions, rel: d.rel, nav, meta: d.meta, depth, updated: d.updated }), 'utf8');
+        page({ title: d.meta.title, html: videos(render(d.body), { lang, hasFile: (src) => fs.existsSync(path.join(out, path.posix.dirname(d.rel), src)) }), lang, version: t.version, rel: d.rel, nav, meta: d.meta, depth, updated: d.updated }), 'utf8');
       count++;
       const keys = d.kind === 'topic' ? [].concat(d.meta.keys || []) : [];
       const key = keys[0] || null;
