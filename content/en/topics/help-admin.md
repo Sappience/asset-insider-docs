@@ -34,11 +34,28 @@ Buttons:
 - **Export** downloads all rows of your organisation, or the ticked ones, as a `.zip` file.
 - **Import** reads such a file from another environment and shows a preview first: each row is **New**, **Changed**, **Same** or **Only in this environment**. Choose **Import all** or **Import ticked**.
 
-Import adds and updates rows. It never deletes, so rows that are only in this environment stay.
+Import adds and updates rows. It never deletes, so rows that are only in this environment stay. Your topics and copies travel with their pictures.
+
+Write and change help in one environment, normally development, and import it into the others: an import overwrites changes made there to the same rows.
 
 ## Topics {#topics}
 
-The **Topics** tab lists every help key with its Asset Insider topic and what your organisation added to it: notes, replacements, hidden topics, links.
+The **Topics** tab lists every help key with its Asset Insider topic and what your organisation added to it: your own topics, notes, replacements, hidden topics, links.
+
+### Write your own topic {#new-topic}
+
+For a table or page that has no Asset Insider topic, for example one built for your organisation:
+
+1. Choose **New topic**.
+2. Enter the **Title** and the **Help keys**: the table's logical name or the page's key.
+3. Choose the **Language**. **All** shows the topic to everyone; for a translation, write one topic per language.
+4. If you want, choose an **Area**: the topic then shows in that area of the Help Center. Without one it shows under **Your organisation**.
+5. Write the text in **Note**, in Markdown. **Insert picture** adds a picture and **Preview** shows the result.
+6. Choose **Save**.
+
+Users see the topic when they choose **Help** on that table or page, in the Help Center and in its search. To change it later, select it and choose **Edit topic**; **Deactivate** stops showing it in every language.
+
+### Change an Asset Insider topic {#edit-copy}
 
 To change the text of an Asset Insider topic for your organisation, select it and choose **Edit a copy**. The editor opens with the topic's current text; **Preview** shows how users will see it, and **Insert picture** uploads a picture (PNG, JPG, GIF or SVG, up to 10 MB). Your copy is shown instead of the Asset Insider page.
 
@@ -59,7 +76,7 @@ The **Warnings** tab lists what needs a look, most often after an upgrade:
 - **Copy out of date** – the Asset Insider page changed after your copy was made. Open it to compare, then **Edit the copy**, **Mark as reviewed** or **Reset** it.
 - **Core link removed** / **Core link changed** – an Asset Insider link you overrode is gone or changed. Check that your row still fits.
 - **Topic not in this release** – a row points to a topic this release doesn't have.
-- **Table without a topic** – a table in the site map has no help topic.
+- **Table without a topic** – a table in the site map, or a table of your organisation in the app, has no help. Open the row to write a topic.
 - **Missing translation** – a topic or link exists only in English.
 - **Field without help** – a column on a form has no description, so its field shows no help.
 

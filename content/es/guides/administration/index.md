@@ -2,7 +2,7 @@
 title: Guía de administración
 area: administration
 order: 10
-source-hash: f7d9ed8b86ba
+source-hash: fe8055e2ae29
 ---
 
 Esta guía es para el administrador que configura Asset Insider para la organización: dónde están los ajustes, cómo activar y
@@ -134,7 +134,8 @@ eliminan filas. Más en [Administración de la ayuda](../../topics/help-admin.md
 3. Cambie el texto. **Vista previa** muestra cómo lo verán los usuarios; **Insertar imagen** añade una imagen.
 4. Seleccione **Guardar**. Su copia se muestra en lugar de la página de Asset Insider.
 
-**Restablecer** vuelve a mostrar la página estándar. Más en [Administración de la ayuda](../../topics/help-admin.md#topics).
+**Restablecer** vuelve a mostrar la página estándar. Para una tabla sin tema de Asset Insider, elija **Nuevo tema** y escriba el suyo:
+consulte [Escribir un tema propio](../../topics/help-admin.md#new-topic). Más en [Administración de la ayuda](../../topics/help-admin.md#topics).
 
 ### Revisar la ayuda después de una actualización {#help-warnings}
 

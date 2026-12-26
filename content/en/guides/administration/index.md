@@ -128,7 +128,8 @@ More in [Help administration](../../topics/help-admin.md#links).
 3. Change the text. **Preview** shows how users will see it; **Insert picture** adds a picture.
 4. Select **Save**. Your copy is shown instead of the Asset Insider page.
 
-**Reset** shows the standard page again. More in [Help administration](../../topics/help-admin.md#topics).
+**Reset** shows the standard page again. For a table that has no Asset Insider topic, choose **New topic** and write your own – see
+[Write your own topic](../../topics/help-admin.md#new-topic). More in [Help administration](../../topics/help-admin.md#topics).
 
 ### Check the help after an upgrade {#help-warnings}
 
