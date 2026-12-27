@@ -120,8 +120,8 @@ A faulty asset under warranty goes back to its warranty service provider on a
 6. When the asset leaves, open its line and tick **Send**. The asset goes *In Transit* to the repair location, with the
    service provider as its company.
 
-<!-- CHECK: the line quick create's script (ai_JS_ServiceOrderLine, Sdk.SetFilter) should limit the assets to those of the
-order's service provider, but builds its filter from undefined values. Confirm which assets the lookup offers. -->
+Only assets at **Location From** are offered, and for a warranty repair only those whose warranty is with the order's service
+provider.
 
 ## Record what came back {#return}
 
@@ -132,7 +132,8 @@ order's service provider, but builds its filter from undefined values. Confirm w
 ![A returned service order line: repaired under warranty](img/service-order-line.png)
 
 The asset is back at **Location From** and free again: *Ready for Use* after a repair. With *Warranty Rejected* its warranty is
-removed and it becomes *For Out Of Warranty Repair*; with *Replaced* a new asset takes over its warranties. The full list is in
+removed and it becomes *For Out Of Warranty Repair*; with *Replaced* a new asset takes over its warranties, and the old one stays with
+the service provider. The full list is in
 [Service orders](../../topics/ai_serviceorder.md#return). When every line is returned, the service order is *Completed*. Costs
 of the repair go on its **Costs** tab.
 

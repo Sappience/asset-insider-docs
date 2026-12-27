@@ -2,7 +2,7 @@
 title: Guía de personas y acceso
 area: people-access
 order: 10
-source-hash: dbce3632a1e2
+source-hash: 337e48b92ea7
 ---
 
 Esta guía es para el administrador que da acceso a Asset Insider: añade un usuario, lo vincula con el registro de su persona, lo
@@ -11,8 +11,9 @@ una persona puede ver y hacer. La referencia está en [Usuarios y acceso](../../
 
 ## Antes de empezar {#before}
 
-- Para usar el Access Manager necesita el rol **System Administrator** o **AI - Asset Insider Manager**. Para cambiar roles
-  también necesita el derecho a asignar roles: no puede dar un rol con más acceso que el suyo.
+- Para abrir el Access Manager necesita el rol **System Administrator** o **AI - Asset Insider Manager**. Para cambiar roles
+  también necesita el derecho a asignar roles, que ningún rol de Asset Insider incluye: solo con **AI - Asset Insider Manager** ve el
+  acceso, pero no puede cambiarlo. No puede dar un rol con más acceso que el suyo.
 - Los usuarios, las unidades de negocio y los equipos están en el área **Configuración**, grupo **Sistema**.
 - Decida para cada persona: en qué unidad de negocio trabaja, qué roles necesita allí (vea
   [Roles de seguridad](../../topics/systemuser.md#roles)) y si aprueba transacciones.
@@ -118,7 +119,7 @@ que se tienen a través de equipos se cambian en el equipo, no aquí.
 
 | Ve | Qué hacer |
 |---|---|
-| **Licencia requerida** cuando el usuario abre Asset Insider, y se cierra la sesión del usuario | Todas sus licencias de Asset Insider están en uso. Libere una (de un usuario que ya no necesita la aplicación) o compre más, y pida al usuario que vuelva a abrir la aplicación. |
+| **Licencia requerida** cuando el usuario abre Asset Insider, y el mensaje vuelve a aparecer una y otra vez | Todas sus licencias de Asset Insider están en uso. Libere una (de un usuario que ya no necesita la aplicación) o compre más, y pida al usuario que vuelva a abrir la aplicación. |
 | El usuario no encuentra Asset Insider entre sus aplicaciones | El usuario no tiene ningún rol de Asset Insider. Dele uno con el Access Manager. |
 | El usuario no ve los registros de una ubicación | Los roles del usuario no cubren la unidad de negocio de la ubicación. Revise **Por usuario** y dé el rol allí, o en una unidad de negocio superior con **Asignar también en las unidades de negocio secundarias**. |
 | *Necesita el rol System Administrator o AI - Asset Insider Manager para usar el Access Manager.* | Pida a un administrador que le dé uno de estos roles. |

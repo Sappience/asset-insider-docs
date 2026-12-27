@@ -2,7 +2,7 @@
 title: Guía de órdenes de transferencia
 area: transfer-orders
 order: 10
-source-hash: 455b53d7add4
+source-hash: cd18884ea2bb
 ---
 
 Esta guía muestra cómo mover activos e inventario de una ubicación a otra con una orden de transferencia: crea la orden, añade los
@@ -72,8 +72,8 @@ son de una misma categoría, gana una política para esa categoría.
 - Cuando no se aplica ninguna política, la orden no tiene **Etapa De Aprobación** y pasa directamente al envío.
 
 Cuando todos han aprobado, **Estado** pasa a *Preparado*. Una orden rechazada o con tiempo agotado pasa a *Cancelada*, y sus
-activos vuelven a estar libres. Con **No se encontraron aprobadores** puede enviarla de nuevo una vez corregidos los aprobadores.
-<!-- CHECK: can Start Shipping be set while the approval is still Submitted, or only once the order is Prepared? -->
+activos vuelven a estar libres. Con **No se encontraron aprobadores** puede enviarla de nuevo una vez corregidos los aprobadores. El envío
+no puede empezar mientras la aprobación siga en *Enviado*.
 
 ## Enviar {#ship}
 
@@ -137,10 +137,9 @@ ver la orden.
 | **Recibida** | todo ha llegado a **Ubicación a**; la orden es de solo lectura |
 | **Cancelada** | la aprobación se rechazó o se agotó el tiempo; los activos vuelven a estar libres; la orden es de solo lectura |
 
-La lista **Órdenes de transferencia** tiene vistas para seguir el trabajo, por ejemplo **Órdenes de transferencia abiertas**,
-**Pendiente de aprobación**, **Recepción pendiente** y **Órdenes de transferencia retrasadas**: órdenes que siguen sin recibirse
-un día después de su **Recepción planificada**.
-<!-- CHECK: filters of the Open Transfer Orders, Pending Approval and Pending Receival views -->
+La lista **Órdenes de transferencia** tiene vistas para seguir el trabajo, por ejemplo **Órdenes de transferencia abiertas**
+(*Solicitado*, *Preparado* y *Enviado*), **Pendiente de aprobación** (aprobación en *Enviado*), **Recepción pendiente** (*Enviado*) y
+**Órdenes de transferencia retrasadas**: órdenes que siguen sin recibirse un día después de su **Recepción planificada**.
 
 La pestaña **Aprobadores** muestra a quién se pidió la aprobación, y **Gastos** los costes registrados en la orden (su total es
 **Costes acumulados totales** en el encabezado).

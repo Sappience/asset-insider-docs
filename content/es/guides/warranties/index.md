@@ -2,7 +2,7 @@
 title: Guía de garantías
 area: warranties
 order: 10
-source-hash: 1e94d9ff85c0
+source-hash: 7c685c968a30
 ---
 
 Esta guía muestra cómo funcionan las garantías en Asset Insider: cómo se crea una garantía (al recibir una orden de compra o a
@@ -126,8 +126,8 @@ Un activo averiado en garantía vuelve a su proveedor de servicios de garantía 
 6. Cuando el activo sale, abra su línea y marque **Enviar**. El activo pasa a *En tránsito* hacia la ubicación de reparación, con
    el proveedor de servicio como su empresa.
 
-<!-- CHECK: the line quick create's script (ai_JS_ServiceOrderLine, Sdk.SetFilter) should limit the assets to those of the
-order's service provider, but builds its filter from undefined values. Confirm which assets the lookup offers. -->
+Solo se ofrecen activos de **Ubicación Desde** y, en una reparación en garantía, solo aquellos cuya garantía es del proveedor de
+servicio de la orden.
 
 ## Registrar lo que volvió {#return}
 
@@ -139,7 +139,7 @@ order's service provider, but builds its filter from undefined values. Confirm w
 
 El activo vuelve a **Ubicación Desde** y queda libre de nuevo: *Listo para usar* después de una reparación. Con *Garantía
 rechazada* se le quita la garantía y pasa a *Para reparación fuera de garantía*; con *Reemplazado* un activo nuevo asume sus
-garantías. La lista completa está en [Órdenes de servicio](../../topics/ai_serviceorder.md#return). Cuando todas las líneas se
+garantías, y el antiguo se queda en el proveedor de servicio. La lista completa está en [Órdenes de servicio](../../topics/ai_serviceorder.md#return). Cuando todas las líneas se
 han devuelto, la orden de servicio queda *Completado*. Los costes de la reparación van en su pestaña **Costes**.
 
 ## Cuando algo sale mal {#troubleshooting}

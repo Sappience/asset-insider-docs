@@ -43,7 +43,8 @@ A budget unit groups the lines of one month for one business unit, asset categor
    - **Business Unit** and **Asset Category**;
    - **Budget Method** – *Top-down* when an amount is given to you from above, *Bottom-up* when the unit's total is just the sum
      of its lines;
-   - for *Top-down*, the **Allocated Budget Amount (Cost)** and/or **(Revenue)** you were given.
+   - for *Top-down*, both the **Allocated Budget Amount (Cost)** and **(Revenue)** you were given; enter 0 for the one you
+     don't have.
 3. Select **Save and Close**. The unit is named after the month and category, for example *July 2026 - Printing*.
 
 ![A budget month with its budget units](img/budget-month.png)
@@ -71,12 +72,14 @@ Add a line for each planned purchase, disposal or amount.
 
 ![A new budget line: a quantity line for an asset group](img/new-budget-line.png)
 
-A quantity line plans one asset: add a line per asset. <!-- CHECK: Quantity and Replicate until EOY are hidden on the New Budget Line form (the script shows Replicate until EOY only for additional budgeting and asset lines, Quantity never), so a line can't be multiplied from the form – confirm the intended behaviour before the guide mentions them -->
+A quantity line plans one asset. To plan several of the same kind, a *Growth* line has **Quantity** (1 to 10) once the asset group
+is chosen: the app adds the other lines. **Replicate until EOY** copies the line into every later month of the budget.
 
 To plan more for a *Growth* or *Replacement* line – for example its yearly maintenance – open the line while its **Line Status** is *Created* and add lines under
 **Additional Budgeting**. They are value lines for the asset, in the month you choose; with **Replicate until EOY** they are
 copied into every later month of the year. When the asset is delivered, they get the new asset. To copy a line in the same
-month, select it in the unit's **Budget Lines** and select **Replicate**. <!-- CHECK: Replicate is a modern command on ai_budgetline (appaction location 2) – confirm it shows on the unit's Budget Lines sub-grid -->
+month, select it in the unit's **Budget Lines** and select **Replicate**. The copy has no asset, disposal
+asset or disposal scenario.
 
 
 ## Check the plan {#plan}
@@ -141,6 +144,6 @@ A cost that finds no line stays without **Budget Line**: it is unbudgeted. More 
 | **P&L Center** or **Transaction Type** offers nothing | The P&L centers aren't linked to the business unit, or the transaction types to the P&L center. Check the [cost setup](../../topics/ai_cost.md#setup). |
 | A budget line isn't offered on a request line | Only lines of the request's budget and capital type with **Line Status** *Created* and an asset group are offered. A line already in a request isn't offered again. |
 | **Request** or **Disposal** isn't in the command bar | Select at least one line first. |
-| *The selected budget lines are already completed.* | None of the selected lines can be requested or disposed of any more. Select other lines. |
+| *The selected budget lines are already completed.* | None of the selected lines can be requested or disposed of any more. Select other lines. Check **Line Status** first: a line that is already in a request isn't left out by itself. |
 | A cost has no **Budget Line** | No value line matches its business unit, P&L center, transaction type and month. Add a value line for it, or leave it as unbudgeted spending. |
 | **Total Actual Amount** doesn't show a new cost yet | Totals are refreshed in the background. Select the refresh icon next to the total. |

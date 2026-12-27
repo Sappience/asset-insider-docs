@@ -2,7 +2,7 @@
 title: Guía de activos
 area: assets
 order: 10
-source-hash: c01700320a89
+source-hash: c251b0632b68
 ---
 
 Esta guía muestra el trabajo diario con los activos: encuentra un activo, lee su formulario, crea o edita uno, ve dónde está en
@@ -88,8 +88,8 @@ nuevo está *Listo para usar*, *Operativo* y *Libre*.
 El **Número de serie** debe ser único: la aplicación rechaza uno que ya tenga otro activo, una línea de orden de compra o una
 línea de arrendamiento/alquiler, e indica dónde se usa. Una vez guardado, se puede cambiar, pero no borrar.
 
-<!-- CHECK: Is Location / Related Location on the General tab (an asset that stands for a location) – leave out of the guide, or
-add a short note? -->
+Un activo también puede ser un lugar, por ejemplo un edificio con su propio mantenimiento: vea
+[Activo que es una ubicación](../../topics/ai_asset.md#is-location).
 
 ## Editar un activo {#edit}
 
@@ -121,14 +121,14 @@ La pestaña **Ciclo de vida** contiene las fechas del activo y su plan de enajen
 3. En **Disposal Plan**, rellene:
    - **Vida total planificada [meses]**: cuántos meses desde la **Fecha de nacimiento** debe servir el activo;
    - **Periodo de uso planificado [meses]**: cuánto tiempo piensa usarlo; solo para planificar;
-   - **Escenarios de enajenación**: cómo se va a dar de baja, por ejemplo *Vender*. Para *Otros*, descríbalo en
+   - **Escenarios de enajenación**: cómo se va a dar de baja, por ejemplo *Venta*. Para *Otros*, descríbalo en
      **Otro escenario de enajenación**.
 4. Seleccione **Guardar**.
 
 ![La pestaña Ciclo vital: fechas, plan de enajenación y vida útil total](img/asset-lifecycle.png)
 
-**Vida útil total** cuenta desde la **Primera explotación**, o desde **Creado en** cuando está vacía.
-<!-- CHECK: Total Lifetime is a number of minutes (formula DiffInMinutes), and the form shows no unit – say "minutes" here? -->
+**Vida útil total** cuenta desde la **Primera explotación**, o desde **Creado en** cuando está vacía. El formulario la muestra en
+días.
 
 Con una **Vida total planificada** y unos **Escenarios de enajenación**, se propone una [enajenación](../disposals/index.md)
 para un activo libre cuando llega a esa edad. **Información de la enajenación** muestra la enajenación una vez que el activo se ha dado de baja, y
@@ -161,7 +161,7 @@ secundario conserva su propia ubicación y empresa.
    ![El Explorador de jerarquías: un activo con su principal y sus secundarios](img/asset-hierarchy.png)
 
 2. Cambie entre **Árbol** y **Diagrama**, y seleccione un activo para ver sus detalles en el panel lateral. Las pestañas listan
-   lo que le pertenece, por ejemplo sus **Activos**, **Herramientas**, **Transacciones** y **Costes**.
+   lo que le pertenece, por ejemplo sus **Activos**, **Herramientas** y **Transacciones**.
 3. Para mover un activo debajo de otro, seleccione **Cambiar padre…** y elija el **Nuevo padre**, o arrastre el activo sobre su
    nuevo principal en el diagrama. **Solo la misma empresa** y **Solo la misma ubicación** acotan la búsqueda.
 
@@ -176,7 +176,8 @@ una acción rápida o una orden de transferencia) o *Manualmente*.
 
 ![La pestaña Cronología de un activo: su adquisición y dos cambios de condición](img/asset-timeline.png)
 
-- Filtre por **Periodo**, tipo de evento, disponibilidad, condición o quién hizo el cambio, o busque en los eventos.
+- Filtre por **Tipo de evento** y **Periodo** con los chips, por disponibilidad, condición o quién hizo el cambio con
+  **Editar filtros**, o busque en los eventos.
 - Expanda un evento para ver su descripción, su foto y quién lo hizo.
 - **Cargar eventos anteriores** muestra más.
 

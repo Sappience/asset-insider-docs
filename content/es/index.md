@@ -1,12 +1,12 @@
 ---
 title: Ayuda de Asset Insider
 order: 0
-source-hash: 4691d360def6
+source-hash: 5ee639238d84
 ---
 
 Ayuda de Asset Insider, la aplicación de gestión de activos en Microsoft Dataverse.
 
-- Los **temas de ayuda** explican una pantalla. El botón **Ayuda** de la aplicación abre el tema de la pantalla en la que está.
+- Los **temas de ayuda** explican para qué sirve cada función y cómo funciona. El botón **Ayuda** de la aplicación abre el tema de la pantalla en la que está.
 - Las **guías** recorren un proceso de negocio de principio a fin.
 
 ## Temas de ayuda {#topics}

@@ -2,7 +2,7 @@
 title: Guía de enajenaciones
 area: disposals
 order: 10
-source-hash: 84a603950851
+source-hash: c8cb5ba9f78c
 ---
 
 Esta guía muestra cómo retirar un activo del uso: crea una enajenación para el activo, elige qué pasa con él, la envía para
@@ -33,8 +33,8 @@ enajenaciones. Los detalles están en [Enajenaciones](../../topics/ai_disposal.m
    ![Una enajenación nueva: el activo desechado y el escenario de enajenación](img/new-disposal.png)
 
 4. Elija **Escenarios de enajenación**, es decir, qué pasa con el activo:
-   - *Vender* – rellene el **Importe de ventas** y, si quiere, el **Cliente** que lo compra;
-   - *Desmontar*, *Volver* o *Desechar*;
+   - *Venta* – rellene el **Importe de ventas** y, si quiere, el **Cliente** que lo compra;
+   - *Desmontaje*, *Volver* o *Desecho*;
    - *Otros* – descríbalo en **Otro escenario de enajenación**.
 5. Si otro activo toma el relevo de este, marque **Activo sucesor disponible** y elija el **Activo sucesor**.
 6. Seleccione **Guardar**.
@@ -122,11 +122,10 @@ Las vistas de la lista **Enajenaciones** le ayudan a encontrarlas: **Enajenacion
 
 No todas las enajenaciones se crean a mano. **Origen de la enajenación** muestra de dónde viene:
 
-- *Manualmente* – creada a mano, desde una línea presupuestaria o desde una
-  [solicitud de activo](../asset-requests/index.md#fulfil) que reemplaza un activo;
+- *Manualmente* – creada a mano o desde una línea presupuestaria;
 - *Propuesta* – propuesta cada día para los activos libres que han llegado al final de su vida prevista;
-- *Automáticamente* – cuando la condición de un activo pasa a *No reparable*, o su disponibilidad pasa a *Perdido*, *Vendido* o
-  *Reemplazar*.
+- *Automáticamente* – desde una [solicitud de activo](../asset-requests/index.md#fulfil) que reemplaza un activo, o cuando la condición
+  de un activo pasa a *No reparable*, o su disponibilidad pasa a *Perdido*, *Vendido* o *Reemplazar*.
 
 Estas enajenaciones están *Solicitado* como las demás: revíselas y luego complételas o cancélelas. Más en
 [De dónde vienen las enajenaciones](../../topics/ai_disposal.md#origin).

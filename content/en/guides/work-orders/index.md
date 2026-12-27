@@ -59,9 +59,7 @@ Whichever way it starts, you handle it the same way from then on.
 
 4. Look at the **Indicators** section. It warns when the asset is at another location, a role has no person, or the location
    lacks an item ([Indicators](../../topics/ai_workorder.md#indicators)). It doesn't stop you.
-5. Select **Next Stage**. When an approval policy applies, the work order first goes through the **Approval** stage
-   ([Approvals guide](../approvals/index.md#send)). Then it reaches **Actual Start** and its status becomes *Scheduled*: the
-   people and items are booked for the start date, and the primary assignee is added to **Assignees** if missing.
+5. Select **Next Stage**. The work order reaches **Actual Start** and its status becomes *Scheduled*: the people and items are booked for the start date, and the primary assignee is added to **Assignees** if missing.
 
 ## Do the work {#do}
 
@@ -114,9 +112,6 @@ When the work won't be done, select **Cancel** or **Missed** on the ribbon and g
 
 Either way the open tasks and people are canceled, the open item movements are removed, and a reserved asset is free again
 ([Cancel or mark as missed](../../topics/ai_workorder.md#cancel)).
-
-<!-- CHECK: the Service requests guide saw a request canceled after its work order was marked Missed (AISR-00001022 in dev-ai);
-the WO - Status Change flow cancels the request only for Canceled. Confirm which is right. -->
 
 ## Follow the work on the board {#board}
 

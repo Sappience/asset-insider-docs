@@ -31,14 +31,11 @@ optional features on and off with [modules](../../topics/ai_module.md), and how 
 | **Users**, **Business Units**, **Teams** | [users and access](../../topics/systemuser.md) |
 | **Modules** | the optional features of Asset Insider, below |
 
-<!-- CHECK: the Settings area has ShowGroups = false in the site map; confirm whether the group names (General, Parameters …
-Application Settings) show in the left menu, and the exact subarea titles of Users / Business Units / Teams. -->
-
 ## Switch a module on {#modules}
 
 A module switches on an optional feature or integration. There is one module per **Module Type**.
 
-1. In the **Settings** area, open **Modules**. The list shows the active modules.
+1. In the **Settings** area, open **Modules** under **Application Settings**. The list shows the active modules.
 
    ![The Modules list in the Settings area](img/modules.png)
 

@@ -2,7 +2,7 @@
 title: Guía de solicitudes de activos
 area: asset-requests
 order: 10
-source-hash: 662dfdc8b94c
+source-hash: 16205f3fbbfa
 ---
 
 Esta guía muestra cómo pedir activos nuevos o de reemplazo para una ubicación: crea una
@@ -72,7 +72,7 @@ ponga **Enviar para aprobación** en *Sí* y confirme. **Enviar para aprobación
 líneas.
 
 - **Aprobado** – la solicitud pasa al cumplimiento. Ya no se pueden añadir líneas.
-- **Rechazado** – la solicitud se cancela.
+- **Rechazado** o **Tiempo agotado** – la solicitud se cancela.
 - **No se encontraron aprobadores** – corrija los aprobadores de la política y envíela de nuevo.
 
 La pestaña **Aprobadores** muestra a quién se preguntó y qué respondió. El resultado se copia en cada línea.
@@ -116,7 +116,7 @@ esas órdenes; vea [Recibir activos](../../topics/ai_purchaseorder.md#receive-as
 |---|---|
 | **En progreso** | la solicitud está abierta |
 | **Completado** | se han recibido los activos de todas las líneas; la solicitud pasa a ser de solo lectura |
-| **Cancelada** | la aprobación se rechazó; la solicitud pasa a ser de solo lectura |
+| **Cancelada** | la aprobación se rechazó o se agotó el tiempo; la solicitud pasa a ser de solo lectura |
 
 **Estado de línea** en cada línea muestra en qué punto está esa línea:
 
@@ -139,8 +139,8 @@ esperan, por ejemplo **Solicitudes de activos pendientes de aprobación**,
 |---|---|
 | No hay etapa **Aprobación**, o **Política de aprobación** está vacía | Ninguna política activa de *Solicitud de activos* coincide con la ubicación (ni con la categoría de las líneas). La solicitud sigue sin aprobación. Si debe aprobarse, configure la política como en la [Guía de aprobaciones](../approvals/index.md#policy). |
 | **No se encontraron aprobadores** | La política no encontró a nadie a quien preguntar. Añada o corrija sus aprobadores y vuelva a poner **Enviar para aprobación**. |
-| **Rechazado** y la solicitud está **Cancelada** | Lea el comentario del aprobador en la pestaña **Aprobadores**. Corrija lo que se pidió y cree una nueva solicitud. |
-| «No puede agregar más elementos.» | La solicitud ya está aprobada. Cree una nueva solicitud para los activos adicionales. |
+| **Rechazado** o **Tiempo agotado**, y la solicitud está **Cancelada** | Lea el comentario del aprobador en la pestaña **Aprobadores**. Corrija lo que se pidió y cree una nueva solicitud. |
+| «No puede agregar más elementos.» | La solicitud ya se ha enviado para aprobación o se ha enviado con **Enviar**. Cree una nueva solicitud para los activos adicionales. |
 | «¡Una línea de solicitud de activo no tiene seleccionado el método de cumplimiento!» | Abra cada línea y elija su **Método de cumplimiento**; después envíe de nuevo. |
 | **Método de cumplimiento** no se puede cambiar | Necesita el rol de responsable de activos, de la cadena de suministro o de almacén, o la orden de la línea ya existe. |
 | La solicitud sigue **En progreso** | Algunas líneas aún no se han recibido. Abra su **Orden de compra** u **Orden de transferencia** y reciba allí los activos. |

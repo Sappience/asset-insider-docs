@@ -5,7 +5,7 @@ order: 0
 
 Help for Asset Insider, the asset management app on Microsoft Dataverse.
 
-- **Help topics** explain one screen. The **Help** button in the app opens the topic of the screen you are on.
+- **Help topics** explain what each functionality is for and how it works. The **Help** button in the app opens the topic of the screen you are on.
 - **Guides** walk through a business process from start to end.
 
 ## Help topics {#topics}

@@ -10,8 +10,9 @@ person can see and do. The reference is in [Users and access](../../topics/syste
 
 ## Before you start {#before}
 
-- You need the **System Administrator** or **AI - Asset Insider Manager** role to use the Access Manager. Changing roles also
-  needs the right to assign roles: you can't give a role with more access than your own.
+- You need the **System Administrator** or **AI - Asset Insider Manager** role to open the Access Manager. Changing roles also
+  needs the right to assign roles, which no Asset Insider role includes: with **AI - Asset Insider Manager** alone you see the
+  access but can't change it. You can't give a role with more access than your own.
 - Users, business units and teams are in the **Settings** area, group **System**.
 - Decide for each person: which business unit they work in, which roles they need there (see
   [Security roles](../../topics/systemuser.md#roles)), and whether they approve transactions.
@@ -107,7 +108,7 @@ not here.
 
 | You see | What to do |
 |---|---|
-| **License required** when the user opens Asset Insider, and the user is signed out | All your Asset Insider licences are in use. Free one (a user who no longer needs the app) or buy more, then ask the user to open the app again. |
+| **License required** when the user opens Asset Insider, and the message keeps coming back | All your Asset Insider licences are in use. Free one (a user who no longer needs the app) or buy more, then ask the user to open the app again. |
 | The user can't find Asset Insider in their apps | The user has no Asset Insider role. Give one with the Access Manager. |
 | The user doesn't see records of a location | The location's business unit isn't covered by the user's roles. Check **By user**, and give the role there or in a business unit above it with **Also assign to child business units**. |
 | *You need the System Administrator or AI - Asset Insider Manager role to use the Access Manager.* | Ask an administrator to give you one of these roles. |

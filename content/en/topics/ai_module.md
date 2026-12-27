@@ -7,43 +7,173 @@ order: 10
 
 Administrators switch on optional features and integrations with **modules**, in **Settings → Application Settings → Modules**.
 
-## Modules {#modules}
+## What it is for {#purpose}
 
-Create a module with **New** and choose its **Module Type**. Each type has its own settings:
+Not every company needs a map, devices from Microsoft Intune or budgets that start in July. Modules let you add only what you use, and
+keep what a feature needs – a map key, a storage address, the first month of the year – in one place. This topic also covers what
+belongs to the application as a whole: the licence, the environment variables and the queue of background work.
 
-| Module Type | What it does |
-|---|---|
-| **Maps** | shows assets and locations on a map: the map provider and its key, and the colours of the risk levels. Saving creates the *Azure Maps* team; users in it see the map tabs. |
-| **Buttons - How To Guides** | links how-to guides to tables |
-| **Microsoft Intune Integration** | brings managed devices from Intune into Asset Insider, with the fields to copy |
-| **Budgeting** | the **Fiscal year first month** for [budgets](ai_budget.md) |
-| **Image Gallery** | where asset pictures are stored: SharePoint or Azure Blob storage |
+## When to use it {#use-cases}
 
-Only an active module is used; deactivate it to switch the feature off.
+- **Your buildings on a map** – you have a key for Azure Maps or Google Maps. The *Maps* module shows assets and locations on the map.
+- **Laptops managed in Intune** – IT already manages the devices there. The *Microsoft Intune Integration* links them to your
+  assets by serial number and keeps details such as the operating system up to date.
+- **A year that starts in July** – the *Budgeting* module sets the first month, so a new budget runs from July to June.
+- **A guide next to the work** – the *Buttons - How To Guides* module links your guide to the table it is about.
 
-## Settings {#settings}
+For who may do what, see [Users and access](systemuser.md). For your own help texts, see [Help administration](help-admin.md).
+
+How to do it, step by step: [Administration guide](../guides/administration/index.md#modules).
+
+## How it works {#how-it-works}
+
+### One module per feature {#one-per-type}
+
+There is one module per **Module Type**. The type gives the module its name and decides which fields it has, and it can't be changed
+after saving.
+
+### Active or not {#active}
+
+Only an active module is used; deactivate it to switch the feature off. Its fields and settings are kept, so you can activate it again
+later without filling them in. Steps: [Switch a module off](../guides/administration/index.md#deactivate).
+
+### Settings below a module {#settings}
 
 Some modules have **Settings** rows below them: for How To Guides, a table and its guide; for Intune, an Intune field and the
-parameter it fills. Each setting's name must be unique.
+parameter it fills. Each setting's name must be unique, and it is filled in from the table or the Intune field. So a table has one
+guide, and an Intune field fills one parameter. Steps:
+[Change a module's settings](../guides/administration/index.md#module-settings).
 
-## Licence information {#licence}
+## What it changes {#effects}
 
-Asset Insider keeps one **License Information** record with the licence status, the number of users and assets allowed and in
-use, and when the licence was last checked. It is created and updated automatically and can't be deleted. When more users or
-assets are in use than the licence allows, everyone sees a warning.
+| Module | What changes in the app |
+|---|---|
+| *Maps* | the map tabs appear for the people who may see them, and the [Asset Insider Map](asset-insider-map.md) works |
+| *Microsoft Intune Integration* | assets show their **Intune Managed Device** tab, and their [parameters](ai_parameter.md#other-sources) are filled from the device |
+| *Budgeting* | new [budgets](ai_budget.md#create) start in the month you set; existing budgets keep their months |
+| *Buttons - How To Guides* | a guide is linked to a table |
+| *Image Gallery* | the place where asset pictures are stored |
 
-## Environment variables {#environment-variables}
+## Who does what {#roles}
 
-Some behaviour is set in environment variables, changed in the Power Platform solution by an administrator – for example the
-default time zone, the security roles that can be used in approval policies, the stages of the work order and service request
-processes, the rules of the maintenance plan engine and of the work order board, and the dialogs. Change them only when
-Asset Insider support asks you to.
+| Who | Does |
+|---|---|
+| **AI - Asset Insider Manager** | creates and changes modules and their settings |
+| Members of the *Azure Maps* team | see the map tabs |
+| Power Platform administrator | changes environment variables |
+| Everyone else with an Asset Insider role | reads modules and the licence information |
 
-## Flow requests {#flow-requests}
+## In detail: the modules {#modules}
 
-**Flow Requests** are a technical queue: some pages hand longer work to a background flow through them. Each request shows its
-**Operation**, **Status** (*Pending*, *Running*, *Succeeded* or *Failed*) and any error. Finished requests are removed after a
-day.
+### Maps {#maps}
+
+Shows assets and locations on a map. It needs the map provider and its key:
+
+| Map Provider | Also required |
+|---|---|
+| *Azure Maps* (also used when you choose none) | **Subscription Key** |
+| *Google Maps* | **Google Maps API Key** and **Google Map Id** |
+
+Saving creates the *Azure Maps* team, when it doesn't exist yet; users in it see the map tabs. The team carries the name also when you
+use Google Maps. System administrators and people with the **AI - Asset Insider Manager** role see the map tabs without being in it.
+<!-- CHECK: that the new team really gets the map role; the flow that gives it looks for the role under another name. -->
+
+The colours of the pins are not set here: they come from the [criticality rating](criticality-matrix.md#rating) or the other
+choices on the [map](asset-insider-map.md#filter) itself.
+
+### Buttons - How To Guides {#how-to}
+
+Links how-to guides to tables. Each setting names a **Table** and the guide in **Value**; both are required. Use it for guides of
+your own that belong to one kind of record. To add links and texts to the Help pane, use
+[Help administration](help-admin.md#links) instead.
+
+### Microsoft Intune Integration {#intune}
+
+Brings managed devices from Intune into Asset Insider, with the fields to copy. The devices are listed on the module's
+**Managed Devices** tab. Two switches decide how much happens by itself:
+
+- **Automatically Match Assets** (on unless you change it) – a device is linked to the asset with the same serial number. Switched
+  off, you choose the asset on the device yourself; assets that already have a device are not offered.
+- **Automatically Parameters Association** (off unless you change it) – when the asset doesn't have a parameter from the settings
+  yet, it is added to the asset. Switched off, only parameters the asset already has are filled.
+
+Each setting copies one **Intune Parameter**, such as the operating system or the free storage space, to one
+**Asset Insider Parameter**. Only active static parameters of the same type are offered: text, number, yes/no or date.
+
+<!-- CHECK: how often the devices are brought in from Intune, and that the matching by serial number follows the switch – the import is not in the solution export. -->
+
+When the details of a device change, the values on the asset change with it. When a device is no longer linked to an asset, the asset loses
+the link and the values that came from the device are emptied; the parameters themselves stay.
+
+### Budgeting {#budgeting}
+
+Holds the **Fiscal year first month** for [budgets](ai_budget.md). Set it before you create the first budget: it is read when a budget
+is created, and a budget that exists doesn't change.
+
+### Image Gallery {#image-gallery}
+
+Where asset pictures are stored: SharePoint or Azure Blob storage. **Target Storage** says which, and the form then asks for the address:
+
+- SharePoint – **SharePoint Site Host** and **SharePoint List Id**;
+- Azure Blob Storage – **Azure Blob Storage Account** and **Azure Blob Container**.
+
+Decide before you save: the storage can't be changed afterwards.
+
+## In detail: licence information {#licence}
+
+Asset Insider keeps one **License Information** record with the licence status, the number of users and assets allowed and in use, and
+when the licence was last checked. It is created and updated automatically and can't be deleted.
+
+### What is counted {#licence-counts}
+
+| Count | Compared with |
+|---|---|
+| **Active Users Count** – users with **AI License** set to *Yes* | **Max Allowed Users** |
+| **Active Assets Count** – active assets | **Max Allowed Assets** |
+
+A user gets **AI License** the first time they open the app. To free a place, see [AI License](systemuser.md#ai-license).
+
+### When the licence is checked {#licence-check}
+
+Once a day, when somebody opens the app. **Last check date** shows when it was last done.
+
+### What happens at the limit {#licence-limit}
+
+- When more users or assets are in use than the licence allows, everyone sees a warning. You can go on working.
+- When no user licence is free, a new user sees **License required** and can't use the app. Those who already have a licence are not
+  affected.
+- When the licence itself isn't valid, everyone sees the same message.
+
+## In detail: environment variables {#environment-variables}
+
+Some behaviour is set in environment variables, changed in the Power Platform solution by an administrator. Change them only when
+Asset Insider support asks you to: they affect everyone.
+
+| Setting | What it decides |
+|---|---|
+| **Default Time Zone** | the time zone of [maintenance plans](maintenance-plan.md) whose owner has none of their own |
+| **Configurations** | the Asset Insider roles, and which of them can be used in [approval policies](ai_approvalpolicy.md#approvers) |
+| **Work Order Stages**, **Service Request Stages** | the stages of the [work order](ai_workorder.md#stages) and [service request](ai_servicerequest.md) processes |
+| **Pipeline status from work orders** | whether the status of its work orders moves a [pipeline](ai_workorderpipeline.md) along, or people do it by hand |
+| **Plan Engine – Work Order Rules**, **Plan Engine – Pipeline Rules** | your own rules for the work orders and pipelines the maintenance plans create |
+| **Work Order Board Rules** | which changes the work order board allows in each status |
+| **Dialog definitions** | your own dialogs, next to the ones that come with the app |
+
+## In detail: flow requests {#flow-requests}
+
+**Flow Requests** are a technical queue: some pages hand longer work to a background flow through them, for example a new
+criticality rating for thousands of assets. You don't create them yourself. Look here when such work doesn't seem to finish.
+
+Each request shows its **Operation**, when it started and was completed, any error, and its **Status**:
+
+| Status | Meaning |
+|---|---|
+| *Pending* | waiting to start |
+| *Running* | being worked on; after more than an hour it is stopped as *Failed* with the error that it timed out |
+| *Succeeded* | done |
+| *Failed* | not done; the error says why |
+
+Finished requests are removed after a day.
 
 ## Guides {#guides}
 

@@ -47,11 +47,11 @@ keys: [ai_workorder]
 order: 10
 ---
 
-One or two sentences: what this screen is for.
+A work order records work to be done on an asset. Open them from **Maintenance → Work Orders**.
 
-## Approvals {#approvals}
+## What it is for {#purpose}
 
-Text, lists, links, images: ![Approval bar](img/ai_workorder-approval.png)
+Text, lists, links, images: ![Approval bar](img/ai_workorder-approval.png). All sections: Topic structure below.
 
 ## Guides
 
@@ -65,6 +65,7 @@ Text, lists, links, images: ![Approval bar](img/ai_workorder-approval.png)
   - `area` – the Help Center area, one of the ids in `docs.json` `areas` (`maintenance`, `maintenance-plans`, `criticality`, …). Not
     translated: a translation without it takes the English page's. Without an area the Help Center lists the page under "More help".
   - `order` – optional, sort order in lists.
+  - `shape: setup` – a setup topic with the short structure (see Topic structure).
   - `status: sample` – a placeholder; the site shows a banner.
   - `source-hash` – **translations only**: the hash of the English text it was translated from (set by `tools/translations.mjs`).
 - **Sections:** each `##` heading is a section the Help pane can open directly (`ai_workorder#approvals`). Give it a fixed id with
@@ -110,9 +111,38 @@ finds it. The check refuses a redirect whose old page still exists, whose target
 - `tools/check-links.mjs` tries every external link and the Customer Portal; it runs weekly in GitHub Actions (`links.yml`, also by
   hand) and fails on a broken link, so GitHub sends a notice.
 
+## Topic structure
+
+A **topic** explains the functionality: what it is for in the business and how it works. A **guide** shows how to do it, step by step.
+Every topic has the same sections, in this order (`npm run check` fails otherwise):
+
+| Section | Id | Answers |
+|---|---|---|
+| intro (no heading) | – | one sentence: what it is, and where to open it |
+| **What it is for** | `purpose` | which business need it covers, and what goes wrong without it |
+| **When to use it** | `use-cases` | 2–5 use cases from daily work (**bold name** – who, what happens, what they get); when to use something else instead; a link to the guide |
+| **How it works** | `how-it-works` | where the records come from, the stages or parts, in order; `###` per part |
+| **What it changes** | `effects` | what happens to assets, stock, costs, people and other records, and when – also what happens by itself |
+| **Who does what** | `roles` | a table: roles (by the app's names) and what they do |
+| **In detail: …** | any | one or more: every field, choice, status, rule, calculation, automatic action and view, one `###` each |
+| **Guides** | `guides` | links to the guides |
+
+- **In detail** has the depth of [Maintenance Plans](content/en/topics/maintenance-plan.md): for each field or rule what it means, when
+  to use it, what it does elsewhere, when it is required, filled in or locked, and an example where it helps. Group the entries by the
+  form's sections or the job ("In detail: assignment and dates"). Don't repeat a field's label as its explanation.
+- **Setup topics** (lists that other screens pick from) carry `shape: setup` in the front matter and are shorter: intro, **What it is
+  for** (`purpose`), **What it affects** (`effects`), **In detail: …**, **Guides**.
+- **No numbered steps** in a topic: link to the guide's chapter instead. If the guide doesn't have the step, add it there.
+- **Facts from the app, not from memory:** fields and choices from `tools/help/table-brief.mjs`, flows, rules and roles from
+  `tools/help/logic-brief.mjs` (Asset Insider repo). What can't be confirmed stays out, or gets a `<!-- CHECK: … -->` comment.
+- **Rewriting a topic loses nothing:** the existing rules and every `{#id}` stay (`tools/help/topic-diff.mjs` in the Asset Insider repo
+  lists what is missing). An existing section keeps its id when it becomes one of the sections above or a `###`.
+- **Use cases** are typical, not a customer's: UPS, laptops, vehicles, buildings; no real company or person.
+
 ## Writing style
 
-- **Who reads it:** a user in the middle of a task. Start with what the screen or step is for, in one or two sentences, then how.
+- **Who reads it:** a user in the middle of a task. In a guide, start with what the step is for, in one or two
+  sentences, then how. A topic is for someone who wants to understand the functionality (see Topic structure).
 - **Short and plain:** short sentences, everyday words, active voice ("Select **Save**", not "Save should be selected"). One idea
   per paragraph; lists for steps and options.
 - **Address the reader as "you".** Steps are imperative: "Open the asset. Select **Move**."

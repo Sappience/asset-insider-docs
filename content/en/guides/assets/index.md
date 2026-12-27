@@ -88,8 +88,8 @@ The asset gets its **Internal Number**, and the parameters of its group and cate
 A **Serial Number** must be unique: the app refuses one that another asset, a purchase order line or a lease/rent line already
 has, and says where it is used. Once saved, it can be changed but not cleared.
 
-<!-- CHECK: Is Location / Related Location on the General tab (an asset that stands for a location) – leave out of the guide, or
-add a short note? -->
+An asset can also be a place, for example a building with its own maintenance: see
+[Asset that is a location](../../topics/ai_asset.md#is-location).
 
 ## Edit an asset {#edit}
 
@@ -126,8 +126,7 @@ The **Lifecycle** tab holds the asset's dates and its disposal plan.
 
 ![The Lifecycle tab: dates, disposal plan and total lifetime](img/asset-lifecycle.png)
 
-**Total Lifetime** counts from **First Exploitation**, or from **Created On** when it is empty.
-<!-- CHECK: Total Lifetime is a number of minutes (formula DiffInMinutes), and the form shows no unit – say "minutes" here? -->
+**Total Lifetime** counts from **First Exploitation**, or from **Created On** when it is empty. The form shows it in days.
 
 With a **Planned Total Life** and a **Disposal scenario**, a [disposal](../disposals/index.md) is proposed for a free asset once
 it reaches that age. **Disposal Info** shows the disposal once the asset is disposed, and **Replaced Asset** or
@@ -158,7 +157,7 @@ it, and **Child Assets** on the **General** tab lists the ones below. A child ke
    ![The Hierarchy Explorer: an asset with its parent and children](img/asset-hierarchy.png)
 
 2. Switch between **Tree** and **Chart**, and select an asset to see its details in the side panel. The tabs list what belongs
-   to it, for example its **Assets**, **Tools**, **Transactions** and **Costs**.
+   to it, for example its **Assets**, **Tools** and **Transactions**.
 3. To move an asset under another one, select **Change parent…** and choose the **New Parent**, or drag the asset onto its new
    parent in the chart. **Same company only** and **Same location only** narrow the search.
 
@@ -172,7 +171,8 @@ value to which, and the order that made the change – for example a quick actio
 
 ![The Timeline tab of an asset: its acquisition and two condition changes](img/asset-timeline.png)
 
-- Filter by **Period**, event type, availability, condition or who made the change, or search the events.
+- Filter by **Event type** and **Period** with the chips, by availability, condition or who made the change with **Edit filters**,
+  or search the events.
 - Expand an event to see its description, photo and who made it.
 - **Load older events** shows more.
 

@@ -2,7 +2,7 @@
 title: Guía de primeros pasos
 area: getting-started
 order: 1
-source-hash: 608269518ac4
+source-hash: 627dbf3564c6
 ---
 
 Esta guía es un recorrido de primer día por Asset Insider: abre la aplicación, se orienta en el mapa del sitio, trabaja con listas
@@ -133,29 +133,28 @@ de compra.
 ## Obtener ayuda {#help}
 
 **El botón Ayuda.** Cada lista y cada formulario tienen un botón **Ayuda** en la barra de comandos. Abre el panel **Ayuda** a la
-derecha, en el tema de la pantalla en la que está; por ejemplo, *Activos* en un activo. En el panel puede:
-<!-- CHECK: the Help button's label in the command bar, and that it shows in dev-ai (its enable rule needs the ribbon metadata regeneration) -->
+derecha, en el tema de la pantalla en la que está; por ejemplo, *Activos* en un activo. El tema explica para qué sirve la
+pantalla, cuándo usarla y cómo funciona; para los pasos, abra la guía.
 
-
-- buscar en toda la ayuda en **Buscar en la ayuda**;
-- ir a **Toda la ayuda**, la página de inicio de la ayuda;
-- **Abrir en el sitio de documentación**: el mismo tema en una pestaña nueva del navegador;
-- en **¿Una pregunta?**, **Abrir un ticket en el Portal de clientes**.
+- Los **botones bajo el cuadro de búsqueda** abren las guías y los vídeos sobre esta pantalla. Los botones azules son de Asset
+  Insider; los blancos, de su organización.
+- **Buscar en la ayuda** busca en todos los temas y guías.
+- **←** vuelve al tema del que viene, y el icono de la casa abre el **Centro de ayuda**.
+- El icono de los auriculares, **Abrir un ticket en el Portal de clientes**, es para una pregunta que la ayuda no responde.
 
 El panel sigue abierto mientras trabaja; ciérrelo con **✕**. Páginas como **Planes de mantenimiento**, **Mapa** y **Cronología
 de activos** tienen su propio botón **Ayuda** con el mismo panel.
 
 ![El panel Ayuda junto a un formulario de activo](img/help-pane.png)
 
-**El Centro de ayuda.** Cambie al área **Ayuda y soporte** y abra **Centro de ayuda**. Busque en la ayuda, o elija un área en
-**Ayuda por área** para ver sus temas y sus **Guías**. El Centro de ayuda también muestra las **Novedades** de su versión.
+**El Centro de ayuda.** Cambie al área **Ayuda y soporte** y abra **Centro de ayuda**. Busque en la ayuda, empiece por
+**Empiece aquí** o elija un tema o una guía en **Ayuda por área**. **Novedades** muestra los cambios de su versión, y **Acerca de**, su
+versión y su licencia.
 
-![El Centro de ayuda: búsqueda, ayuda por área y guías](img/help-center.png)
+![El Centro de ayuda: búsqueda, por dónde empezar y ayuda por área](img/help-center.png)
 
 Después de una actualización, un aviso en la parte superior de la aplicación ofrece una vez las **Novedades de** la nueva versión;
 seleccione **Abrir** para leerlas.
-
-Su organización puede añadir sus propios enlaces y textos a la ayuda; aparecen en **Su organización**.
 
 ## Configuración personal {#settings}
 
@@ -203,7 +202,7 @@ Cada guía recorre un proceso de principio a fin:
 | Asset Insider no está en su lista de aplicaciones | Todavía no tiene un rol de seguridad para ella. Pregunte a su administrador. |
 | Falta una página o un botón que espera | Su rol de seguridad no lo incluye. Pregunte a su administrador. |
 | Falta el botón **Ayuda** en una lista o un formulario | Puede estar en **⋮** (Más comandos), al final de la barra de comandos, cuando la ventana es estrecha. |
-| El panel **Ayuda** dice **Todavía no hay ayuda para esta pantalla** | Use **Buscar en la ayuda** o **Toda la ayuda**, o pregunte en el Portal del Cliente. |
+| El panel **Ayuda** dice **Todavía no hay ayuda para esta pantalla** | Use **Buscar en la ayuda** o abra el **Centro de ayuda**, o pregunte en el Portal del Cliente. |
 | La aplicación sigue en el idioma anterior después de un cambio | Vuelva a cargar la página (F5). Si algunas partes siguen en inglés, ese texto aún no está traducido. |
 | El formulario no se guarda | Rellene los campos marcados con un asterisco rojo; el mensaje de la parte superior del formulario los nombra. |
 | Un registro que acaba de crear no está en la lista | Revise la vista: puede mostrar solo los registros activos o solo los suyos. Elija una vista más amplia, por ejemplo **Todos los activos**, o seleccione **Actualizar**. |

@@ -77,7 +77,7 @@ To send the order, set **Send for Approval** to *Yes* in the **Approval Stage** 
 statuses are explained in the [Approvals guide](../approvals/index.md#send). The **Approvers** tab of the order lists who was
 asked and their answer.
 
-A rejected or timed-out order is canceled.
+A rejected order is canceled, and so is one that sequential approvers don't answer in time.
 
 ## Record the vendor's confirmation {#confirm}
 
@@ -109,10 +109,9 @@ Assets are received one by one, each with its serial number.
 
 ![The Lines grid of a purchase order line, ready for serial numbers](img/receive-lines.png)
 
-The asset is created at the ship-to location, in the line's group and category, with the vendor, serial number, purchase price
+The asset is created after a moment at the ship-to location, in the line's group and category, with the vendor, serial number, purchase price
 and invoice details. Its acquisition cost is recorded as a [transaction](../../topics/ai_cost.md#automatic), and its warranty is
 created or linked. The received line links to the new **Asset** and can't be changed any more.
-<!-- CHECK: the asset is created by a Power Automate flow (PO - PO Line Received Create Asset); say "after a moment" if it isn't immediate -->
 
 A serial number must be unique: saving is refused when an asset or another order line already has it. See
 [Serial numbers](../../topics/ai_asset.md#serial-number).
@@ -135,7 +134,7 @@ The header shows **Order Status**, **Ordered Quantity**, **Received Quantity** a
 |---|---|
 | **Open** | the order is in progress: being created, approved, confirmed or received |
 | **Delivered** | every asset and item is received; **Fully Received** is *Yes* and **Delivered On** shows the date |
-| **Canceled** | the approval was rejected or timed out |
+| **Canceled** | the approval was rejected, or nobody answered in time (sequential approvers) |
 
 A delivered or canceled order becomes read-only. If the order came from an asset request, the request's lines are completed
 when the assets are received.
@@ -150,7 +149,7 @@ when the assets are received.
 | *You cannot add more items.* | The order has been sent for approval or confirmed by the vendor. Create a new purchase order for the rest. |
 | *You cannot add lines directly.* | Receiving lines are created by the vendor confirmation. Set **Confirmed by vendor** instead of adding lines by hand. |
 | No **Approval Stage** although purchases need approval | No policy matched the ship-to location and the categories. Check the policy in the [Approvals guide](../approvals/index.md#troubleshooting). |
-| **No Approvers Found** | **Send for Approval** is set back to *No*. Fix the approvers of the policy, then send again. |
+| **No Approvers Found** | **Send for Approval** is set back to *No*. Fix the approvers of the policy, then send again. Lines can't be added to the order any more. |
 | No receiving lines after the vendor confirmation | Wait a moment and refresh the form: the lines and item movements are created in the background. |
 | Saving a received line is refused | The serial number is already used by another asset or order line. Check the serial number with the vendor. |
 | The order stays **Open** after the last delivery | An asset line or item movement isn't received yet. Compare **Ordered Quantity** with **Received Quantity**. |

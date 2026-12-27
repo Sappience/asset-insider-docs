@@ -3,14 +3,32 @@ title: Administración de la ayuda
 keys: [help-admin]
 area: administration
 order: 20
-source-hash: 362c33d09fbd
+source-hash: 9f34efe8d1af
 ---
 
 En la página **Administración de la ayuda**, los administradores adaptan la ayuda de Asset Insider a su organización: añaden sus propios vínculos y textos, cambian u ocultan temas de Asset Insider y comprueban que la ayuda sigue siendo correcta después de una actualización. Todos en la organización ven el resultado en el panel de Ayuda y en el Centro de ayuda.
 
-Ábrala en **Ayuda y soporte → Administración de la ayuda**. La página es para los gestores de Asset Insider.
+Ábrala en **Ayuda y soporte → Administración de la ayuda**.
 
-## Con qué empieza {#start}
+## Para qué sirve {#purpose}
+
+La ayuda de Asset Insider explica cómo funciona la aplicación. No puede saber cómo trabaja su organización: a quién llamar, qué formulario adjuntar, cómo llaman ustedes a las cosas. En esta página usted añade eso a la misma ayuda que las personas ya abren, así lo encuentran todo en un solo lugar. Después de una actualización, la página también le dice cuáles de sus propios textos hay que volver a mirar.
+
+## Cuándo usarla {#use-cases}
+
+- **Su propio procedimiento junto a la pantalla** – un [vínculo](#links) a las reglas de la empresa para comprar portátiles, que se muestra donde las personas solicitan activos.
+- **Una observación sobre un tema** – una nota de tema dice que los vehículos se solicitan a través del equipo de la flota. El texto de Asset Insider que está debajo sigue al día.
+- **Una página propia** – su organización ha añadido una tabla para llaves y tarjetas de acceso. Usted [escribe su tema](#new-topic), y la Ayuda funciona también allí.
+- **Otras palabras** – el texto tiene que seguir su propio proceso. Usted [edita una copia](#edit-copy) del tema.
+- **Después de una actualización** – usted recorre las [advertencias](#warnings) y adapta lo que ya no encaja.
+
+Cuando pueda, prefiera una nota a una copia: una copia no recibe las correcciones que Asset Insider hace más tarde.
+
+Cómo hacerlo, paso a paso: [Guía de administración](../guides/administration/index.md#help).
+
+## Cómo funciona {#start}
+
+### Con qué empieza {#built-in}
 
 Una instalación nueva no tiene filas de ayuda propias y no hay nada que configurar. Los temas y vínculos de Asset Insider que ve en las pestañas **Vínculos** y **Temas** no son registros de su entorno: la página los lee del sitio de la documentación cada vez que se abre, para la versión que tiene instalada.
 
@@ -18,20 +36,48 @@ Una instalación nueva no tiene filas de ayuda propias y no hay nada que configu
 - Solo se crea una fila en su entorno cuando añade o cambia algo: un vínculo, una nota, un tema propio, una copia o un tema oculto. La página muestra las dos listas juntas.
 - Si no se puede acceder al sitio de la documentación, los temas y vínculos de Asset Insider faltan hasta que vuelva a estar disponible. Sus propias filas siguen en su entorno.
 
-## Vínculos {#links}
+### Las cuatro pestañas {#tabs}
+
+| Pestaña | Para |
+|---|---|
+| [**Vínculos**](#links) | vínculos adicionales, notas, sustituciones y temas ocultos, y llevarlos a otro entorno |
+| [**Temas**](#topics) | sus propios temas y las copias modificadas |
+| [**Documentación**](#docs) | de dónde viene la ayuda |
+| [**Advertencias**](#warnings) | lo que hay que revisar |
+
+## Qué cambia {#effects}
+
+- Todos en la organización ven el resultado en el panel de Ayuda y en el Centro de ayuda, salvo donde **Destinatarios** o **Idioma** lo limitan.
+- Solo cambia la ayuda. Los registros, los formularios y lo que las personas pueden hacer se quedan como están.
+- Sus filas se conservan cuando se actualiza Asset Insider; los temas de Asset Insider que las rodean siguen a la versión nueva.
+
+## Quién hace qué {#roles}
+
+| Quién | Hace |
+|---|---|
+| **AI - Asset Insider Manager** | abre esta página; añade y cambia vínculos, notas y temas |
+| Todos los demás | leen la ayuda |
+
+La página es para los gestores de Asset Insider.
+
+## En detalle: vínculos {#links}
 
 La pestaña **Vínculos** muestra las filas de ayuda de su organización junto a los vínculos de Asset Insider (**Origen**: *Su organización* o *Asset Insider*).
 
+### Clase {#kind}
+
 Cada fila tiene una **Clase**:
 
-- **Enlace** – un vínculo adicional en la Ayuda, por ejemplo un procedimiento propio o un vídeo de formación. **Tipo de vínculo** (Guía, Vídeo, Documento, Procedimiento, Enlace) define su icono.
+- **Enlace** – un vínculo adicional en la Ayuda, por ejemplo un procedimiento propio o un vídeo de formación. **Tipo de enlace** (Guía, Vídeo, Documento, Procedimiento, Enlace) define su icono.
 - **Nota de tema** – su texto encima del tema de Asset Insider.
 - **Sustitución de tema** – su texto en lugar del tema de Asset Insider.
 - **Ocultar tema** – el tema de Asset Insider no se muestra.
 
+### Claves de ayuda y destinatarios {#help-keys}
+
 Las **Claves de ayuda** indican dónde aparece una fila: nombres lógicos de tablas o claves de páginas, separados por comas (por ejemplo `ai_workorder, maintenance-plan`). **Destinatarios**, **Idioma** y **Orden** la limitan aún más. Las notas se escriben en Markdown.
 
-Botones:
+### Botones {#link-buttons}
 
 - **Nuevo** – un nuevo vínculo de ayuda.
 - **Editar** – cambia la fila seleccionada.
@@ -47,20 +93,18 @@ La importación añade y actualiza filas. Nunca elimina, así que las filas que 
 
 Escriba y cambie la ayuda en un solo entorno, normalmente el de desarrollo, e impórtela en los demás: la importación sobrescribe los cambios hechos allí en las mismas filas.
 
-## Temas {#topics}
+## En detalle: temas {#topics}
 
 La pestaña **Temas** muestra cada clave de ayuda con su tema de Asset Insider y lo que su organización le ha añadido: temas propios, notas, sustituciones, temas ocultos, vínculos.
 
 ### Escribir un tema propio {#new-topic}
 
-Para una tabla o página sin tema de Asset Insider, por ejemplo una creada para su organización:
+Para una tabla o página sin tema de Asset Insider, por ejemplo una creada para su organización, escriba uno con **Nuevo tema**. Tiene:
 
-1. Elija **Nuevo tema**.
-2. Escriba el **Título** y las **Claves de ayuda**: el nombre lógico de la tabla o la clave de la página.
-3. Elija el **Idioma**. Con **Todos**, el tema se muestra a todos; para una traducción, escriba un tema por idioma.
-4. Si quiere, elija un **Área**: el tema aparece entonces en esa área del Centro de ayuda. Sin área aparece en **Su organización**.
-5. Escriba el texto en **Nota**, en Markdown. **Insertar imagen** añade una imagen y **Vista previa** muestra el resultado.
-6. Guarde el tema.
+- un **Título** y las **Claves de ayuda**: el nombre lógico de la tabla o la clave de la página;
+- un **Idioma**. Con **Todos**, el tema se muestra a todos; para una traducción, escriba un tema por idioma;
+- un **Área**, si quiere: el tema aparece entonces en esa área del Centro de ayuda. Sin área aparece en **Su organización**;
+- el texto en **Nota**, en Markdown. **Insertar imagen** añade una imagen y **Vista previa** muestra el resultado.
 
 Los usuarios ven el tema cuando eligen **Ayuda** en esa tabla o página, en el Centro de ayuda y en su búsqueda. Para cambiarlo más tarde, selecciónelo y elija **Editar tema**; **Desactivar** deja de mostrarlo en todos los idiomas.
 
@@ -70,7 +114,9 @@ Para cambiar el texto de un tema de Asset Insider para su organización, selecci
 
 **Restablecer** vuelve a mostrar la página estándar: su copia se desactiva.
 
-## Documentación {#docs}
+Pasos: [Cambiar un tema de ayuda](../guides/administration/index.md#help-topic).
+
+## En detalle: documentación {#docs}
 
 La pestaña **Documentación** muestra de dónde viene la ayuda:
 
@@ -78,7 +124,7 @@ La pestaña **Documentación** muestra de dónde viene la ayuda:
 - **Versión en uso** – la versión de la ayuda que ven los usuarios, normalmente la **Versión instalada** de Asset Insider.
 - **Configuración (ai_setting)** – la configuración que cambia estos valores predeterminados, si la hay.
 
-## Advertencias {#warnings}
+## En detalle: advertencias {#warnings}
 
 La pestaña **Advertencias** muestra lo que hay que revisar, sobre todo después de una actualización. Las advertencias solo aparecen en esta página: los usuarios no las ven y no bloquean nada.
 
@@ -96,7 +142,7 @@ Solo aparecen después de añadir filas o tablas propias.
 
 ### Advertencias sobre campos y traducciones {#warnings-fields}
 
-- **Campo sin ayuda** – una columna personalizada de un formulario principal o de creación rápida no tiene descripción en alguno de los idiomas de la ayuda instalados en su entorno, así que su campo no muestra ayuda. Para una columna de su organización, escriba su descripción en Power Apps y publique la tabla. Las columnas de Asset Insider se corrigen en una versión posterior; usted no tiene que hacer nada.
+- **Campo sin ayuda** – una columna personalizada de un formulario principal o de creación rápida no tiene descripción en alguno de los idiomas de la ayuda instalados en su entorno, así que su campo no muestra ayuda. Para una columna de su organización, escriba la **Descripción** de la columna en Power Apps y publique la tabla. Las columnas de Asset Insider se corrigen en una versión posterior; usted no tiene que hacer nada.
 - **Falta la traducción** – un tema o vínculo de Asset Insider solo existe en inglés, así que los usuarios ven el texto en inglés. Esto también lo corrige Asset Insider. La advertencia aparece también cuando en ese momento no se puede leer la ayuda en ese idioma.
 
 ## Guías {#guides}

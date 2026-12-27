@@ -119,11 +119,10 @@ The views of the **Disposals** list help you find them: **Open Disposals**, **Pe
 
 Not every disposal is made by hand. **Disposal Origin** shows where it came from:
 
-- *Manually* – created by hand, from a budget line, or from an [asset request](../asset-requests/index.md#fulfil) that
-  replaces an asset;
+- *Manually* – created by hand or from a budget line;
 - *Proposal* – proposed every day for free assets that reached their planned life;
-- *Automatically* – when an asset's condition becomes *Non-repairable*, or its availability becomes *Lost*, *Sold* or
-  *Replace*.
+- *Automatically* – from an [asset request](../asset-requests/index.md#fulfil) that replaces an asset, or when an asset's
+  condition becomes *Non-repairable*, or its availability becomes *Lost*, *Sold* or *Replace*.
 
 Such disposals are *Requested* like the others: check them, then complete or cancel them. More in
 [Where disposals come from](../../topics/ai_disposal.md#origin).

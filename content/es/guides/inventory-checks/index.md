@@ -2,7 +2,7 @@
 title: Guía de verificaciones de inventario
 area: inventory-checks
 order: 10
-source-hash: f77a084c1d94
+source-hash: 17a19eea36b8
 ---
 
 Esta guía muestra cómo contar lo que hay en una ubicación con una verificación de inventario: planifica la verificación, la inicia
@@ -36,8 +36,8 @@ detalles están en [Verificaciones de inventario](../../topics/ai_inventorycheck
 
 5. Seleccione **Guardar**. La verificación recibe su número, por ejemplo *AINV-00001010*.
 6. Si quiere, acote la verificación:
-   - en **Categorías de inventario**, añada categorías a **Filtro de categoría**: solo se cuentan los activos
-     de esas categorías y de sus subcategorías;
+   - en **Categorías de inventario**, añada categorías a **Filtro de categoría**: solo se cuentan los activos y artículos
+     de esas categorías y de las que están directamente debajo de ellas;
    - en **Parámetros de inventario**, añada parámetros a **Filtro de parámetro**: sus valores se registran en cada
      activo.
 
@@ -58,11 +58,11 @@ El **Estado de inventario** pasa a *En progreso* y la verificación recibe su li
 
 - cada activo libre de la ubicación (de las categorías elegidas) se convierte en una **línea de inventario**. El activo queda
   reservado para la verificación (**Estado de la reserva** *Para inventario*), así que ninguna otra transacción puede tomarlo;
-- cada artículo de la ubicación recibe una línea de artículo, y su stock disponible queda bloqueado hasta que termine la
-  verificación. Más en [Recuentos de inventario](../../topics/ai_itemmovement.md#counts);
+- cada artículo con stock disponible en la ubicación (de las categorías elegidas) recibe una línea de artículo, y ese stock queda
+  bloqueado hasta que termine la verificación. Más en [Recuentos de inventario](../../topics/ai_itemmovement.md#counts);
 - cada activo recibe una fila de valor por cada parámetro del filtro de parámetros, con su valor actual.
 
-A partir de ahora no se pueden cambiar la ubicación ni lo que se verifica. Seleccione **Fase siguiente** para pasar a
+A partir de ahora no se puede cambiar lo que se verifica; la ubicación queda fijada desde que se guarda por primera vez. Seleccione **Fase siguiente** para pasar a
 **Verificar Inventario**.
 
 ## Contar los activos {#count}
@@ -166,7 +166,7 @@ Cada cambio queda registrado en el historial del activo. Más en
 |---|---|
 | **Iniciar inventario** está bloqueado | Guarde primero la verificación, con **Verificación física de activos** o **Conteo de artículos** en *Sí*. |
 | La lista está vacía, o un activo no aparece | Solo se listan los activos libres de la ubicación (de las categorías elegidas). Un activo reservado por otra transacción o enajenado se deja fuera. Termine la otra transacción o añada el activo como [línea adicional](#additional). |
-| No se puede cambiar la ubicación | La verificación ya ha empezado. Cree una nueva verificación para la otra ubicación. |
+| No se puede cambiar la ubicación | Queda fijada una vez guardada la verificación. Cree una nueva verificación para la otra ubicación. |
 | No se puede marcar **Verificación de inventario completada** o **Completar inventario** | Mueva primero la barra del proceso de negocio a esa etapa, con **Fase siguiente**. |
 | Un artículo no tiene stock disponible durante la verificación | La verificación tiene su stock bloqueado. Se libera cuando se completa la verificación. |
 | El stock de un artículo no cambió después de completar | Compruebe que se rellenó **Cantidad** en su fila de **Artículos de la lista de inventario**. |

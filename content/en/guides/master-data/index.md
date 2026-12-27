@@ -67,7 +67,6 @@ need to be a user of the app.
 When the person uses the app, link them to their user in **System User**: the assets they are assignee of are then owned by that
 user. To link many people at once, select them in the **People** list and choose **Associate User**. A person is matched to the
 user whose sign-in name is the person's **Email**; the result lists who could not be matched.
-<!-- CHECK: Associate User matches the email to the user's domainname (sign-in name), not to the user's primary email. -->
 
 More in [People](../../topics/contact.md).
 

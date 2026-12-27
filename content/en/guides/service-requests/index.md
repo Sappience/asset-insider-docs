@@ -104,10 +104,8 @@ You don't close a request by hand. It follows its work order:
 - when the work order is [completed](../../topics/ai_workorder.md#complete), the request is *Completed* and **Completed On** is
   filled in;
 - when the work order is [canceled](../../topics/ai_workorder.md#cancel), the request is *Canceled* with the work order's
-  **Reason for cancellation**.
-
-<!-- CHECK: a work order marked as Missed also cancels its request (AISR-00001022 in dev-ai) – confirm this is the intended
-behaviour and that the guide may say so. -->
+  **Reason for cancellation**;
+- when the work order is marked as [missed](../../topics/ai_workorder.md#cancel), the request stays *In Progress*.
 
 ![A completed service request](img/completed-request.png)
 

@@ -5,7 +5,111 @@ area: maintenance-plans
 order: 20
 ---
 
-## General {#general}
+A maintenance plan is a rule for planned maintenance: which assets or locations it covers, when work is due and what is created
+then. Open the plans from **Maintenance → Maintenance Plans**.
+
+## What it is for {#purpose}
+
+Equipment lasts longer and fails less when it is looked after on time. With hundreds of assets, nobody can keep every inspection
+and service date in mind, and a list in a spreadsheet is out of date as soon as an asset is bought, moved or disposed of.
+
+A maintenance plan describes the work once, for all the assets or locations that need it. From then on Asset Insider plans each
+one's dates, creates the [work orders](ai_workorder.md) when they are due and, if you want, takes in new assets by itself. Without
+a plan, someone has to remember every service, or notices it only when the equipment has failed.
+
+## When to use it {#use-cases}
+
+- **A regular service** – every UPS is checked each quarter and has its batteries tested once a year. A *Scheduled* plan with two
+  [action frequencies](#action-action-frequency) covers both, and
+  [Restrict Schedule Overlapping](#restrict-schedule-overlapping) leaves out the quarterly check when the yearly one is due.
+- **Each asset has its own date** – a vehicle's inspection falls a year after its own registration. The schedule is based on a
+  [date of the asset](#schedule-based-on), so vehicles in the same plan have different dates.
+- **Work by usage** – a vehicle is serviced every 10,000 km. An *Event* plan follows its reported readings and acts when a
+  [threshold](#interval-step) is reached.
+- **A reaction to a failure** – when a printer is reported faulty, an *Event* plan creates the repair work order.
+- **A round through a building** – a plan for [locations](#plan-object) creates one
+  [work order pipeline](ai_workorderpipeline.md) for the building, together with the work on the assets in it.
+- **One plan, small differences** – critical cooling units need a more thorough service than the others.
+  [Branches](#branches) give them another work order template without a second plan.
+
+For a single job, create a [work order](ai_workorder.md) directly. To see what is planned for one asset or location, use its
+[PPM Schedule](enrollments.md); for the planned actions of all plans, use [Enrollments](ai_enrollmentline.md).
+
+How to do it, step by step: [Maintenance plans guide](../guides/maintenance-plans/index.md).
+
+## How it works {#how-it-works}
+
+### From the plan to the work order {#plan-flow}
+
+A plan is a chain of answers, and each one builds on the one before it:
+
+| Part | The question it answers |
+|---|---|
+| [General](#general) | Is the plan for assets or for locations, and does it follow a schedule or an event? |
+| [Trigger](#trigger) | Which assets or locations does it cover, and from which date or reading does it count? |
+| [Branching](#branching-section) (optional) | Do some of them need different work? |
+| [Actions](#actions) | What happens, how often, and what is created? |
+| [Enrollment Setup](#enrollment-setup-section) | How do assets or locations join the plan, and how do they leave it? |
+
+When you activate the plan, every asset or location that joins it gets an **enrollment**: its own membership in the plan. The
+enrollment has **lines**, one for each planned action. When a line is due, it creates its outcome: a work order from a
+[work order template](ai_workordertemplate.md), a pipeline, or an enrollment in another plan. The work order's status then comes
+back to the line, so the plan always shows what was done and what is still open.
+
+### Scheduled and event plans {#scheduled-or-event}
+
+| | Scheduled | Event |
+|---|---|---|
+| Starts from | a date: the same for all, or each one's own | a reading, a changed value or a failure report |
+| Suits | work you can plan in advance | work that depends on use or on something that happened |
+| Lines | planned ahead for the whole [duration](#duration) | created when the event comes |
+| Object | assets or locations | assets only |
+
+### Setting up and activating {#plan-status}
+
+While you set up a plan, its status names the part you are working on: *Trigger*, *Branching*, *Actions*, *Enrollment*. Confirming
+a part closes it and opens the next one. Nothing is enrolled and no work is created until the plan is activated. The
+activation runs in the background: the status is *Activation In Progress*, then *Activated*.
+
+An activated plan can't be edited directly. You change it in a [draft version](#draft-versions), or stop it with
+[Deactivate](#deactivate).
+
+### What happens by itself {#plan-daily}
+
+Once a day, Asset Insider goes through the activated plans:
+
+- it creates the work orders and pipelines of the lines that have come due;
+- it enrolls assets and locations that now meet the conditions, when the plan enrolls new ones;
+- it un-enrolls those that no longer meet the conditions, when the plan says so;
+- it adds the next actions to plans with a [sliding window](#sliding-window).
+
+Event plans don't wait for the daily check: they react when the reading, the changed value or the failure report is saved. An
+asset that is already in a non-recurring event plan gets no second set of actions while it is enrolled.
+
+When the last open line of an enrollment is closed, the enrollment ends. With *Automatic re-enrollment* a new cycle starts.
+
+## What it changes {#effects}
+
+- **Work orders and pipelines** – the plan creates them. A work order created by a plan shows the plan it came from.
+- **The next dates** – with [Automatic Reschedule](#automatic-reschedule), work that finishes late moves the actions after it.
+- **The asset's or location's PPM tab** – its enrollments, planned actions, key figures and costs are in the
+  [PPM Schedule](enrollments.md).
+- **Un-enrolling** – the lines that have not started are canceled. Finished work stays, and so do the work orders already created,
+  except for an event plan's work orders that are still *Created* when the [conditions are no longer met](#un-enrollment).
+- **Publishing a draft** – changes new enrollments only, or also the lines of existing enrollments that have not started
+  ([Draft versions](#draft-versions)).
+
+The data of the asset itself changes only through that work, as with any other work order.
+
+## Who does what {#roles}
+
+| Who | Does |
+|---|---|
+| **AI - Maintenance Manager**, **AI - Master Data Manager**, **AI - Asset Insider Manager** | create, activate, change and deactivate plans; enroll and un-enroll assets and locations; keep the exclusion list |
+| **AI - Asset Manager**, **AI - Maintenance Agent**, **AI - Read-only** | see the plans and their enrollments |
+| Asset Insider | enrolls and un-enrolls by the plan's rules, plans the lines, creates the work orders and pipelines, moves the dates |
+
+## In detail: General {#general}
 
 ### Name {#plan-name}
 
@@ -13,7 +117,7 @@ Free-text entry - you can update it whenever needed.
 
 ### Maintenance Type {#maintenance-type}
 
-An optional classification of the Maintenance Plan, defined by your organization. It is used for grouping, filtering and reporting only - it has no effect on the trigger, the schedule or the generated Actions.
+The classification of the Maintenance Plan, defined by your organization. It is required. Its Work Kind decides whether the plan's work counts as preventive or corrective in the reports and key figures; it is also used for grouping and filtering. It has no effect on the trigger, the schedule or the generated Actions.
 
 The available values come from the Maintenance Types table, where they can be added, renamed or deactivated at any time. Only active types are offered here.
 
@@ -38,11 +142,11 @@ An activated plan is changed through a draft version, so the live setup keeps wo
 
 - Edit Active Maintenance Plan opens the draft (there is at most one per plan; anyone with access can continue it). A banner shows who started it and when.
 - A draft can change items, add or cancel action frequencies, [branches](#branches), the [trigger conditions](#conditions), events and the Enrollment Setup. Trigger type, Schedule Based On, duration, sliding window and branching on / off stay locked.
-- Publish applies all changes at once. Apply updates on: New enrollments only (existing lines stay) or New and existing (only lines not started yet are changed).
-- Discard throws the draft away; the live plan is not touched.
+- **Publish Draft** applies all changes at once. Apply updates on: New enrollments only (existing lines stay) or New and existing (only lines not started yet are changed).
+- **Cancel Draft** throws the draft away; the live plan is not touched.
 - Versions lists the published versions - each one can be opened read-only.
 
-Name, description and documents are not versioned.
+Name, description, maintenance type and documents are not versioned.
 
 ### Deactivate {#deactivate}
 
@@ -68,7 +172,7 @@ Import from Excel reads such a file and shows a preview first – new, changed, 
 - After the import the result shows each plan's next step on the page – and a button for it when nothing blocks it (Confirm Trigger, Confirm Actions, Activate, Publish): the plan opens with that step's own dialog. Download the updated file gives the imported plans again, with the new rows' ids.
 - While the file is read and while the import or a publish runs, the page is blocked. Publish all (n) at the bottom of the result, next to Import and Cancel, publishes the Drafts of every imported plan that is ready, with one confirmation (new enrollments only, or existing enrollments too). Closing the result after Import keeps it: Last import … Show result above the list opens it again; Clear hides it.
 
-## Trigger {#trigger}
+## In detail: Trigger {#trigger}
 
 ### Trigger Type {#event-trigger-type}
 
@@ -165,7 +269,7 @@ The conditions decide which objects (assets or locations) the plan enrolls. They
 
 Preview shows the objects that match the conditions now, with search and column filters, before anything is enrolled. On a location plan the asset conditions narrow down the assets at the matching locations.
 
-## Branching {#branching-section}
+## In detail: Branching {#branching-section}
 
 ### Parameter {#branching-parameter}
 
@@ -185,7 +289,7 @@ A branch decides what happens for the objects whose [branching parameter](#branc
 
 The plan's branches are copied onto every action, where a branch can get its own action setup; a single item can also get its own branches. A change to a plan branch goes onto the actions' copies and removes the items' own branches. When an object is enrolled, its matching branch decides the outcome of each of its lines.
 
-## Actions {#actions}
+## In detail: Actions {#actions}
 
 ### Action Frequency {#action-action-frequency}
 
@@ -288,7 +392,7 @@ Items are the planned occurrences of an action – the template from which every
 - A change to the action frequency deletes the action's items (with the changes made on single items and their [own branches](#branches)) and generates them again.
 - With [Restrict Schedule Overlapping](#restrict-schedule-overlapping) on, items of a more frequent action that fall in the same period as an item of a less frequent action are removed.
 
-## Enrollment Setup {#enrollment-setup-section}
+## In detail: Enrollment Setup {#enrollment-setup-section}
 
 ### Enrollment (Assets) {#enrollment-setup}
 
@@ -362,7 +466,7 @@ Defines how the assets placed in the enrolled locations leave the Maintenance Pl
 - Allow manual un-enrollment - whether such an enrolled asset can be removed from the plan by hand. All of its Actions that have not started yet are canceled.
 - Trigger conditions are no longer met - whether the asset is removed automatically as soon as it stops meeting the asset conditions, for example after it is moved to a location that is not covered by the plan.
 
-## Exclusion List {#excluded-objects}
+## In detail: Exclusion List {#excluded-objects}
 
 ### Exclusion List {#exclusion-list}
 
@@ -381,7 +485,7 @@ The daily check, activation, Publish and events never enroll an object on the li
 
 Columns: those of the Add panel, plus Reason, Excluded on and Excluded by; Edit columns, Edit filters and the Excluded on and Reason chips work as in the other lists.
 
-## Enrollments {#enrollments}
+## In detail: Enrollments {#enrollments}
 
 ### Enrollment lines {#enrollment-lines}
 

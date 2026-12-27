@@ -2,7 +2,7 @@
 title: Guía de costes e ingresos
 area: cost-revenue
 order: 10
-source-hash: 7b0d79103177
+source-hash: d5cc2af5b84e
 ---
 
 Esta guía muestra cómo se registran el dinero gastado en un activo y el dinero que aporta, y dónde se siguen. Cada coste o ingreso
@@ -45,10 +45,11 @@ No las crea usted. Aparecen cuando el proceso llega al paso indicado.
 
 | Cuándo | Tema | Tipo de flujo de caja | Origen del costo |
 |---|---|---|---|
-| se recibe un activo comprado | Acquisition (adquisición) | *Costo* | *Orden de compra* |
-| se consumen artículos en un activo | el artículo y su cantidad | *Costo* | *Consumo* |
-| se completa una orden de trabajo | las horas trabajadas por cada asignado y un **Cost Adjustment** (ajuste de coste) por cualquier diferencia con el total confirmado | *Costo* | *Orden de trabajo* |
-| se firma un contrato de arrendamiento o alquiler, y en cada periodo de pago | el pago inicial y luego cada cuota | *Costo* o *Ingresos* | *Contrato* |
+| se recibe un activo comprado | Acquisition (adquisición) | *Coste* | *Orden de compra* |
+| se consumen artículos directamente en un activo | el artículo y su cantidad | *Coste* | *Consumo* |
+| se consumen artículos en una orden de trabajo | el artículo y su cantidad | *Coste* | *Orden de trabajo* |
+| se completa una orden de trabajo | las horas trabajadas por cada asignado y un **Cost Adjustment** (ajuste de coste) por cualquier diferencia con el total confirmado | *Coste* | *Orden de trabajo* |
+| se firma un contrato de arrendamiento o alquiler, y en cada periodo de pago | el pago inicial y luego cada cuota | *Coste* o *Ingresos* | *Contrato* |
 | se vende un activo en una enajenación | Sold (vendido) | *Ingresos* | *Enajenación* |
 
 El importe viene del proceso: el precio de la línea de la orden de compra, el valor de los artículos consumidos, las horas por el
@@ -81,7 +82,7 @@ costes a mano.
 3. Rellene:
    - **Tema**: qué es, por ejemplo *Tyre replacement – external workshop* (cambio de neumáticos en un taller externo);
    - **Activo**, si no está rellenado;
-   - **Tipo de flujo de caja**: *Costo* para el dinero gastado en el activo, *Ingresos* para el dinero que aporta;
+   - **Tipo de flujo de caja**: *Coste* para el dinero gastado en el activo, *Ingresos* para el dinero que aporta;
    - **Fecha** e **Importe neto**;
    - **Centro de costes**: solo se ofrecen los centros de la unidad de negocio del activo;
    - **Tipo de transacción**, por ejemplo *Maintenance & Repair*.
@@ -91,7 +92,8 @@ La unidad de negocio del activo se registra en la transacción, y la línea pres
 
 ![Una transacción añadida a mano](img/transaction-manual.png)
 
-<!-- CHECK: a transaction added by hand gets no Cost Origin (no mapping or script sets it), so the cost setup never fills in P&L Center and Transaction Type there, and the order's quick create doesn't limit Asset to the order's assets. Confirm in the app; if the order tab does set it, say "filled in from the cost setup" in step 3. -->
+En una transacción añadida desde una orden, **Centro de costes** y **Tipo de transacción** se rellenan a partir de la
+[configuración de costes](#cost-setup). En una añadida desde la pestaña **Costes** del activo, elíjalos usted.
 
 ## Configurar la configuración de costes {#cost-setup}
 
@@ -103,7 +105,7 @@ a las categorías.
    ![La pestaña Configuración de costos de una categoría: una fila por unidad de negocio y proceso](img/cost-setup.png)
 
 2. Seleccione **Nuevo Configuración de costes** y rellene la **Categoría**, el **Proceso** – por ejemplo *Orden de compra*,
-   *Orden de trabajo*, *Enajenación*, *Costo de arrendamiento*, *Ingreso por alquiler* o *Consumo de artículos* –, el
+   *Orden de trabajo*, *Enajenación*, *Coste de arrendamiento*, *Ingreso por alquiler* o *Consumo de artículos* –, el
    **Centro de costes** y el **Tipo de transacción**.
 3. Seleccione **Guardar**.
 

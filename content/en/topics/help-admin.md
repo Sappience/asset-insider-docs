@@ -7,9 +7,27 @@ order: 20
 
 On the **Help administration** page, administrators adapt Asset Insider's help to their organisation: they add their own links and texts, change or hide Asset Insider topics, and check that the help still fits after an upgrade. Everyone in the organisation sees the result in the Help pane and the Help Center.
 
-Open it in **Help and Support → Help administration**. The page is for Asset Insider managers.
+Open it in **Help and Support → Help administration**.
 
-## What you start with {#start}
+## What it is for {#purpose}
+
+The Asset Insider help explains how the app works. It can't know how your organisation works: who to call, which form to attach, what you call things. On this page you add that to the same help people already open, so they find both in one place. After an upgrade the page also tells you which of your own texts need another look.
+
+## When to use it {#use-cases}
+
+- **Your own procedure next to the screen** – a [link](#links) to the company's rules for buying laptops, shown where people request assets.
+- **One remark on a topic** – a topic note says that vehicles are requested through the fleet team. The Asset Insider text below it stays up to date.
+- **A page of your own** – your organisation has added a table for keys and access cards. You [write its topic](#new-topic), and Help works there too.
+- **Different words** – the text has to follow your own process. You [edit a copy](#edit-copy) of the topic.
+- **After an upgrade** – you go through the [warnings](#warnings) and adapt what no longer fits.
+
+Prefer a note to a copy where you can: a copy doesn't get the corrections Asset Insider makes later.
+
+How to do it, step by step: [Administration guide](../guides/administration/index.md#help).
+
+## How it works {#start}
+
+### What you start with {#built-in}
 
 A new installation has no help rows of its own, and there is nothing to set up. The Asset Insider topics and links you see on the **Links** and **Topics** tabs are not records in your environment: the page reads them from the docs site each time it opens, for the release you have installed.
 
@@ -17,9 +35,35 @@ A new installation has no help rows of its own, and there is nothing to set up. 
 - A row is created in your environment only when you add or change something: a link, a note, your own topic, a copy or a hidden topic. The page shows both lists together.
 - If the docs site can't be reached, the Asset Insider topics and links are missing until it can. Your own rows stay in your environment.
 
-## Links {#links}
+### The four tabs {#tabs}
+
+| Tab | For |
+|---|---|
+| [**Links**](#links) | extra links, notes, replacements and hidden topics, and moving them to another environment |
+| [**Topics**](#topics) | your own topics and changed copies |
+| [**Docs**](#docs) | where the help comes from |
+| [**Warnings**](#warnings) | what needs a look |
+
+## What it changes {#effects}
+
+- Everyone in the organisation sees the result in the Help pane and the Help Center, except where **Audience** or **Language** narrows it down.
+- Only help changes. Records, forms and what people may do stay as they are.
+- Your rows stay when Asset Insider is upgraded; the Asset Insider topics around them follow the new release.
+
+## Who does what {#roles}
+
+| Who | Does |
+|---|---|
+| **AI - Asset Insider Manager** | opens this page; adds and changes links, notes and topics |
+| Everyone else | reads the help |
+
+The page is for Asset Insider managers.
+
+## In detail: links {#links}
 
 The **Links** tab lists the help rows of your organisation next to the Asset Insider links (**Source**: *Your organisation* or *Asset Insider*).
+
+### Kind {#kind}
 
 Each row has a **Kind**:
 
@@ -28,9 +72,11 @@ Each row has a **Kind**:
 - **Topic replacement** – your text instead of the Asset Insider topic.
 - **Hide topic** – the Asset Insider topic is not shown.
 
+### Help keys and audience {#help-keys}
+
 **Help keys** say where a row shows: table logical names or page keys, comma separated (for example `ai_workorder, maintenance-plan`). **Audience**, **Language** and **Order** narrow it down further. Notes are written in Markdown.
 
-Buttons:
+### Buttons {#link-buttons}
 
 - **New** – a new help link.
 - **Edit** – change the selected row.
@@ -46,20 +92,18 @@ Import adds and updates rows. It never deletes, so rows that are only in this en
 
 Write and change help in one environment, normally development, and import it into the others: an import overwrites changes made there to the same rows.
 
-## Topics {#topics}
+## In detail: topics {#topics}
 
 The **Topics** tab lists every help key with its Asset Insider topic and what your organisation added to it: your own topics, notes, replacements, hidden topics, links.
 
 ### Write your own topic {#new-topic}
 
-For a table or page that has no Asset Insider topic, for example one built for your organisation:
+For a table or page that has no Asset Insider topic, for example one built for your organisation, you write one with **New topic**. It has:
 
-1. Choose **New topic**.
-2. Enter the **Title** and the **Help keys**: the table's logical name or the page's key.
-3. Choose the **Language**. **All** shows the topic to everyone; for a translation, write one topic per language.
-4. If you want, choose an **Area**: the topic then shows in that area of the Help Center. Without one it shows under **Your organisation**.
-5. Write the text in **Note**, in Markdown. **Insert picture** adds a picture and **Preview** shows the result.
-6. Choose **Save**.
+- a **Title** and the **Help keys**: the table's logical name or the page's key;
+- a **Language**. **All** shows the topic to everyone; for a translation, write one topic per language;
+- an **Area**, if you want: the topic then shows in that area of the Help Center. Without one it shows under **Your organisation**;
+- the text in **Note**, in Markdown. **Insert picture** adds a picture and **Preview** shows the result.
 
 Users see the topic when they choose **Help** on that table or page, in the Help Center and in its search. To change it later, select it and choose **Edit topic**; **Deactivate** stops showing it in every language.
 
@@ -69,7 +113,9 @@ To change the text of an Asset Insider topic for your organisation, select it an
 
 **Reset** shows the standard page again: your copy is deactivated.
 
-## Docs {#docs}
+Steps: [Change a help topic](../guides/administration/index.md#help-topic).
+
+## In detail: docs {#docs}
 
 The **Docs** tab shows where the help comes from:
 
@@ -77,7 +123,7 @@ The **Docs** tab shows where the help comes from:
 - **Release in use** – the help release users see, normally the **Installed release** of Asset Insider.
 - **Settings (ai_setting)** – settings that change these defaults, if any.
 
-## Warnings {#warnings}
+## In detail: warnings {#warnings}
 
 The **Warnings** tab lists what needs a look, most often after an upgrade. Only this page shows warnings: users don't see them, and they don't block anything.
 

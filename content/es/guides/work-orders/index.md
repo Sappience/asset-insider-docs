@@ -2,7 +2,7 @@
 title: Guía de órdenes de trabajo
 area: maintenance
 order: 10
-source-hash: 781688a57cdd
+source-hash: 065a8c5e70ed
 ---
 
 Esta guía sigue una orden de trabajo de principio a fin: la crea, la planifica y asigna a las personas, hace el trabajo y lo
@@ -65,10 +65,8 @@ Empiece como empiece, a partir de ahí la gestiona de la misma manera.
 
 4. Mire la sección **Indicadores**. Avisa cuando el activo está en otra ubicación, un rol no tiene persona o a la ubicación le
    falta un artículo ([Indicadores](../../topics/ai_workorder.md#indicators)). No le impide seguir.
-5. Seleccione **Fase siguiente**. Cuando se aplica una política de aprobación, la orden de trabajo pasa primero por la etapa
-   **Aprobación** ([Guía de aprobaciones](../approvals/index.md#send)). Después llega a **Inicio Real** y su estado pasa a
-   *Programado*: las personas y los artículos se reservan para la fecha de inicio, y el asignado primario se añade a
-   **Asignados** si falta.
+5. Seleccione **Fase siguiente**. La orden de trabajo llega a **Inicio Real** y su estado pasa a *Programado*: las personas y los
+   artículos se reservan para la fecha de inicio, y el asignado primario se añade a **Asignados** si falta.
 
 ## Hacer el trabajo {#do}
 
@@ -123,9 +121,6 @@ Cuando el trabajo no se va a hacer, seleccione **Cancelar** o **No realizado** e
 
 En los dos casos, las tareas y las personas abiertas se cancelan, los movimientos de artículos abiertos se eliminan y un activo reservado vuelve a
 estar libre ([Cancelar o marcar como no realizada](../../topics/ai_workorder.md#cancel)).
-
-<!-- CHECK: the Service requests guide saw a request canceled after its work order was marked Missed (AISR-00001022 in dev-ai);
-the WO - Status Change flow cancels the request only for Canceled. Confirm which is right. -->
 
 ## Seguir el trabajo en el tablero {#board}
 

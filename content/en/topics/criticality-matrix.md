@@ -5,7 +5,30 @@ area: criticality
 order: 30
 ---
 
-## The setup {#setup}
+The criticality matrix rates how critical each asset is. Open it from **Settings → Parameters → Criticality Matrix**.
+
+## What it is for {#purpose}
+
+Not every asset matters equally: a failed generator in a data centre can stop the business, a failed office printer can't. The
+criticality matrix turns that judgement into one number per asset, worked out by the same rules for everyone, so you can see which
+assets to look after first and explain why.
+
+## When to use it {#use-cases}
+
+- **Deciding what comes first** – you colour or filter the [Asset Insider Map](asset-insider-map.md) by criticality rating and see
+  where your most critical assets are.
+- **The same equipment, a different risk** – a cooling unit is far more critical in a data centre than in an office. An
+  [override](#overrides) for the data centre rates it higher.
+- **A value that differs per asset** – the repair time is known for each machine. A [parameter attribute](#source) uses each asset's
+  own value instead of one for all.
+- **The rules change** – after a safety review, Safety has to count more. You change the weights in a [draft](#draft) while the
+  assets keep their rating, and publish when everyone agrees.
+
+To keep a value on an asset without rating it, a [custom parameter](ai_parameter.md) is enough.
+
+How to do it, step by step: [Criticality guide](../guides/criticality/index.md).
+
+## How it works {#setup}
 
 ### What the criticality matrix does {#overview}
 
@@ -21,7 +44,7 @@ Criticality rating = the sum of value × weight ÷ 100 over the matrix's attribu
 
 Example: 10 × 25 % + 8 × 25 % + 6 × 25 % + 6 × 20 % + 4 × 5 % = 7.4.
 
-The rating is on the asset (Criticality Rating) and is audited. The asset's Criticality tab shows the breakdown and why it got that matrix.
+The rating is on the asset (Criticality Rating) and is audited. The asset's Parameters tab shows the breakdown and why it got that matrix.
 
 ### Which matrix an asset gets {#matching}
 
@@ -45,7 +68,44 @@ The whole setup – General and every override – is Draft, Active or Inactive.
 
 The status and the time it was published are in the header.
 
-## General {#general}
+## What it changes {#publish}
+
+### Activate {#activate}
+
+Activate publishes the setup and gives every active asset its matrix and rating, [in the background](#updating).
+
+It checks the whole setup first: [every matrix totals 100 %](#weight), the scopes are valid and no two overrides have the same location and category.
+
+### Edit active setup, Publish draft, Cancel draft {#draft}
+
+An active setup is read-only.
+
+- Edit active setup opens a draft: change General and the overrides. The assets keep the published setup meanwhile.
+- Publish draft publishes the changes and [updates only the assets they affect](#updating).
+- Cancel draft throws the changes away: overrides and attributes added in the draft are deleted, the rest goes back to the published version.
+
+### Deactivate {#deactivate}
+
+Deactivate makes the setup inactive and clears the matrix and rating of every asset, [in the background](#updating).
+
+The published setup is kept: [Activate](#activate) brings it back. Not possible while a draft is open.
+
+### Updating the assets {#updating}
+
+Activate, Publish draft and Deactivate update the assets in the background. A bar shows while it runs; only Refresh works meanwhile.
+
+It takes minutes for a few thousand assets, hours for hundreds of thousands.
+
+Moving a location or category to another parent updates the assets under it too. An asset's Parameters tab has Recalculate for a single asset.
+
+## Who does what {#roles}
+
+| Who | Does |
+|---|---|
+| **AI - Master Data Manager**, **AI - Asset Manager**, **AI - Asset Insider Manager** | set up, change and publish the criticality matrix |
+| Asset Insider | gives every active asset its matrix and rating, and updates them when the asset changes |
+
+## In detail: General {#general}
 
 ### Attributes {#attributes}
 
@@ -87,7 +147,7 @@ Overrides with both a location and a category [always come before both kinds](#m
 
 [General's weights](#weight) must still total 100 %.
 
-## Overrides {#overrides-section}
+## In detail: overrides {#overrides-section}
 
 ### Overrides {#overrides}
 
@@ -148,36 +208,6 @@ Import from Excel works while a draft is open (on an active setup: [Edit active 
 Changes made in the page after the export are kept: the file carries the setup as exported, and only what you changed in the file is written. When the file and the page both changed the same value, that row shows an error – export again, or change it in the page. The copy of the export is in a hidden sheet: keep it. Without it (a .csv, or a file saved without it) the file's values win over the page's. Files exported before the two sheets (one sheet with Value / Weight columns per code) can't be imported – export again.
 
 A preview lists every row as New, Changed, Remove, No change or Error before anything is written. Rows with errors are skipped. Weights are percentages (20 for 20 %). The import changes the draft only: Publish draft (or Activate) applies it.
-
-## Publishing and asset updates {#publish}
-
-### Activate {#activate}
-
-Activate publishes the setup and gives every active asset its matrix and rating, [in the background](#updating).
-
-It checks the whole setup first: [every matrix totals 100 %](#weight), the scopes are valid and no two overrides have the same location and category.
-
-### Edit active setup, Publish draft, Cancel draft {#draft}
-
-An active setup is read-only.
-
-- Edit active setup opens a draft: change General and the overrides. The assets keep the published setup meanwhile.
-- Publish draft publishes the changes and [updates only the assets they affect](#updating).
-- Cancel draft throws the changes away: overrides and attributes added in the draft are deleted, the rest goes back to the published version.
-
-### Deactivate {#deactivate}
-
-Deactivate makes the setup inactive and clears the matrix and rating of every asset, [in the background](#updating).
-
-The published setup is kept: [Activate](#activate) brings it back. Not possible while a draft is open.
-
-### Updating the assets {#updating}
-
-Activate, Publish draft and Deactivate update the assets in the background. A bar shows while it runs; only Refresh works meanwhile.
-
-It takes minutes for a few thousand assets, hours for hundreds of thousands.
-
-Moving a location or category to another parent updates the assets under it too. An asset's Criticality tab has Recalculate for a single asset.
 
 ## Guides {#guides}
 

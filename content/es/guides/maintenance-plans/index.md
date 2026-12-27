@@ -60,7 +60,7 @@ Abra la pestaña **Disparador**.
    **Paso de intervalo** y un **Valor máximo**) o *Evento no recurrente* (los eventos de la pestaña **Eventos**: un campo que
    cambia o una avería que se informa). Vea [Disparador](../../topics/maintenance-plan.md#event-trigger-type).
 2. Bajo los filtros, en la pestaña **Filtros de activo**, añada las condiciones que eligen los activos, por ejemplo **Grupo**
-   *igual a* el modelo de PDU. Dentro de un grupo, las condiciones deben cumplirse *todas* o *alguna de* ellas; **Agregar grupo**
+   *es igual a* el modelo de PDU. Dentro de un grupo, las condiciones deben cumplirse *todas* o *alguna de* ellas; **Agregar grupo**
    añade otro grupo. Los campos de búsqueda también pueden usar *Por debajo de*, por ejemplo todos los activos por debajo de una
    ubicación ([más](../../topics/maintenance-plan.md#conditions)).
 3. Seleccione **Guardar filtros**. El recuento muestra cuántos activos coinciden ahora; **Vista previa** los muestra.
@@ -84,10 +84,10 @@ Abra la pestaña **Acciones**. Un plan por calendario tiene **Frecuencias de acc
 1. Seleccione **Agregar frecuencia de la acción**.
 2. En **Cuándo**, indique la **Frecuencia de la acción**, por ejemplo *1 Meses*, y (para semanas y meses) los días en que cae, por
    ejemplo el 1 y el 15. *Personalizado* no tiene un calendario que se repite: usted añade cada fecha.
-3. En **Tiempos**, indique **Desplazamiento de programación (días)** y **Desplazamiento predeterminado de la acción (días)** si la
+3. En **Momento**, indique **Desplazamiento de programación (días)** y **Desplazamiento predeterminado de la acción (días)** si la
    primera acción o las órdenes de trabajo deben moverse, y **Ejecutar todas las acciones al activar el plan** si todas las órdenes
    de trabajo deben crearse de una vez ([Acciones](../../topics/maintenance-plan.md#actions)).
-4. En **Entonces**, elija el **Tipo de acción de activo predeterminado** (*Crear orden de trabajo*) y la
+4. En **Después**, elija el **Tipo de acción de activo predeterminado** (*Crear orden de trabajo*) y la
    **Plantilla de orden de trabajo**. Elija si la fecha de la acción es el inicio o el fin de la orden de trabajo
    (**Fecha de referencia de la orden de trabajo**) y si los retrasos mueven las acciones siguientes
    (**Reprogramación automática**).
@@ -183,7 +183,7 @@ Un plan activado sigue funcionando mientras usted prepara un cambio en una **ver
 2. Cambie lo que necesite: acciones y elementos, ramas, filtros, eventos y la configuración de inscripción. El tipo de disparador, el
    inicio del calendario, la duración y la ventana deslizante se quedan como están. **Nombre**, **Tipo de mantenimiento** y
    **Descripción** cambian directamente, sin borrador.
-3. Seleccione **Publicar borrador** y elija a quién llegan los cambios: *Solo inscripciones nuevas* o *Inscripciones nuevas y existentes*
+3. Seleccione **Publicar borrador** y elija a quién llegan los cambios: *Solo nuevas inscripciones* o *Inscripciones nuevas y existentes*
    (entonces solo cambian las líneas que no han empezado). O seleccione **Cancelar borrador** para descartar los cambios.
 
 **Versiones** muestra las versiones publicadas con lo que cambió en cada una; abra una para ver su configuración, de solo lectura
@@ -205,4 +205,4 @@ del calendario, copie el plan con **Guardar como** y configure la copia.
 | **Inscripción fallida** | Abra la inscripción y lea su mensaje, corrija la causa y seleccione **Volver a inscribir**. <!-- CHECK: where the page shows the reason of a failed enrollment (History tab or message on the enrollment). --> |
 | Una línea se queda *En cola* y no aparece ninguna orden de trabajo | A la línea aún no le ha llegado la fecha: su fecha, movida por el **Desplazamiento de la acción**, todavía no ha pasado. Revise el tipo de acción y la **Plantilla de orden de trabajo** de la acción. |
 | No se puede cambiar el plan | Hay un trabajo en marcha para él (activación, publicación, creación de órdenes de trabajo): inténtelo de nuevo cuando termine. Un plan activado se cambia con **Editar plan de mantenimiento activo**. |
-| Los cambios no llegan a los activos | El borrador aún no está publicado, o se publicó para *Solo inscripciones nuevas*. Publíquelo de nuevo con *Inscripciones nuevas y existentes*. |
+| Los cambios no llegan a los activos | El borrador aún no está publicado, o se publicó para *Solo nuevas inscripciones*. Publíquelo de nuevo con *Inscripciones nuevas y existentes*. |

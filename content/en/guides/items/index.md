@@ -119,7 +119,7 @@ makes up a quantity: **Hard Reserved Quantity**, **Inbound Transit Quantity**, *
 
 To see the movements of every item, open **Items → Item Movements**, for example the **In Progress Item Movements** view.
 
-Open a movement to see what it did:
+Each row shows what the movement did:
 
 - **Movement Type** – *Inbound*, *Outbound*, *Consumption*, *Block*, *Write-off* or *Put in stock*;
 - **Transaction** and its record – the purchase order, transfer order, quick move, work order, inventory check or asset it
@@ -127,7 +127,7 @@ Open a movement to see what it did:
 - **Requested Quantity**, **Completed Quantity** and **Transit Quantity**, **Location** and **Location To**;
 - **Movement Status** – *Created* → *Confirmed* → *Completed*, or *Canceled*.
 
-![An outbound movement of a quick move, confirmed and not yet completed](img/item-movement.png)
+![The In Progress Item Movements view: type, transaction, status and quantities](img/item-movement.png)
 
 What each status does to the quantities is in [Statuses](../../topics/ai_itemmovement.md#statuses). Movements are changed by
 their transaction, not by hand: to receive stock, ship it or cancel it, open the purchase order, transfer order, quick move or

@@ -68,7 +68,7 @@ Otherwise send the request as described in the [Approvals guide](../approvals/in
 **Send For Approval** to *Yes* and confirm. **Send For Approval** is available once the request has lines.
 
 - **Approved** – the request goes on to fulfilment. No more lines can be added.
-- **Rejected** – the request is canceled.
+- **Rejected** or **Timed Out** – the request is canceled.
 - **No Approvers Found** – fix the policy's approvers, then send it again.
 
 The **Approvers** tab shows who was asked and their answer. The result is copied to every line.
@@ -111,7 +111,7 @@ Each line links to its **Purchase Order** or **Transfer Order**. From here, the 
 |---|---|
 | **In Progress** | the request is open |
 | **Completed** | the assets of all lines have been received; the request becomes read-only |
-| **Canceled** | the approval was rejected; the request becomes read-only |
+| **Canceled** | the approval was rejected or timed out; the request becomes read-only |
 
 **Line Status** on each line shows where that line is:
 
@@ -133,8 +133,8 @@ Each line links to its **Purchase Order** or **Transfer Order**. From here, the 
 |---|---|
 | No **Approval** stage, or **Approval Policy** is empty | No active policy for *Asset Requesting* matches the location (and the lines' category). The request goes on without approval. If it should be approved, set up the policy as in the [Approvals guide](../approvals/index.md#policy). |
 | **No Approvers Found** | The policy found nobody to ask. Add or fix its approvers, then set **Send For Approval** again. |
-| **Rejected** and the request is **Canceled** | Read the approver's comment on the **Approvers** tab. Fix what was asked and create a new request. |
-| "You cannot add more items." | The request is already approved. Create a new request for the extra assets. |
+| **Rejected** or **Timed Out**, and the request is **Canceled** | Read the approver's comment on the **Approvers** tab. Fix what was asked and create a new request. |
+| "You cannot add more items." | The request has already been sent for approval or submitted. Create a new request for the extra assets. |
 | "An Asset Request Line doesn't have Fulfillment Method selected!" | Open every line and choose its **Fulfillment Method**, then submit again. |
 | **Fulfillment Method** can't be changed | You need the asset, supply chain or warehouse manager role, or the line's order already exists. |
 | The request stays **In Progress** | Some lines aren't received yet. Open their **Purchase Order** or **Transfer Order** and receive the assets there. |

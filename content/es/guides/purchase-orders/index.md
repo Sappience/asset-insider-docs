@@ -2,7 +2,7 @@
 title: Guía de órdenes de compra
 area: purchase-orders
 order: 10
-source-hash: 87ec70251c4a
+source-hash: 91802dcdee6b
 ---
 
 Esta guía muestra cómo comprar activos y artículos con una orden de compra: crea la orden, añade lo que compra, la envía para
@@ -16,7 +16,7 @@ sigue a partir de la confirmación del proveedor. Los detalles de referencia est
 - Las órdenes de compra están en el grupo **Suministro** del mapa del sitio: abra **Órdenes de compra**.
 - El proveedor debe existir como empresa, y la ubicación de destino como [ubicación](../../topics/ai_location.md).
 - Lo que compra debe existir como [grupo](../../topics/ai_group.md): un grupo de tipo *Activos* para activos que recibe uno a uno,
-  con número de serie; un grupo de tipo *Elementos* para inventario que recibe como cantidad. El precio unitario y los datos de
+  con número de serie; un grupo de tipo *Artículos* para inventario que recibe como cantidad. El precio unitario y los datos de
   garantía del grupo se copian en la orden.
 - Si las compras deben aprobarse, tiene que existir una [política de aprobación](../../topics/ai_approvalpolicy.md) para el
   proceso *Compras*. Vea la [Guía de aprobaciones](../approvals/index.md#policy).
@@ -82,7 +82,7 @@ Para enviar la orden, ponga **Enviar para aprobación** en *Sí* en la **Etapa D
 respuestas y los estados se explican en la [Guía de aprobaciones](../approvals/index.md#send). La pestaña **Aprobadores** de la
 orden muestra a quién se preguntó y qué respondió.
 
-Una orden rechazada o con tiempo agotado se cancela.
+Una orden rechazada se cancela, igual que una que los aprobadores secuenciales no responden a tiempo.
 
 ## Registrar la confirmación del proveedor {#confirm}
 
@@ -115,11 +115,10 @@ Los activos se reciben uno a uno, cada uno con su número de serie.
 
 ![La cuadrícula Líneas de una línea de orden de compra, lista para los números de serie](img/receive-lines.png)
 
-El activo se crea en la ubicación de destino, en el grupo y la categoría de la línea, con el proveedor, el número de serie, el
+El activo se crea al cabo de un momento en la ubicación de destino, en el grupo y la categoría de la línea, con el proveedor, el número de serie, el
 precio de compra y los datos de la factura. Su coste de adquisición se registra como una
 [transacción](../../topics/ai_cost.md#automatic), y su garantía se crea o se vincula. La línea recibida queda vinculada al nuevo
 **Activo** y ya no se puede cambiar.
-<!-- CHECK: the asset is created by a Power Automate flow (PO - PO Line Received Create Asset); say "after a moment" if it isn't immediate -->
 
 Un número de serie debe ser único: no se puede guardar si otro activo u otra línea de orden ya lo tiene. Vea
 [Números de serie](../../topics/ai_asset.md#serial-number).
@@ -131,7 +130,7 @@ Un número de serie debe ser único: no se puede guardar si otro activo u otra l
 3. Introduzca la **Cantidad a recibir** y seleccione **Confirmar**. Puede recibir por partes.
 
 La cantidad se suma al inventario del artículo en la ubicación de destino. Más en
-[Movimientos de elementos](../../topics/ai_itemmovement.md#receive).
+[Movimientos de artículos](../../topics/ai_itemmovement.md#receive).
 <!-- CHECK: no purchase order with item lines in dev-ai; walk through once and add a screenshot -->
 
 ## Seguir el estado {#status}
@@ -142,7 +141,7 @@ El encabezado muestra **Estado de la orden**, **Cantidad ordenada**, **Cantidad 
 |---|---|
 | **Abierto** | la orden está en curso: se está creando, aprobando, confirmando o recibiendo |
 | **Entregado** | se han recibido todos los activos y artículos; **Completamente recibida** es *Sí* y **Entregado el** muestra la fecha |
-| **Cancelada** | la aprobación se rechazó o se agotó el tiempo |
+| **Cancelada** | la aprobación se rechazó o nadie respondió a tiempo (aprobadores secuenciales) |
 
 Una orden entregada o cancelada pasa a ser de solo lectura. Si la orden procede de una solicitud de activo, las líneas de la
 solicitud se completan cuando se reciben los activos.
@@ -157,7 +156,7 @@ solicitud se completan cuando se reciben los activos.
 | *No puede agregar más elementos.* | La orden se ha enviado para aprobación o el proveedor la ha confirmado. Cree una nueva orden de compra para el resto. |
 | *No puede agregar líneas directamente.* | Las líneas de recepción las crea la confirmación del proveedor. Active **Confirmado por proveedor** en lugar de añadir líneas a mano. |
 | No hay **Etapa De Aprobación** aunque las compras necesitan aprobación | Ninguna política coincide con la ubicación de destino y las categorías. Revise la política como se indica en la [Guía de aprobaciones](../approvals/index.md#troubleshooting). |
-| **No se encontraron aprobadores** | **Enviar para aprobación** vuelve a *No*. Corrija los aprobadores de la política y envíe de nuevo. |
+| **No se encontraron aprobadores** | **Enviar para aprobación** vuelve a *No*. Corrija los aprobadores de la política y envíe de nuevo. Ya no se pueden añadir líneas a la orden. |
 | No hay líneas de recepción después de la confirmación del proveedor | Espere un momento y actualice el formulario: las líneas y los movimientos de elementos se crean en segundo plano. |
 | No se puede guardar una línea recibida | El número de serie ya lo usa otro activo u otra línea de orden. Compruebe el número de serie con el proveedor. |
 | La orden sigue **Abierto** después de la última entrega | Aún no se ha recibido una línea de activo o un movimiento de elementos. Compare **Cantidad ordenada** con **Cantidad recibida**. |

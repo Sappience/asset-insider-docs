@@ -2,7 +2,7 @@
 title: Guía de artículos
 area: items
 order: 10
-source-hash: 8df484369857
+source-hash: 02401bc7639c
 ---
 
 Esta guía muestra cómo tener en inventario piezas de repuesto, consumibles y herramientas: configura un artículo, ve cuánto hay en
@@ -12,7 +12,7 @@ activos: cada [artículo](../../topics/ai_item.md) es el inventario de un grupo 
 
 ## Antes de empezar {#before}
 
-- El artículo necesita un [grupo](../../topics/ai_group.md#groups) con **Tipo de grupo** *Elementos*. El grupo da al artículo su
+- El artículo necesita un [grupo](../../topics/ai_group.md#groups) con **Tipo de grupo** *Artículos*. El grupo da al artículo su
   nombre, el **Tipo de artículo** (*Repuestos*, *Consumibles* o *Herramientas*), la **Unidad de medida** y el
   **Precio unitario**.
 - El artículo necesita una [ubicación](../../topics/ai_location.md): el almacén, la sucursal o el puesto donde se guarda el
@@ -26,7 +26,7 @@ el artículo en la ubicación receptora si aún no existe. Para configurarlo a m
 almacén:
 
 1. Abra **Piezas de repuesto y consumibles → Todos los artículos** y seleccione **Nuevo**.
-2. En el panel de creación rápida, elija el **Grupo**: un grupo de tipo *Elementos*.
+2. En el panel de creación rápida, elija el **Grupo**: un grupo de tipo *Artículos*.
 3. Elija la **Ubicación**.
 4. Seleccione **Guardar y cerrar**.
 
@@ -81,7 +81,7 @@ los movimientos de artículo por usted:
 | entregar inventario a una persona de otra ubicación en un solo paso | una transferencia rápida – [Entregar activos e inventario](../quick-actions/index.md#quick-move) | *Saliente* aquí, *Entrante* allí |
 | usar piezas en una orden de trabajo | los artículos de la orden de trabajo – vea [Consumo](../../topics/ai_itemmovement.md#consumption) | *Consumo* |
 | usar piezas directamente en un activo | **Consumir** en el activo – vea [Usar artículos en un activo](#consume) | *Consumo* |
-| corregir el inventario después de contarlo | una verificación de inventario – vea [Corregir el inventario](#count) | *Bloquear*, luego *Cancelación / Castigo contable* o *Poner en inventario* |
+| corregir el inventario después de contarlo | una verificación de inventario – vea [Corregir el inventario](#count) | *Bloqueo*, luego *Baja contable* o *Ingreso en inventario* |
 
 El inventario que sale deja la **Cantidad disponible** en cuanto se confirma su movimiento, así que no se puede prometer dos
 veces. El inventario que entra cuenta como **Cantidad en tránsito entrante** hasta que se recibe.
@@ -111,11 +111,11 @@ su pestaña **Costes**. La lista muestra todo lo consumido en el activo.
 Cuando la estantería y el artículo no coinciden, cuente el inventario con una
 [verificación de inventario](../inventory-checks/index.md) con **Conteo de artículos** activado:
 
-- cuando empieza la verificación, un movimiento *Bloquear* congela el inventario disponible de cada artículo, que aparece como
+- cuando empieza la verificación, un movimiento *Bloqueo* congela el inventario disponible de cada artículo, que aparece como
   **Cantidad bloqueada**;
 - introduce las cantidades contadas – vea [Contar los artículos](../inventory-checks/index.md#items);
-- cuando se completa la verificación, el inventario se libera y la diferencia se registra como *Cancelación / Castigo contable*
-  (se contó menos) o *Poner en inventario* (se contó más) – vea
+- cuando se completa la verificación, el inventario se libera y la diferencia se registra como *Baja contable*
+  (se contó menos) o *Ingreso en inventario* (se contó más) – vea
   [Qué cambia al completarla](../inventory-checks/index.md#results).
 
 <!-- CHECK: the item movement quick create also has an Adjustments mode (Write-off / Put in stock, Sdk.quickCreateFormOnLoad),
@@ -131,16 +131,16 @@ de qué se compone una cantidad: **Cantidad reservada firme**, **Cantidad en tr�
 Para ver los movimientos de todos los artículos, abra **Piezas de repuesto y consumibles → Movimientos de artículos**, por ejemplo
 la vista **Movimientos de artículos en progreso**.
 
-Abra un movimiento para ver qué hizo:
+Cada fila muestra qué hizo el movimiento:
 
-- **Tipo de movimiento**: *Entrante*, *Saliente*, *Consumo*, *Bloquear*, *Cancelación / Castigo contable* o
-  *Poner en inventario*;
+- **Tipo de movimiento**: *Entrante*, *Saliente*, *Consumo*, *Bloqueo*, *Baja contable* o
+  *Ingreso en inventario*;
 - **Transacción** y su registro: la orden de compra, la orden de transferencia, la transferencia rápida, la orden de trabajo, la
   verificación de inventario o el activo al que pertenece;
 - **Cantidad solicitada**, **Cantidad completada** y **Cantidad en tránsito**, **Ubicación** y **Ubicación a**;
 - **Estado del movimiento**: *Creado* → *Confirmado* → *Completado*, o *Cancelada*.
 
-![Un movimiento saliente de una transferencia rápida, confirmado y aún no completado](img/item-movement.png)
+![La vista Movimientos de artículos en progreso: tipo, transacción, estado y cantidades](img/item-movement.png)
 
 Lo que cada estado hace con las cantidades está en [Estados](../../topics/ai_itemmovement.md#statuses). Los movimientos los cambia
 su transacción, no se cambian a mano: para recibir inventario, enviarlo o cancelarlo, abra la orden de compra, la orden de

@@ -2,7 +2,7 @@
 title: Guía de presupuestos
 area: budgets
 order: 10
-source-hash: 054fd0e38749
+source-hash: f1fbbf1291bd
 ---
 
 Esta guía muestra cómo planificar el gasto de un año en activos y seguirlo: crea un [presupuesto](../../topics/ai_budget.md),
@@ -47,7 +47,8 @@ presupuestario. Muestra sus totales.
    - **Unidad de negocio** y **Categoría de activo**;
    - **Método presupuestario**: *De arriba hacia abajo* cuando le asignan un importe desde arriba, *De abajo hacia arriba*
      cuando el total de la unidad es simplemente la suma de sus líneas;
-   - para *De arriba hacia abajo*, el **Importe presupuestado asignado (coste)** y/o **(ingresos)** que le han dado.
+   - para *De arriba hacia abajo*, los dos importes que le han dado: **Importe presupuestado asignado (coste)** e **(ingresos)**;
+     introduzca 0 en el que no tenga.
 3. Seleccione **Guardar y cerrar**. La unidad recibe el nombre del mes y de la categoría, por ejemplo *July 2026 - Printing*.
 
 ![Un mes presupuestario con sus unidades presupuestarias](img/budget-month.png)
@@ -77,13 +78,15 @@ Añada una línea por cada compra, enajenación o importe planificado.
 
 ![Una nueva línea presupuestaria: una línea de cantidad para un grupo de activos](img/new-budget-line.png)
 
-Una línea de cantidad planifica un activo: añada una línea por activo. <!-- CHECK: Quantity and Replicate until EOY are hidden on the New Budget Line form (the script shows Replicate until EOY only for additional budgeting and asset lines, Quantity never), so a line can't be multiplied from the form – confirm the intended behaviour before the guide mentions them -->
+Una línea de cantidad planifica un activo. Para planificar varios iguales, una línea de *Crecimiento* tiene **Cantidad** (de 1 a 10) una
+vez elegido el grupo de activos: la aplicación añade las demás líneas. **Replicar hasta fin de año** copia la línea en todos los meses
+siguientes del presupuesto.
 
 Para planificar más para una línea de *Crecimiento* o *Reemplazo* (por ejemplo, su mantenimiento anual), abra la línea mientras su
 **Estado de línea** sea *Creado* y añada líneas en **Presupuestación adicional**. Son líneas de valor para el activo, en el mes que
 elija; con **Replicar hasta fin de año** se copian en todos los meses siguientes del año. Cuando se entrega el activo, reciben el
 activo nuevo. Para copiar una línea en el mismo mes, selecciónela en las **Líneas presupuestarias** de la unidad y seleccione
-**Replicar**. <!-- CHECK: Replicate is a modern command on ai_budgetline (appaction location 2) – confirm it shows on the unit's Budget Lines sub-grid -->
+**Replicar**. La copia no tiene activo, ni activo que se enajena, ni escenario de enajenación.
 
 
 ## Revisar el plan {#plan}
@@ -152,6 +155,6 @@ Un coste que no encuentra línea se queda sin **Línea presupuestaria**: no est�
 | **Centro de costes** o **Tipo de transacción** no ofrece nada | Los centros de costes no están vinculados a la unidad de negocio, o los tipos de costo al centro de costes. Revise la [configuración de costes](../../topics/ai_cost.md#setup). |
 | No se ofrece una línea presupuestaria en una línea de solicitud | Solo se ofrecen líneas del presupuesto y del tipo de capital de la solicitud con **Estado de línea** *Creado* y un grupo de activos. Una línea que ya está en una solicitud no se vuelve a ofrecer. |
 | **Solicitud** o **Enajenación** no está en la barra de comandos | Seleccione primero al menos una línea. |
-| *Las líneas presupuestarias seleccionadas ya están completadas.* | Ninguna de las líneas seleccionadas se puede solicitar o enajenar ya. Seleccione otras líneas. |
+| *Las líneas presupuestarias seleccionadas ya están completadas.* | Ninguna de las líneas seleccionadas se puede solicitar o enajenar ya. Seleccione otras líneas. Revise antes **Estado de línea**: una línea que ya está en una solicitud no se descarta por sí sola. |
 | Un coste no tiene **Línea presupuestaria** | Ninguna línea de valor coincide con su unidad de negocio, centro de costes, tipo de costo y mes. Añada una línea de valor para él o déjelo como gasto no presupuestado. |
 | **Importe total real** todavía no muestra un coste nuevo | Los totales se actualizan en segundo plano. Seleccione el icono de actualizar junto al total. |

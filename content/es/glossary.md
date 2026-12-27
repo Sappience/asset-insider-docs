@@ -72,7 +72,7 @@ Una función o integración opcional que activa un administrador. Consulte [Mód
 ## Movimiento de artículo {#item-movement}
 
 Existencias que entran o salen de un artículo en una ubicación, creadas sobre todo por órdenes y transferencias rápidas. Consulte
-[Movimientos de elementos](topics/ai_itemmovement.md).
+[Movimientos de artículos](topics/ai_itemmovement.md).
 
 ## Orden de compra {#purchase-order}
 

@@ -43,7 +43,8 @@ You don't create these yourself. They appear when the process reaches the step b
 | When | Subject | Cash Flow Type | Cost Origin |
 |---|---|---|---|
 | a purchased asset is received | Acquisition | *Cost* | *Purchase Order* |
-| items are consumed on an asset | the item and its quantity | *Cost* | *Consumption* |
+| items are consumed directly on an asset | the item and its quantity | *Cost* | *Consumption* |
+| items are consumed on a work order | the item and its quantity | *Cost* | *Work Order* |
 | a work order is completed | the hours worked per assignee, and a **Cost Adjustment** for any difference to the confirmed total | *Cost* | *Work Order* |
 | a lease or rent contract is signed, and every payment period | the down payment, then each instalment | *Cost* or *Revenue* | *Contract* |
 | an asset is sold in a disposal | Sold | *Revenue* | *Disposal* |
@@ -84,7 +85,8 @@ The asset's business unit is set on the transaction, and the budget line is foun
 
 ![A transaction added by hand](img/transaction-manual.png)
 
-<!-- CHECK: a transaction added by hand gets no Cost Origin (no mapping or script sets it), so the cost setup never fills in P&L Center and Transaction Type there, and the order's quick create doesn't limit Asset to the order's assets. Confirm in the app; if the order tab does set it, say "filled in from the cost setup" in step 3. -->
+On a transaction added from an order, **P&L Center** and **Transaction Type** are filled in from the [cost setup](#cost-setup). On one
+added from the asset's **Costs** tab, choose them yourself.
 
 ## Set up the cost setup {#cost-setup}
 

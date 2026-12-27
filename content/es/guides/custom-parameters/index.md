@@ -2,7 +2,7 @@
 title: Guía de parámetros personalizados
 area: custom-parameters
 order: 10
-source-hash: 1d5ca5ea0eb4
+source-hash: f3e14a1aa0bf
 ---
 
 Esta guía muestra cómo registrar su propia información en activos, empresas, ubicaciones y personas: crea un parámetro, se lo da
@@ -63,9 +63,9 @@ parámetro. Se puede añadir una tabla a **Aplicable a** más adelante, pero no 
 Los parámetros de los activos suelen venir del grupo o la categoría del activo. Un vínculo de un parámetro con un grupo o una
 categoría es una asociación: empieza como borrador, y nada llega a los activos hasta que la activa.
 
-1. En el parámetro, abra la pestaña **Asociaciones**. **Activos** muestra **Categorías asociadas**, **Grupos asociados** y
+1. En el parámetro, abra la pestaña **Activos**. Muestra **Categorías asociadas**, **Grupos asociados** y
    **Activos asociados**.
-2. Seleccione **Asociar grupos** (o **Asociar categorías**).
+2. Seleccione **Asociar** en **Grupos asociados** (o en **Categorías asociadas**).
 3. En el panel, establezca:
    - **Aplicar a los activos actuales**: da el parámetro a los activos que ya están en el grupo;
    - **Aplicar a los nuevos activos**: lo da a los activos que se añadan al grupo más adelante o que se muevan a él;
@@ -76,16 +76,17 @@ categoría es una asociación: empieza como borrador, y nada llega a los activos
 
    ![El panel Asociar grupos: la configuración de la asociación y los grupos que se pueden elegir](img/associate-groups.png)
 
-5. Seleccione **Activar borradores** y confirme con **Activar**. La activación se ejecuta en segundo plano; la pestaña muestra
-   lo que se está ejecutando y se actualiza cuando termina. Las filas pasan a *Activo* y los activos del grupo aparecen en
-   **Activos asociados**.
+5. Seleccione **Activar asociaciones** en la cinta del parámetro y confirme con **Activar**. La activación se ejecuta en segundo
+   plano; la pestaña muestra lo que se está ejecutando y se actualiza cuando termina. Las filas pasan a *Activo* y los activos del
+   grupo aparecen en **Activos asociados**.
 
-![La pestaña Asociaciones: las categorías, los grupos y los activos asociados](img/associations.png)
+![La pestaña Activos: las categorías, los grupos y los activos asociados](img/associations.png)
 
 Una fila en borrador se puede cambiar con **Editar** o quitar con **Eliminar**. Una fila activa solo se puede cambiar:
-**Aplicar a los activos actuales** y **Asociar subcategorías** se quedan como estaban.
+**Aplicar a los activos actuales** y **Asociar subcategorías** se quedan como estaban. Seleccione varias filas para editarlas
+juntas.
 
-Para dar el parámetro a activos sueltos, seleccione **Asociar** en **Activos asociados** y elíjalos.
+Para dar el parámetro a activos sueltos, seleccione **Asociar** en **Activos asociados** y elíjalos, hasta 300 a la vez.
 
 Un grupo prevalece sobre una categoría para el mismo parámetro. Los valores que los activos ya tienen nunca se sobrescriben.
 Más en [Vincular parámetros a grupos y categorías](../../topics/ai_parameter.md#groups-categories).
@@ -94,18 +95,21 @@ Más en [Vincular parámetros a grupos y categorías](../../topics/ai_parameter.
 
 Puede hacer lo mismo desde el otro lado: abra el grupo o la categoría y su pestaña **Parámetros**.
 
-1. Seleccione **Añadir parámetros**, establezca la configuración de la asociación, elija los parámetros y seleccione
-   **Guardar borrador**.
-2. Seleccione las filas en borrador y seleccione **Activar borradores**.
+1. Seleccione **Añadir parámetros**, elija el parámetro, establezca la configuración de la asociación y guarde. Repítalo para cada
+   parámetro.
+2. Abra el parámetro y seleccione **Activar asociaciones** en su cinta.
 
 ![La pestaña Parámetros de un grupo](img/group-parameters.png)
 
-Activar un parámetro aquí activa todas sus asociaciones en borrador, también las de otros grupos y categorías.
+Activar un parámetro activa todas sus asociaciones en borrador, también las de otros grupos y categorías.
+
+**Editar** con varias filas seleccionadas guarda en todas ellas todos los ajustes del panel, así que compruebe cada uno antes de
+guardar.
 
 ## Dar el parámetro a empresas, ubicaciones y personas {#records}
 
-En la pestaña **Asociaciones** del parámetro, **Empresas**, **Ubicaciones** y **Personas** listan los registros que tienen el
-parámetro, con su **Valor actual**.
+Las pestañas **Empresas**, **Ubicaciones** y **Personas** del parámetro listan los registros que tienen el parámetro, con su
+**Valor actual**.
 
 - **Asociar**: elija los registros y seleccione **Asociar**. Las selecciones grandes se ejecutan en segundo plano.
 - **Asociar todo**: da el parámetro a todos los registros activos de esa tabla, en segundo plano.
@@ -125,17 +129,17 @@ parámetro, con su **Valor actual**.
 - Use **⋯** para desactivar un valor que ya no necesita. El menú de vistas muestra los valores **Activos** o **Inactivos**; el
   cuadro de búsqueda los filtra por nombre.
 - Mientras un parámetro obligatorio no tenga valor, el formulario del registro muestra una advertencia con el nombre del
-  parámetro.
+  parámetro, y los cambios del registro no se pueden guardar.
 
 ## Registrar lecturas {#readings}
 
 Un parámetro dinámico no se escribe: recibe lecturas.
 
 1. En la pestaña **Parámetros**, seleccione **+** (**Agregar lectura**) junto al parámetro.
-2. En **Agregar lectura**, introduzca el **Valor** y, cuando no se tomó hoy, la **Fecha**.
-3. Seleccione **Agregar**.
+2. En el panel que se abre, introduzca el **Valor** y, cuando no se acaba de tomar, la **Fecha**.
+3. Seleccione **Guardar y cerrar**.
 
-![El cuadro de diálogo Agregar lectura](img/add-reading.png)
+![El panel para agregar una lectura: fecha y valor](img/add-reading.png)
 
 El campo muestra la última lectura. Seleccione **Mostrar detalles** para ver el gráfico de tendencia frente al **Objetivo**, la
 **Suma**, el **Promedio**, el **Mínimo** y el **Máximo**, y las **Lecturas recientes**.
@@ -149,7 +153,7 @@ Los totales se recalculan según una programación, así que una lectura nueva p
 
 | Ve | Qué hacer |
 |---|---|
-| Los activos de un grupo no tienen el parámetro | La asociación sigue en *Borrador*. Seleccione **Activar borradores** en la pestaña **Asociaciones** del parámetro o en la pestaña **Parámetros** del grupo. |
+| Los activos de un grupo no tienen el parámetro | La asociación sigue en *Borrador*. Abra el parámetro y seleccione **Activar asociaciones**. |
 | Un activo nuevo no recibe el parámetro | Compruebe que la asociación del grupo o la categoría tiene **Aplicar a los nuevos activos** en *Sí* y está *Activo*. |
 | **Hay un proceso de asociación en segundo plano para este parámetro** | Espere a que termine (la pestaña se actualiza sola) e inténtelo de nuevo. |
 | **Ya existe un parámetro con este nombre** | Elija otro nombre o use el parámetro existente. |

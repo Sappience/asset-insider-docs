@@ -73,6 +73,13 @@ for (const t of trees().filter((t) => all || !t.frozen)) {
         seen.add(s.id);
         if (s.level === 2 && !s.explicitId && kind === 'topic') warn(f, s.line + off, `section "${s.text}" has no fixed id {#…}`);
       }
+      // topics: the fixed structure (FORMAT.md § Topic structure), English is the master; translations follow by their ids
+      if (kind === 'topic' && lang === CONFIG.master && meta.status !== 'sample') {
+        const want = meta.shape === 'setup' ? ['What it is for', 'What it affects', 'In detail', 'Guides'] : ['What it is for', 'When to use it', 'How it works', 'What it changes', 'Who does what', 'In detail', 'Guides'];
+        const have = secs.filter((s) => s.level === 2).map((s) => (/^In detail(:|$)/.test(s.text) ? 'In detail' : s.text)).filter((x, i, a) => x !== a[i - 1]);
+        if (have.join('|') !== want.join('|')) err(f, 0, `topic structure: expected ${want.join(' · ')} – found ${have.join(' · ')}`);
+        if (/^\d+\. /m.test(body)) err(f, 0, 'numbered steps in a topic – they belong in the guide (link to its chapter)');
+      }
       if (/^# /m.test(body)) warn(f, 0, 'a level-1 heading in the body – the title comes from front matter');
 
       // links and images

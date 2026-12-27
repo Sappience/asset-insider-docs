@@ -122,29 +122,28 @@ The tabs of a transaction show its lines and what happened to it – for example
 
 ## Get help {#help}
 
-**The Help button.** Every list and form has a **Help** button in the command bar. It opens the **Help** pane on the right, at
-the topic of the screen you are on – for example *Assets* on an asset. In the pane you can:
-<!-- CHECK: the Help button's label in the command bar, and that it shows in dev-ai (its enable rule needs the ribbon metadata regeneration) -->
+**The Help button.** Every list and form has a **Help** button in the command bar. It opens the **Help** panel on the right, at
+the topic of the screen you are on – for example *Assets* on an asset. The topic says what the screen is for, when to use it and
+how it works; for the steps, open the guide.
 
+- The **buttons under the search box** open the guides and videos about this screen. Blue buttons come from Asset Insider, white
+  ones from your organisation.
+- **Search help** searches all topics and guides.
+- **←** goes back to the topic you came from, and the house icon opens the **Help Center**.
+- The headset icon – **Open a ticket in the Customer Portal** – is for a question the help doesn't answer.
 
-- search all help in **Search help**;
-- go to **All help**, the start page of the help;
-- **Open on the docs site** – the same topic in a new browser tab;
-- under **A question?**, **Open a ticket in the Customer Portal**.
+The panel stays open while you work; close it with **✕**. Pages such as **Maintenance Plans**, **Map** and **Timeline** have
+their own **Help** button with the same panel.
 
-The pane stays open while you work; close it with **✕**. Pages such as **Maintenance Plans**, **Map** and **Timeline** have
-their own **Help** button with the same pane.
+![The Help panel next to an asset form](img/help-pane.png)
 
-![The Help pane next to an asset form](img/help-pane.png)
+**The Help Center.** Switch the area to **Help and Support** and open **Help Center**. Search the help, begin with **Start here**,
+or pick a topic or guide under **Help by area**. **What's new** lists the changes in your release, and **About** shows your
+version and licence.
 
-**The Help Center.** Switch the area to **Help and Support** and open **Help Center**. Search the help, or pick an area under
-**Help by area** to see its topics and **Guides**. The Help Center also shows **What's new** in your release.
-
-![The Help Center: search, help by area and guides](img/help-center.png)
+![The Help Center: search, where to start and help by area](img/help-center.png)
 
 After an upgrade, a notice at the top of the app offers **What's new in** the new release once; select **Open** to read it.
-
-Your organisation can add its own links and texts to the help; they show under **Your organisation**.
 
 ## Personal settings {#settings}
 
@@ -191,7 +190,7 @@ Each guide walks through one process from start to end:
 | Asset Insider isn't in your list of apps | You have no security role for it yet. Ask your administrator. |
 | A page or button you expect is missing | Your security role doesn't include it. Ask your administrator. |
 | The **Help** button is missing on a list or form | It may be under **⋮** (More commands) at the end of the command bar when the window is narrow. |
-| The **Help** pane says **No help for this screen yet** | Use **Search help** or **All help**, or ask in the Customer Portal. |
+| The **Help** panel says **No help for this screen yet** | Use **Search help** or open the **Help Center**, or ask in the Customer Portal. |
 | The app is still in the old language after a change | Reload the page (F5). If parts stay in English, that text isn't translated yet. |
 | The form doesn't save | Fill in the fields marked with a red asterisk; the message at the top of the form names them. |
 | A record you just created isn't in the list | Check the view: it may show only active records or your own. Pick a wider view, for example **All Assets**, or select **Refresh**. |

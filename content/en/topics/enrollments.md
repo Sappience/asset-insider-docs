@@ -5,7 +5,37 @@ area: maintenance-plans
 order: 40
 ---
 
-## This page {#page}
+The PPM Schedule shows the planned maintenance of an asset or a location: its plans, dates, results and costs. Open it from the
+**PPM** tab of the asset or location, or for all of them together from **Maintenance → PPM Schedule (Preview)**.
+
+## What it is for {#purpose}
+
+A [maintenance plan](maintenance-plan.md) covers many assets at once. The question on site is usually about one of them: when is
+this generator serviced next, was the last service done, what does its maintenance cost? The PPM Schedule turns the plans around
+and answers from the side of the asset or location.
+
+It also shows what is going wrong. Overdue work, a falling compliance and an asset that is in no plan are visible here before they
+turn into a failure. Without it you would have to look the asset up in every plan.
+
+## When to use it {#use-cases}
+
+- **Before a visit** – a technician goes to a building. The [Calendar](#calendar) of the location's assets shows what else is due
+  that week, so the work can be done in one visit.
+- **A backlog review** – you open [Overdue](#overdue) to see which work has not started or not finished in time, and what to do
+  first.
+- **An asset nobody maintains** – a new cooling unit has no active plan. You see it at a glance and
+  [enroll it](#new-enrollment) by hand.
+- **Moving work** – a server room is closed next week. You drag the affected actions to another day on the
+  [Timeline](#timeline).
+- **Repair or replace** – the [costs](#cost-kinds) of the last months and the ones expected next help you decide about an old UPS.
+
+To change what a plan does, for all its assets, open the [maintenance plan](maintenance-plan.md). For one list of planned actions
+across all plans, use [Enrollments](ai_enrollmentline.md). For everything that happened to an asset, not only planned maintenance,
+use the [Asset Timeline](asset-timeline.md).
+
+How to do it, step by step: [Maintenance plans guide – enrollments](../guides/maintenance-plans/index.md#enrollments).
+
+## How it works {#page}
 
 ### What the page shows {#about}
 
@@ -35,7 +65,30 @@ The record's key figures at a glance, in four groups: Plans, Schedule, Performan
 - Point at the ⓘ icon for a short explanation; click it to open the full one here.
 - Click a figure to open the tab with the matching enrollments, lines or costs.
 
-## Plans {#enrollments-section}
+## What it changes {#effects}
+
+Looking at the page changes nothing: the figures are worked out from the enrollments, their lines and their work orders. These
+actions do change the schedule:
+
+| Action | What it does |
+|---|---|
+| [New enrollment](#new-enrollment) | puts the asset or location in a plan; its lines are planned |
+| [Un-enroll](#unenroll) | ends the enrollment; its open lines are canceled, done work stays |
+| [Re-enroll](#reenroll) | starts a new enrollment in the same plan |
+| [Remove from list](#excluded) | takes the asset or location off a plan's exclusion list, so that the plan may enroll it again |
+| Moving a line on the [Timeline](#timeline) or in the [Calendar](#calendar) | gives that one action another date, after you save |
+
+They concern only this asset or location. The plan itself and the others in it stay as they are.
+
+## Who does what {#roles}
+
+| Who | Does |
+|---|---|
+| **AI - Maintenance Manager**, **AI - Master Data Manager**, **AI - Asset Insider Manager** | enroll, un-enroll and re-enroll; move, edit and cancel planned actions |
+| **AI - Asset Manager**, **AI - Maintenance Agent**, **AI - Read-only** | see the schedule, the figures and the costs |
+| Asset Insider | plans the lines, creates the work orders, updates the figures |
+
+## In detail: Plans {#enrollments-section}
 
 ### The enrollments grid {#enrollments}
 
@@ -80,7 +133,7 @@ How it is counted: the exclusion entries (Plan exclusions) that point to this as
 
 Remove from list takes the record off the selected lists; you need the right to delete exclusion entries, and the change is checked again on the server. Shown in orange when there is at least one.
 
-## Actions {#actions-section}
+## In detail: Actions {#actions-section}
 
 ### The actions {#actions}
 
@@ -92,7 +145,7 @@ Every line of the record's enrollments: the planned action, its date, its status
 
 Double-click a line to open it in the side panel. Export to Excel saves the lines shown, with the search, filters and sort.
 
-## Timeline {#timeline-section}
+## In detail: Timeline {#timeline-section}
 
 ### The timeline {#timeline}
 
@@ -103,7 +156,7 @@ The lines on a time axis, one row per plan: done, open and overdue work at a gla
 - Point at a dot for its date, status and note; click it for its card. A dot with a small mark at its top right has a note.
 - Drag a dot to another day to move the line, when it can still move (the tip says why not); the moves wait in the save bar until you save or discard them.
 
-## Calendar {#calendar-section}
+## In detail: Calendar {#calendar-section}
 
 ### The calendar {#calendar}
 
@@ -114,7 +167,7 @@ The lines by day, in a year, month or week view, up to 24 months back and ahead.
 - Click a day to see its lines, with their notes. A line with a note ends with a note icon.
 - Drag a line to another day to move it; the moves wait in the save bar until you save or discard them.
 
-## Schedule and performance KPIs {#kpi}
+## In detail: schedule and performance KPIs {#kpi}
 
 ### Active plans {#active-plans}
 
@@ -174,7 +227,7 @@ Planned work = planned ÷ all × 100 %. A higher share usually means fewer break
 
 This share counts work orders; the Costs tab's Preventive share weighs them by cost.
 
-## Costs {#costs}
+## In detail: Costs {#costs}
 
 ### Actual, expected and estimate {#cost-kinds}
 
@@ -264,7 +317,7 @@ Every work order and estimated line with its cost:
 
 The grid's ribbon: Export to Excel (the rows shown, with the filters and sort), the filter chips with Reset, Edit columns and Edit filters. Its filters apply to this grid only. The plan and outcome links open their records; a double-click opens nothing.
 
-## All enrollments (from the menu) {#sitemap-section}
+## In detail: all enrollments (from the menu) {#sitemap-section}
 
 ### The PPM workbench {#sitemap}
 
@@ -276,7 +329,7 @@ From the menu the page is the PPM workbench – the planned maintenance of an ar
 - Actions: the lines, grouped by due week while sorted by date. A location plan's line shows once, at its location, with its assets' count.
 - Timeline: a row per plan or per location, a dot per day with its count. Calendar: the lines per day, or Workload – open lines per location and week; a click opens them in Actions. Both follow the Actions tab's filters, not its date.
 - Costs: 12 months back and 12 ahead – by cost type or preventive / corrective, monthly or quarterly, and the cost by business unit, location or plan (a bar's click narrows the scope).
-- Exceptions: what needs a fix in the scope, one group at a time with its count and how to fix it – work orders past due, failed enrollments, assets in no plan, templates without a cost, scheduled enrollments with no future line, un-enrolled but still eligible, event plans with a filter not set up, plans whose events or schedule disagree with their type, critical assets with no preventive plan, overdue work on critical assets, repeat failures (3 or more corrective work orders in 12 months), backlog aging (open work more than 4 weeks late), work orders closed without actuals (90 days), plans that enroll nothing, assets missing planning data inactive assets with open lines and plans costing more than their template estimate (actual 12 months more than 25 % above the next 12 months' estimate).
+- Exceptions: what needs a fix in the scope, one group at a time with its count and how to fix it – work orders past due, failed enrollments, assets in no plan, templates without a cost, scheduled enrollments with no future line, un-enrolled but still eligible, event plans with a filter not set up, plans whose events or schedule disagree with their type, critical assets with no preventive plan, overdue work on critical assets, repeat failures (3 or more corrective work orders in 12 months), backlog aging (open work more than 4 weeks late), work orders closed without actuals (90 days), plans that enroll nothing, assets missing planning data, inactive assets with open lines and plans costing more than their template estimate (actual 12 months more than 25 % above the next 12 months' estimate).
 
 ### Enrolled {#enrolled}
 

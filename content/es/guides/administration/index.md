@@ -2,7 +2,7 @@
 title: Guía de administración
 area: administration
 order: 10
-source-hash: fe8055e2ae29
+source-hash: 30bf242de6ca
 ---
 
 Esta guía es para el administrador que configura Asset Insider para la organización: dónde están los ajustes, cómo activar y
@@ -33,14 +33,11 @@ desactivar funciones opcionales con [módulos](../../topics/ai_module.md) y cóm
 | **Usuarios**, **Unidades de negocio**, **Equipos** | los [usuarios y el acceso](../../topics/systemuser.md) |
 | **Módulos** | las funciones opcionales de Asset Insider, más abajo |
 
-<!-- CHECK: the Settings area has ShowGroups = false in the site map; confirm whether the group names (General, Parameters …
-Application Settings) show in the left menu, and the exact subarea titles of Users / Business Units / Teams. -->
-
 ## Activar un módulo {#modules}
 
 Un módulo activa una función o una integración opcional. Hay un módulo por cada **Tipo de módulo**.
 
-1. En el área **Configuración**, abra **Módulos**. La lista muestra los módulos activos.
+1. En el área **Configuración**, abra **Módulos** en **Configuraciones de la aplicación**. La lista muestra los módulos activos.
 
    ![La lista Módulos en el área Configuración](img/modules.png)
 
@@ -108,7 +105,7 @@ ven el resultado en el panel de Ayuda y en el **Centro de ayuda**.
 
 1. En la pestaña **Vínculos**, seleccione **Nuevo**.
 2. En **Nuevo vínculo de ayuda**, elija la **Clase**:
-   - *Enlace* – un vínculo adicional, por ejemplo un procedimiento propio o un vídeo de formación; **Tipo de vínculo** define su
+   - *Enlace* – un vínculo adicional, por ejemplo un procedimiento propio o un vídeo de formación; **Tipo de enlace** define su
      icono;
    - *Nota de tema* – su texto encima del tema de Asset Insider;
    - *Sustitución de tema* – su texto en lugar del tema de Asset Insider;

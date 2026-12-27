@@ -2,7 +2,7 @@
 title: Guía de solicitudes de servicio
 area: service-requests
 order: 10
-source-hash: 2173d4a42e8e
+source-hash: 0499aac0cb12
 ---
 
 Esta guía sigue una solicitud de servicio de principio a fin: informa de un problema en un activo, envía la solicitud, el equipo
@@ -109,10 +109,8 @@ Una solicitud no se cierra a mano. Sigue a su orden de trabajo:
 - cuando la orden de trabajo se [completa](../../topics/ai_workorder.md#complete), la solicitud pasa a *Completado* y se rellena
   **Completado el**;
 - cuando la orden de trabajo se [cancela](../../topics/ai_workorder.md#cancel), la solicitud pasa a *Cancelada* con el
-  **Motivo de cancelación** de la orden de trabajo.
-
-<!-- CHECK: a work order marked as Missed also cancels its request (AISR-00001022 in dev-ai) – confirm this is the intended
-behaviour and that the guide may say so. -->
+  **Motivo de cancelación** de la orden de trabajo;
+- cuando la orden de trabajo se marca como [no realizada](../../topics/ai_workorder.md#cancel), la solicitud sigue *En progreso*.
 
 ![Una solicitud de servicio completada](img/completed-request.png)
 

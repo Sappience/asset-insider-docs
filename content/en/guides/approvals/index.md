@@ -38,8 +38,8 @@ approvers, send a transaction for approval and follow its answer. Approvals are 
    *Approve/Reject - First to respond*. It decides how the parallel approvers answer.
 4. Select **Save**. Process, type, apply, location and category can't be changed afterwards.
 
-When a transaction gets its location, the most specific policy is used: a local policy for the category, then a local policy,
-then a global policy for the category, then a global policy. More in [Approval policies](../../topics/ai_approvalpolicy.md#matching).
+The most specific policy is used: a local policy for the category, then a local policy, then a global policy for the category,
+then a global policy. The category counts once the lines are known, and only when all lines are in one category. More in [Approval policies](../../topics/ai_approvalpolicy.md#matching).
 
 ## Add the approvers {#approvers}
 
@@ -60,7 +60,7 @@ The saved policy shows **Approval Users**: the approvers, with a **Status** chip
 
 ![The New approval user panel: a role as a sequential approver](img/new-approval-user.png)
 
-Parallel approvers are asked first, then the sequential approvers one by one. The person who sends the request doesn't approve
+Parallel approvers are asked first, then the sequential approvers one by one. A person who created the transaction and sends it for approval doesn't approve
 it themselves.
 
 A saved approver can't be changed, except its **Approval Sequence**. To replace one, select it, deactivate it and add a new one.
@@ -99,7 +99,7 @@ Approvers get the request in Power Automate Approvals – in Teams, Outlook or t
 details, and select **Approve** or **Reject**, with a comment when needed. The answer reaches the transaction by itself.
 
 To hand an open request to someone else – for example during a holiday – open the approver from the **Approvers** tab and fill in
-**Reassign To**.
+**Reassign To**. Only an **AI - Asset Insider Manager** can do that.
 
 ![An approver with Reassign To](img/approver.png)
 

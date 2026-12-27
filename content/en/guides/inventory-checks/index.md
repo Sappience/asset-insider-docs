@@ -33,8 +33,8 @@ assets and items, count them, record parameter values on the way, and complete t
 
 5. Select **Save**. The check gets its number, for example *AINV-00001010*.
 6. Optionally narrow the check:
-   - under **Inventory Category Filters**, add categories to **Category Filter** – only assets in those categories, and their
-     sub-categories, are counted;
+   - under **Inventory Category Filters**, add categories to **Category Filter** – only assets and items in those categories, and in
+     the categories directly under them, are counted;
    - under **Included Inventory Parameter**, add parameters to **Parameter Filter** – their values are recorded on each asset.
 
    ![A planned check: location, dates, category filter and parameter filter](img/check-general.png)
@@ -53,11 +53,11 @@ The **Inventory Status** becomes *In Progress* and the check gets its list:
 
 - every free asset at the location (in the chosen categories) becomes an **inventory line**. The asset is reserved for the check
   (**Reservation Status** *For Inventorying*) so no other transaction can take it;
-- every item at the location gets an item line, and its available stock is blocked until the check ends. More in
+- every item with available stock at the location (in the chosen categories) gets an item line, and that stock is blocked until the check ends. More in
   [Inventory counts](../../topics/ai_itemmovement.md#counts);
 - each asset gets a value row for every parameter in **Parameter Filter**, with its current value.
 
-From now on the location and what is checked can't be changed. Select **Next Stage** to go to **Check Inventory**.
+From now on what is checked can't be changed; the location is fixed since the first save. Select **Next Stage** to go to **Check Inventory**.
 
 ## Count the assets {#count}
 
@@ -155,7 +155,7 @@ and [Quantities](../../topics/ai_item.md#quantities).
 |---|---|
 | **Start Inventory** is locked | Save the check first, with **Assets Physical Verification** or **Items Counting** set to *Yes*. |
 | The list is empty, or an asset is not on it | Only free assets at the location (in the chosen categories) are listed. An asset reserved by another transaction or disposed is left out. Finish the other transaction, or add the asset as an [additional line](#additional). |
-| The location can't be changed | The check has started. Create a new check for the other location. |
+| The location can't be changed | It is fixed once the check is saved. Create a new check for the other location. |
 | **Inventory Check Complete** or **Complete Inventory** can't be set | Move the business process bar to that stage first, with **Next Stage**. |
 | An item has no available stock during the check | Its stock is blocked by the check. It is released when the check is completed. |
 | The stock of an item didn't change after completing | Check that **Quantity** was filled in on its row of **Inventory List Items**. |

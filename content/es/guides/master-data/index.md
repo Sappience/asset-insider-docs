@@ -2,7 +2,7 @@
 title: Guía de datos maestros
 area: master-data
 order: 10
-source-hash: f256a95572cb
+source-hash: b1dbc9dd133f
 ---
 
 Esta guía es para el administrador que configura los datos maestros que usa todo lo demás en Asset Insider: las
@@ -66,11 +66,10 @@ proveedores. Una persona no necesita ser usuario de la aplicación.
 
 ![Una persona con rol principal, empresa, gerente, usuario del sistema y roles](img/person.png)
 
-Cuando la persona usa la aplicación, vincúlela con su usuario en **Usuario preferido**: los activos de los que es responsable
+Cuando la persona usa la aplicación, vincúlela con su usuario en **Usuario del sistema**: los activos de los que es responsable
 pasan entonces a ser propiedad de ese usuario. Para vincular muchas personas a la vez, selecciónelas en la lista **Personas** y
 elija **Usuario asociado**. Cada persona se vincula con el usuario cuyo nombre de inicio de sesión es el **Correo electrónico**
 de la persona; el resultado indica a quién no se pudo vincular.
-<!-- CHECK: Associate User matches the email to the user's domainname (sign-in name), not to the user's primary email. -->
 
 Más en [Personas](../../topics/contact.md).
 
@@ -83,7 +82,7 @@ Cree las ubicaciones de arriba abajo, para que cada una pueda indicar su ubicaci
    - **Ubicación** (el nombre) y, si quiere, un **Código de ubicación**, por ejemplo *KTA-011-WH*;
    - **Empresa**: normalmente su propia organización;
    - **Comportamiento de ubicación**: *Físico* para un lugar real, *Funcional* para una función como *En reparación*;
-   - **Tipo de ubicación**: por ejemplo *Oficina*, *Almacén* o *Sala de servidores*;
+   - **Tipo de ubicación**: por ejemplo *Oficina*, *Almacén*, *Tienda* o *Sala de servidores*;
    - **Persona principal**: la persona responsable.
 3. Para cada ubicación por debajo del nivel superior, elija la **Ubicación principal** (la ubicación de la que depende).
 4. Añada la dirección, y la **Latitud** y la **Longitud** para situar la ubicación en el
@@ -126,7 +125,7 @@ fallo** y sus **Políticas de aprobación**.
 2. Rellene **Grupo** y **Categoría**.
 3. Elija el **Tipo de grupo**:
    - *Activos*: para cosas que sigue una a una, por ejemplo un modelo de camión;
-   - *Elementos*: para repuestos, consumibles y herramientas en existencias; luego elija el **Tipo de artículo** (*Repuestos*,
+   - *Artículos*: para repuestos, consumibles y herramientas en existencias; luego elija el **Tipo de artículo** (*Repuestos*,
      *Consumibles* o *Herramientas*) y la **Unidad de medida**.
 4. Si quiere, añada **Código de grupo**, **Foto de grupo**, los datos del fabricante (**Nombre OEM**, **Descripción OEM**),
    **Precio unitario**, el **Proveedor de servicios de garantía** y la **Duración de la garantía predeterminada (en meses)**.
@@ -148,5 +147,5 @@ categoría está en [Categorías y grupos](../../topics/ai_group.md#inheritance)
 | Falta una ubicación en el árbol | Su **Ubicación principal** está vacía o es incorrecta. Corríjala en el formulario o con **Cambiar padre…** en el Explorador de jerarquías. |
 | Un registro aparece marcado con **Bucle** en el Explorador de jerarquías | Es antecesor de sí mismo. Asígnele otra ubicación superior. |
 | **Tipo de grupo** o **Tipo de artículo** incorrecto | No se pueden cambiar. Cree un grupo nuevo, mueva a él los activos o los elementos y desactive el grupo antiguo. |
-| **Usuario asociado** informa de personas que no pudo vincular | Compruebe que el **Correo electrónico** de la persona es el nombre de inicio de sesión del usuario, o rellene **Usuario preferido** a mano. |
+| **Usuario asociado** informa de personas que no pudo vincular | Compruebe que el **Correo electrónico** de la persona es el nombre de inicio de sesión del usuario, o rellene **Usuario del sistema** a mano. |
 | Los usuarios no ven una ubicación o sus activos | La ubicación está en otra unidad de negocio. Consulte [Unidades de negocio](../../topics/systemuser.md#business-units). |

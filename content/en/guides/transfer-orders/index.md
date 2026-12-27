@@ -67,8 +67,8 @@ category, a policy for that category wins.
 - When no policy applies, the order has no **Approval Stage** and goes straight to shipping.
 
 When everyone has approved, **Status** becomes *Prepared*. A rejected or timed-out order is *Canceled*, and its assets are free
-again. **No Approvers Found** lets you send it again once the approvers are fixed.
-<!-- CHECK: can Start Shipping be set while the approval is still Submitted, or only once the order is Prepared? -->
+again. **No Approvers Found** lets you send it again once the approvers are fixed. Shipping can't start while the approval
+is still *Submitted*.
 
 ## Ship {#ship}
 
@@ -127,9 +127,8 @@ If the two locations belong to different business units, the people of the recei
 | **Received** | everything has arrived at **Location To**; the order is read-only |
 | **Canceled** | the approval was rejected or timed out; the assets are free again; the order is read-only |
 
-The **Transfer Orders** list has views to follow the work, for example **Open Transfer Orders**, **Pending Approval**,
-**Pending Receival** and **Delayed Transfer Orders** – orders not yet received a day after their **Planned Receival**.
-<!-- CHECK: filters of the Open Transfer Orders, Pending Approval and Pending Receival views -->
+The **Transfer Orders** list has views to follow the work, for example **Open Transfer Orders** (*Requested*, *Prepared* and
+*Shipped*), **Pending Approval** (*Submitted*), **Pending Receival** (*Shipped*) and **Delayed Transfer Orders** – orders not yet received a day after their **Planned Receival**.
 
 The **Approvers** tab lists who was asked to approve, and **Expenses** the costs booked on the order (their total is
 **Total Accumulated Costs** in the header).

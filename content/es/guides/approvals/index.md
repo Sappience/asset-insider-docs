@@ -2,7 +2,7 @@
 title: Guía de aprobaciones
 area: approvals
 order: 10
-source-hash: 6983a43b470a
+source-hash: 373c7c7b011e
 ---
 
 Esta guía muestra cómo configurar las aprobaciones y cómo pasa por ellas una transacción: crea una política de aprobación, añade
@@ -40,8 +40,9 @@ las [enajenaciones](../../topics/ai_disposal.md). Los ejemplos usan una orden de
    *Aprobar/Rechazar – El primero en responder*. Decide cómo responden los aprobadores en paralelo.
 4. Seleccione **Guardar**. El proceso, el tipo, la aplicación, la ubicación y la categoría ya no se pueden cambiar después.
 
-Cuando una transacción recibe su ubicación, se usa la política más específica: una política local para la categoría, luego una
-política local, luego una política global para la categoría y por último una política global. Más en
+Se usa la política más específica: una política local para la categoría, luego una política local, luego una política global para la
+categoría y por último una política global. La categoría cuenta cuando se conocen las líneas, y solo si todas las líneas son de una
+misma categoría. Más en
 [Políticas de aprobación](../../topics/ai_approvalpolicy.md#matching).
 
 ## Añadir los aprobadores {#approvers}
@@ -65,8 +66,8 @@ inactivos.
 
 ![El panel Nuevo usuario de aprobación: un rol como aprobador secuencial](img/new-approval-user.png)
 
-Primero se pregunta a los aprobadores en paralelo y después, uno a uno, a los secuenciales. Quien envía la solicitud no la aprueba
-él mismo.
+Primero se pregunta a los aprobadores en paralelo y después, uno a uno, a los secuenciales. Una persona que creó la
+transacción y la envía para aprobación no la aprueba ella misma.
 
 Un aprobador guardado no se puede cambiar, salvo su **Secuencia de aprobación**. Para sustituirlo, selecciónelo, desactívelo y
 añada uno nuevo. Seleccione una fila para editarla, desactivarla, activarla o eliminarla.
@@ -106,7 +107,7 @@ la abren, leen los detalles y seleccionan **Aprobar** o **Rechazar**, con un com
 la transacción.
 
 Para pasar una solicitud abierta a otra persona (por ejemplo, durante unas vacaciones), abra el aprobador desde la pestaña
-**Aprobadores** y rellene **Reasignar a**.
+**Aprobadores** y rellene **Reasignar a**. Solo puede hacerlo un **AI - Asset Insider Manager**.
 
 ![Un aprobador con Reasignar a](img/approver.png)
 
