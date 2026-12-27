@@ -5,7 +5,7 @@ area: administration
 order: 20
 ---
 
-On the **Help administration** page, administrators adapt Asset Insider's help to their organisation: they add their own links and texts, change or hide Asset Insider topics, and check that the help still fits after an upgrade. Everyone in the organisation sees the result in the Help pane and the Help Center.
+On the **Help administration** page, administrators adapt Asset Insider's help to their organisation: they add their own links and texts, change or hide Asset Insider topics, tell users what a new version of the organisation's own solution brings, and check that the help still fits after an upgrade. Everyone in the organisation sees the result in the Help pane and the Help Center.
 
 Open it in **Help and Support → Help administration**.
 
@@ -19,6 +19,7 @@ The Asset Insider help explains how the app works. It can't know how your organi
 - **One remark on a topic** – a topic note says that vehicles are requested through the fleet team. The Asset Insider text below it stays up to date.
 - **A page of your own** – your organisation has added a table for keys and access cards. You [write its topic](#new-topic), and Help works there too.
 - **Different words** – the text has to follow your own process. You [edit a copy](#edit-copy) of the topic.
+- **A new version of your own solution** – you write a [release note](#releases), and users see in **What's new** what it brings and fixes.
 - **After an upgrade** – you go through the [warnings](#warnings) and adapt what no longer fits.
 
 Prefer a note to a copy where you can: a copy doesn't get the corrections Asset Insider makes later.
@@ -35,12 +36,13 @@ A new installation has no help rows of its own, and there is nothing to set up. 
 - A row is created in your environment only when you add or change something: a link, a note, your own topic, a copy or a hidden topic. The page shows both lists together.
 - If the docs site can't be reached, the Asset Insider topics and links are missing until it can. Your own rows stay in your environment.
 
-### The four tabs {#tabs}
+### The five tabs {#tabs}
 
 | Tab | For |
 |---|---|
 | [**Links**](#links) | extra links, notes, replacements and hidden topics, and moving them to another environment |
 | [**Topics**](#topics) | your own topics and changed copies |
+| [**Release notes**](#releases) | what the versions of your own solutions bring and fix |
 | [**Docs**](#docs) | where the help comes from |
 | [**Warnings**](#warnings) | what needs a look |
 
@@ -88,7 +90,7 @@ Each row has a **Kind**:
 - **Export** downloads all rows of your organisation, or the ticked ones, as a `.zip` file.
 - **Import** reads such a file from another environment and shows a preview first: each row is **New**, **Changed**, **Same** or **Only in this environment**. Choose **Import all** or **Import ticked**.
 
-Import adds and updates rows. It never deletes, so rows that are only in this environment stay. Your topics and copies travel with their pictures.
+Import adds and updates rows. It never deletes, so rows that are only in this environment stay. Your topics, copies and release notes travel with their pictures. On the **Release notes** tab, **Export** downloads only the release notes, all or the ticked ones.
 
 Write and change help in one environment, normally development, and import it into the others: an import overwrites changes made there to the same rows.
 
@@ -114,6 +116,29 @@ To change the text of an Asset Insider topic for your organisation, select it an
 **Reset** shows the standard page again: your copy is deactivated.
 
 Steps: [Change a help topic](../guides/administration/index.md#help-topic).
+
+## In detail: release notes {#releases}
+
+**What's new** in the Help Center lists the versions of Asset Insider, newest first, with what each one brought and fixed. If your organisation has its own solution next to Asset Insider, its versions can stand in the same list: you write a release note for each.
+
+### Write a release note {#release-note}
+
+Choose **New** on the **Release notes** tab. A note has:
+
+- a **Title**, for example *Fleet 1.4*;
+- the **Solution** and its **Version**. Choosing a solution fills in the version installed here;
+- the **Release date**;
+- a **Language** and an **Audience**. **All** shows the note in every language; for a translation, write one note per language – **Copy** starts it from the selected one;
+- a **Summary** of one to three sentences;
+- the **Changes**. Each has a **Type** (New, Improved, Fixed, Removed or replaced), an **Area** if you want, and a text in the users' words. The picture button uploads a picture and adds it to that change.
+
+The preview on the right shows how users will see the note.
+
+### When users see it {#release-shown}
+
+Users see a note once its version, or a newer one, of the solution is installed in the environment. You can write the note before the release and move it with **Export** and **Import**: it stays hidden until the version arrives. The **Shown to users** column says where a note stands: **Yes**, **Not yet**, **Solution not installed** or **No (inactive)**.
+
+When a new version arrives, a notice at the top of the app offers **What's new in** it once. Later the note stays in the list.
 
 ## In detail: docs {#docs}
 

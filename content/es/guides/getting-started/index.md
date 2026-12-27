@@ -2,7 +2,7 @@
 title: Guía de primeros pasos
 area: getting-started
 order: 1
-source-hash: 627dbf3564c6
+source-hash: ec6456afabff
 ---
 
 Esta guía es un recorrido de primer día por Asset Insider: abre la aplicación, se orienta en el mapa del sitio, trabaja con listas
@@ -148,7 +148,7 @@ de activos** tienen su propio botón **Ayuda** con el mismo panel.
 ![El panel Ayuda junto a un formulario de activo](img/help-pane.png)
 
 **El Centro de ayuda.** Cambie al área **Ayuda y soporte** y abra **Centro de ayuda**. Busque en la ayuda, empiece por
-**Empiece aquí** o elija un tema o una guía en **Ayuda por área**. **Novedades** muestra los cambios de su versión, y **Acerca de**, su
+**Empiece aquí** o elija un tema o una guía en **Ayuda por área**. **Novedades** muestra qué aportó y corrigió cada versión hasta la suya, y **Acerca de**, su
 versión y su licencia.
 
 ![El Centro de ayuda: búsqueda, por dónde empezar y ayuda por área](img/help-center.png)

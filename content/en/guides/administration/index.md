@@ -128,6 +128,15 @@ More in [Help administration](../../topics/help-admin.md#links).
 **Reset** shows the standard page again. For a table that has no Asset Insider topic, choose **New topic** and write your own – see
 [Write your own topic](../../topics/help-admin.md#new-topic). More in [Help administration](../../topics/help-admin.md#topics).
 
+### Tell users about a version of your own solution {#help-release}
+
+1. Open the **Release notes** tab and choose **New**.
+2. Choose the **Solution**, check the **Version** and set the **Release date**.
+3. Write a short **Summary**, then add each change with its **Type** and a text in the users' words.
+4. Select **Save**. Users see the note in **Help Center → What's new** once the version is installed.
+
+More in [Release notes](../../topics/help-admin.md#releases).
+
 ### Check the help after an upgrade {#help-warnings}
 
 The **Warnings** tab lists what needs a look, for example **Copy out of date** when the Asset Insider page changed after your

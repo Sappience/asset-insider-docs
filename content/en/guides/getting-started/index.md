@@ -138,7 +138,7 @@ their own **Help** button with the same panel.
 ![The Help panel next to an asset form](img/help-pane.png)
 
 **The Help Center.** Switch the area to **Help and Support** and open **Help Center**. Search the help, begin with **Start here**,
-or pick a topic or guide under **Help by area**. **What's new** lists the changes in your release, and **About** shows your
+or pick a topic or guide under **Help by area**. **What's new** lists what each version up to yours brought and fixed, and **About** shows your
 version and licence.
 
 ![The Help Center: search, where to start and help by area](img/help-center.png)
