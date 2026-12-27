@@ -9,6 +9,14 @@ On the **Help administration** page, administrators adapt Asset Insider's help t
 
 Open it in **Help and Support → Help administration**. The page is for Asset Insider managers.
 
+## What you start with {#start}
+
+A new installation has no help rows of its own, and there is nothing to set up. The Asset Insider topics and links you see on the **Links** and **Topics** tabs are not records in your environment: the page reads them from the docs site each time it opens, for the release you have installed.
+
+- Corrections to the Asset Insider help reach you without an import.
+- A row is created in your environment only when you add or change something: a link, a note, your own topic, a copy or a hidden topic. The page shows both lists together.
+- If the docs site can't be reached, the Asset Insider topics and links are missing until it can. Your own rows stay in your environment.
+
 ## Links {#links}
 
 The **Links** tab lists the help rows of your organisation next to the Asset Insider links (**Source**: *Your organisation* or *Asset Insider*).
@@ -71,14 +79,24 @@ The **Docs** tab shows where the help comes from:
 
 ## Warnings {#warnings}
 
-The **Warnings** tab lists what needs a look, most often after an upgrade:
+The **Warnings** tab lists what needs a look, most often after an upgrade. Only this page shows warnings: users don't see them, and they don't block anything.
+
+Warnings are not saved. The page works them out each time by comparing the Asset Insider help, the rows of your organisation, and the tables and forms of the app. Correct the cause and choose **Refresh**: the warning is gone. The forms are checked when you open the tab, so the number can take a few seconds to appear.
+
+### Warnings about your help {#warnings-yours}
+
+You get these only after you add your own rows or tables.
 
 - **Copy out of date** – the Asset Insider page changed after your copy was made. Open it to compare, then **Edit the copy**, **Mark as reviewed** or **Reset** it.
-- **Core link removed** / **Core link changed** – an Asset Insider link you overrode is gone or changed. Check that your row still fits.
-- **Topic not in this release** – a row points to a topic this release doesn't have.
-- **Table without a topic** – a table in the site map, or a table of your organisation in the app, has no help. Open the row to write a topic.
-- **Missing translation** – a topic or link exists only in English.
-- **Field without help** – a column on a form has no description, so its field shows no help.
+- **Core link changed** – an Asset Insider link you overrode is different in this release. Check that your link still fits. If it does, open your row, clear **Replaces Core Link**, choose the same link again and save.
+- **Core link removed** – an Asset Insider link you overrode is gone. Users see your row as a plain link. Clear **Replaces Core Link** to keep it as your own link, or deactivate the row.
+- **Topic not in this release** – a row points to a topic this release doesn't have. Change its **Help keys** or deactivate it.
+- **Table without a topic** – a table in the site map, or a table of your organisation in the app, has no help. Open the warning to write a topic. If the table needs no help, add a **Hide topic** row for it.
+
+### Warnings about fields and translations {#warnings-fields}
+
+- **Field without help** – a custom column on a main or quick create form has no description in one of the help languages installed in your environment, so its field shows no help. For a column of your organisation, write the column's **Description** in Power Apps and publish the table. Columns of Asset Insider are corrected in a later release; you don't need to do anything.
+- **Missing translation** – an Asset Insider topic or link exists only in English, so users see the English text. This too is corrected by Asset Insider. The warning also appears when the help in that language can't be read at the moment.
 
 ## Guides {#guides}
 

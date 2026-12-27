@@ -3,12 +3,20 @@ title: Administración de la ayuda
 keys: [help-admin]
 area: administration
 order: 20
-source-hash: 0f134ff3944a
+source-hash: 362c33d09fbd
 ---
 
 En la página **Administración de la ayuda**, los administradores adaptan la ayuda de Asset Insider a su organización: añaden sus propios vínculos y textos, cambian u ocultan temas de Asset Insider y comprueban que la ayuda sigue siendo correcta después de una actualización. Todos en la organización ven el resultado en el panel de Ayuda y en el Centro de ayuda.
 
 Ábrala en **Ayuda y soporte → Administración de la ayuda**. La página es para los gestores de Asset Insider.
+
+## Con qué empieza {#start}
+
+Una instalación nueva no tiene filas de ayuda propias y no hay nada que configurar. Los temas y vínculos de Asset Insider que ve en las pestañas **Vínculos** y **Temas** no son registros de su entorno: la página los lee del sitio de la documentación cada vez que se abre, para la versión que tiene instalada.
+
+- Las correcciones de la ayuda de Asset Insider le llegan sin importar nada.
+- Solo se crea una fila en su entorno cuando añade o cambia algo: un vínculo, una nota, un tema propio, una copia o un tema oculto. La página muestra las dos listas juntas.
+- Si no se puede acceder al sitio de la documentación, los temas y vínculos de Asset Insider faltan hasta que vuelva a estar disponible. Sus propias filas siguen en su entorno.
 
 ## Vínculos {#links}
 
@@ -72,14 +80,24 @@ La pestaña **Documentación** muestra de dónde viene la ayuda:
 
 ## Advertencias {#warnings}
 
-La pestaña **Advertencias** muestra lo que hay que revisar, sobre todo después de una actualización:
+La pestaña **Advertencias** muestra lo que hay que revisar, sobre todo después de una actualización. Las advertencias solo aparecen en esta página: los usuarios no las ven y no bloquean nada.
+
+Las advertencias no se guardan. La página las calcula cada vez comparando la ayuda de Asset Insider, las filas de su organización y las tablas y los formularios de la aplicación. Corrija la causa y elija **Actualizar**: la advertencia desaparece. Los formularios se comprueban al abrir la pestaña, así que el número puede tardar unos segundos en aparecer.
+
+### Advertencias sobre su ayuda {#warnings-yours}
+
+Solo aparecen después de añadir filas o tablas propias.
 
 - **Copia desactualizada** – la página de Asset Insider cambió después de hacer su copia. Ábrala para comparar y después elija **Editar la copia**, **Marcar como revisada** o **Restablecer**.
-- **Vínculo estándar eliminado** / **Vínculo estándar modificado** – un vínculo de Asset Insider que usted reemplazó ya no existe o ha cambiado. Compruebe que su fila sigue siendo adecuada.
-- **Tema ausente en esta versión** – una fila apunta a un tema que esta versión no tiene.
-- **Tabla sin tema** – una tabla del mapa del sitio, o una tabla de su organización en la aplicación, no tiene ayuda. Abra la fila para escribir un tema.
-- **Falta la traducción** – un tema o vínculo solo existe en inglés.
-- **Campo sin ayuda** – una columna de un formulario no tiene descripción, así que su campo no muestra ayuda.
+- **Vínculo estándar modificado** – un vínculo de Asset Insider que usted reemplazó es distinto en esta versión. Compruebe que su vínculo sigue siendo adecuado. Si lo es, abra su fila, borre **Sustituye enlace básico**, elija de nuevo el mismo vínculo y guarde.
+- **Vínculo estándar eliminado** – un vínculo de Asset Insider que usted reemplazó ya no existe. Los usuarios ven su fila como un vínculo normal. Borre **Sustituye enlace básico** para conservarla como vínculo propio, o desactive la fila.
+- **Tema ausente en esta versión** – una fila apunta a un tema que esta versión no tiene. Cambie sus **Claves de ayuda** o desactívela.
+- **Tabla sin tema** – una tabla del mapa del sitio, o una tabla de su organización en la aplicación, no tiene ayuda. Abra la advertencia para escribir un tema. Si la tabla no necesita ayuda, añada para ella una fila **Ocultar tema**.
+
+### Advertencias sobre campos y traducciones {#warnings-fields}
+
+- **Campo sin ayuda** – una columna personalizada de un formulario principal o de creación rápida no tiene descripción en alguno de los idiomas de la ayuda instalados en su entorno, así que su campo no muestra ayuda. Para una columna de su organización, escriba su descripción en Power Apps y publique la tabla. Las columnas de Asset Insider se corrigen en una versión posterior; usted no tiene que hacer nada.
+- **Falta la traducción** – un tema o vínculo de Asset Insider solo existe en inglés, así que los usuarios ven el texto en inglés. Esto también lo corrige Asset Insider. La advertencia aparece también cuando en ese momento no se puede leer la ayuda en ese idioma.
 
 ## Guías {#guides}
 
