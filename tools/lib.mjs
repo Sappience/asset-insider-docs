@@ -145,3 +145,39 @@ export function expandIncludes(body, { dir, lang, rel, stack = [] }) {
     return expandIncludes(sb, { dir, lang, rel, stack: [...stack, name] });
   }).join('\n');
 }
+
+// ---------- change history (FORMAT.md § Change history): history/<solution version>/<lang>.md, outside the release folders, never frozen ----------
+export const HISTORY_TYPES = ['new', 'improved', 'fixed', 'removed'];
+export const HISTORY_DIR = path.join(ROOT, 'history');
+
+/** The released versions of the change history, newest first. */
+export const historyVersions = () => fs.existsSync(HISTORY_DIR)
+  ? fs.readdirSync(HISTORY_DIR, { withFileTypes: true }).filter((e) => e.isDirectory() && /^\d+(\.\d+){3}$/.test(e.name)).map((e) => e.name).sort((a, b) => cmpVersion(b, a))
+  : [];
+
+/** One entry file → { version, release, hotfix, date, title, summary, changes: [{ type, area, text }] }; problems go to err(line, message). */
+export function parseHistory(text, err = () => {}) {
+  const { meta, body } = parse(text);
+  const off = text.split('\n').length - body.split('\n').length;
+  const e = { version: meta.version || '', release: meta.release || '', hotfix: meta.hotfix ? +meta.hotfix : 0, date: meta.date || '', title: meta.title || '', summary: '', changes: [] };
+  const summary = [];
+  let type = null;
+  body.split('\n').forEach((l, i) => {
+    const line = i + 1 + off;
+    if (!l.trim()) return;
+    const h = /^## .+? \{#([a-z-]+)\}\s*$/.exec(l);
+    if (h) {
+      if (!HISTORY_TYPES.includes(h[1])) err(line, `section {#${h[1]}} is not one of ${HISTORY_TYPES.join(', ')}`);
+      else if (type && HISTORY_TYPES.indexOf(h[1]) <= HISTORY_TYPES.indexOf(type)) err(line, `sections come in the order ${HISTORY_TYPES.join(', ')}, once each`);
+      type = h[1];
+      return;
+    }
+    if (!type) { if (/^[#-]/.test(l)) err(line, 'only the summary stands before the first section'); summary.push(l.trim()); return; }
+    const c = /^- \(([a-z0-9-]+)\) (.+?)\s*$/.exec(l);
+    if (!c) { err(line, 'a change is one line: - (area) text'); return; }
+    if (!(CONFIG.areas || []).includes(c[1])) err(line, `unknown area "${c[1]}" (docs.json areas)`);
+    e.changes.push({ type, area: c[1], text: c[2] });
+  });
+  e.summary = summary.join(' ');
+  return e;
+}

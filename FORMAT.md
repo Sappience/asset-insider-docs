@@ -18,6 +18,7 @@ content/                           work in progress for the current release (doc
   <lang>/snippets/<name>.md        reusable text, pulled into pages (§ Snippets); not a page of its own
   media/                           language-neutral images, diagrams and short videos (mp4)
 redirects.json                     moved or renamed pages (§ Redirects)
+history/<solution version>/<lang>.md  what a released version delivered and fixed (§ Change history); never frozen
 releases/<version>/                frozen copy of content/ at the release freeze (tools/cut-docs-release.mjs); never edited after
 tools/                             build, check, translation and release scripts
 ```
@@ -36,6 +37,8 @@ The build publishes every frozen release and the current one:
 | `/<version>/<lang>/keys.json` | help key → page (`{"ai_workorder": "topics/ai_workorder.md"}`), every key of every topic – how the Help pane finds a key that is not the file name |
 | `/<version>/<lang>/catalog.json` | the topics, guides and other pages with title, `area` and `order` – the app's Help Center builds its area tiles from it |
 | `/<version>/<lang>/links.json` | core link ids (`{#id}`) of that release and language, for customer overrides in the app |
+| `/history/<lang>.json` | the change history, newest first – what the app's What's new page reads |
+| `/<version>/<lang>/history.html` | the change history as a web page |
 | `/latest/…` | the newest frozen release (the current one until the first freeze) – for links outside the app |
 
 ## Topic file
@@ -169,6 +172,40 @@ headings or as extra `.md` files in the guide folder. A Word or PDF guide can si
 3. `node tools/translations.mjs import bg out/bg` – copies them back into `content/bg`.
 
 `tools/check-docs.mjs` lists missing and outdated translations (warnings; errors with `--strict`, used at the release freeze).
+
+## Change history
+
+What every released version delivered and fixed, one file per version and language: `history/<solution version>/<lang>.md`, for
+example `history/20271.0.2.0/en.md`. It lies outside the release folders, so a later correction or a hotfix reaches everyone. The
+app shows a user the entries up to the version installed in their environment.
+
+```markdown
+---
+title: Asset Insider 27.1 – hotfix 2
+version: 20271.0.2.0
+release: 27.1
+hotfix: 2
+date: 2026-12-13
+---
+
+Two or three sentences: what the version is about.
+
+## New {#new}
+
+- (maintenance) **Complete a task** from the task list: select one task and choose **Complete**.
+
+## Fixed {#fixed}
+
+- (approvals) Deactivated approvers no longer receive approval requests.
+```
+
+- **Sections** `new`, `improved`, `fixed`, `removed`, in that order; an empty one is left out. The heading is translated, the id is not.
+- **A change is one line:** `- (area) text`, the area one of `docs.json` `areas`. A link to a topic is written from the language folder
+  (`topics/ai_workorder.md`), a picture as `../../history/media/<name>.png` (the file in `history/media/`).
+- **Only what a user can notice**, in their words. No client names, issue or record numbers, internal names or security details.
+- **Add an entry when the version is released**, never before: administrators see the newest entry as an available version. The source is
+  the approved release note in the Asset Insider repo (`tools/help/whats-new-to-docs.mjs … --history`).
+- **Translations** have the same changes in the same order; then run `node tools/translations.mjs stamp-history`.
 
 ## Release freeze
 

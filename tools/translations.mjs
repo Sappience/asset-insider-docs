@@ -3,10 +3,11 @@
 //   node tools/translations.mjs export <lang> <dir>    English pages missing or outdated in <lang> → <dir> (with source-hash set)
 //   node tools/translations.mjs import <lang> <dir>    translated pages from <dir> → content/<lang> (keeps their source-hash)
 //   node tools/translations.mjs stamp <lang> [file…]   sets source-hash to the current English (after translating in place)
+//   node tools/translations.mjs stamp-history          sets source-hash in every translated change history entry (history/)
 // Only content/ (the current release); frozen release folders are never changed.
 import fs from 'node:fs';
 import path from 'node:path';
-import { ROOT, CONFIG, walk, readText, parse, stringify, sourceHash, kindOf } from './lib.mjs';
+import { ROOT, CONFIG, walk, readText, parse, stringify, sourceHash, kindOf, HISTORY_DIR, historyVersions } from './lib.mjs';
 
 const [cmd, lang, dir, ...rest] = process.argv.slice(2);
 const content = path.join(ROOT, 'content');
@@ -23,7 +24,7 @@ function state(l, rel) {
 }
 
 const targets = CONFIG.languages.filter((l) => l !== en);
-if (cmd !== 'status' && !targets.includes(lang)) die(`usage: see the header of this file; language one of ${targets.join(', ')}`);
+if (cmd !== 'status' && cmd !== 'stamp-history' && !targets.includes(lang)) die(`usage: see the header of this file; language one of ${targets.join(', ')}`);
 
 if (cmd === 'status') {
   for (const l of targets) {
@@ -72,4 +73,15 @@ if (cmd === 'status') {
     fs.writeFileSync(p, stringify(meta, body), 'utf8');
     console.log(`stamped    ${rel}`);
   }
-} else die('commands: status | export | import | stamp');
+} else if (cmd === 'stamp-history') {
+  for (const v of historyVersions()) for (const l of targets) {
+    const p = path.join(HISTORY_DIR, v, l + '.md'), e = path.join(HISTORY_DIR, v, en + '.md');
+    if (!fs.existsSync(p) || !fs.existsSync(e)) { console.log('missing    history/' + v + '/' + l + '.md'); continue; }
+    const { meta, body } = parse(readText(p));
+    const h = sourceHash(readText(e));
+    if (meta['source-hash'] === h) continue;
+    meta['source-hash'] = h;
+    fs.writeFileSync(p, stringify(meta, body), 'utf8');
+    console.log('stamped    history/' + v + '/' + l + '.md');
+  }
+} else die('commands: status | export | import | stamp | stamp-history');

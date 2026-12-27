@@ -6,7 +6,7 @@ import fs from 'node:fs';
 import { execSync } from 'node:child_process';
 import path from 'node:path';
 import { Marked } from 'marked';
-import { ROOT, CONFIG, walk, readText, parse, stringify, sections, links, slug, isExternal, kindOf, trees, redirects, expandIncludes } from './lib.mjs';
+import { ROOT, CONFIG, walk, readText, parse, stringify, sections, links, slug, isExternal, kindOf, trees, redirects, expandIncludes, HISTORY_DIR, HISTORY_TYPES, historyVersions, parseHistory } from './lib.mjs';
 
 const OUT = path.join(ROOT, '_site');
 const UI = {
@@ -15,6 +15,11 @@ const UI = {
   es: { topics: 'Temas de ayuda', guides: 'Guías', release: 'Versión', sample: 'Página de ejemplo: la ayuda real llega con la versión.', fallback: 'Esta página aún no está traducida; se muestra en inglés.', home: 'Inicio', search: 'Buscar', noResults: 'Sin resultados', name: 'Español', language: 'Idioma', more: 'Más', updated: 'Última actualización:', report: 'Informar de un problema', menu: 'Menú', onPage: 'En esta página', skip: 'Ir al contenido', searchHelp: 'Buscar en la ayuda', startHere: 'Empiece aquí', startText: '¿Es nuevo en Asset Insider? La guía Primeros pasos le muestra la aplicación.', areas: 'Ayuda por área', videos: 'Véalo en dos minutos', guide: 'Guía', topicsN: (n) => (n === 1 ? '1 tema' : `${n} temas`), demo: 'Solicitar una demostración', contact: 'Contacto', privacy: 'Política de privacidad', cookies: 'Política de cookies', sectionsNav: 'Secciones', close: 'Cerrar', video: 'Vídeo', captions: 'Español' },
 };
 const ui = (lang) => UI[lang] || UI.en;
+const HISTORY_UI = {
+  en: { title: 'Change history', intro: 'What every version of Asset Insider delivered and fixed, the newest first. In the app, **Help Center → What’s new** shows the versions installed in your environment.', new: 'New', improved: 'Improved', fixed: 'Fixed', removed: 'Removed or replaced', version: 'version' },
+  bg: { title: 'История на промените', intro: 'Какво донесе и поправи всяка версия на Asset Insider, най-новата първа. В приложението **Помощен център → Какво ново** показва версиите, инсталирани във вашата среда.', new: 'Ново', improved: 'Подобрено', fixed: 'Поправено', removed: 'Премахнато или заменено', version: 'версия' },
+  es: { title: 'Historial de cambios', intro: 'Lo que cada versión de Asset Insider aportó y corrigió, la más reciente primero. En la aplicación, **Centro de ayuda → Novedades** muestra las versiones instaladas en su entorno.', new: 'Nuevo', improved: 'Mejorado', fixed: 'Corregido', removed: 'Eliminado o sustituido', version: 'versión' },
+};
 
 // last change of every content file, from git (repo path → YYYY-MM-DD); empty outside a git checkout (CI: fetch-depth 0)
 function gitDates() {
@@ -219,6 +224,27 @@ const versions = list.map((t) => t.version).reverse();
 const latest = (list.filter((t) => t.frozen).pop() || list[list.length - 1]).version;
 let count = 0;
 
+// change history (history/, outside the releases): <lang>.json for the app, and one page for the site in every release folder
+const history = {}; // per language, newest first
+for (const lang of CONFIG.languages) {
+  history[lang] = historyVersions().map((v) => {
+    const own = path.join(HISTORY_DIR, v, lang + '.md');
+    const e = parseHistory(readText(fs.existsSync(own) ? own : path.join(HISTORY_DIR, v, CONFIG.master + '.md')));
+    return fs.existsSync(own) ? e : { ...e, fallback: CONFIG.master };
+  });
+}
+fs.mkdirSync(path.join(OUT, 'history'), { recursive: true });
+for (const lang of CONFIG.languages) fs.writeFileSync(path.join(OUT, 'history', lang + '.json'), JSON.stringify({ lang, entries: history[lang] }), 'utf8');
+if (fs.existsSync(path.join(HISTORY_DIR, 'media'))) fs.cpSync(path.join(HISTORY_DIR, 'media'), path.join(OUT, 'history/media'), { recursive: true });
+function historyPage(lang) {
+  const h = HISTORY_UI[lang] || HISTORY_UI.en;
+  const list = (e, k) => '**' + h[k] + '**\n\n' + e.changes.filter((c) => c.type === k).map((c) => '- *' + areaName(c.area, lang) + '* – ' + c.text).join('\n') + '\n';
+  return h.intro + '\n\n' + history[lang].map((e) => [
+    '## ' + e.title + ' {#v' + e.version.replace(/\./g, '-') + '}\n', '*' + longDate(e.date, lang) + ' · ' + h.version + ' ' + e.version + '*\n', e.summary + '\n',
+    ...HISTORY_TYPES.filter((k) => e.changes.some((c) => c.type === k)).map((k) => list(e, k)),
+  ].join('\n')).join('\n');
+}
+
 for (const t of list) {
   const en = walk(path.join(t.dir, CONFIG.master));
   for (const lang of CONFIG.languages) {
@@ -252,6 +278,8 @@ for (const t of list) {
     nav.areas = (CONFIG.areas || []).map((id) => ({ id, name: areaName(id, lang), guide: nav.guides.find((g) => g.area === id), topics: nav.topics.filter((p) => p.area === id).sort(byTitle) }))
       .filter((a) => a.guide || a.topics.length);
     nav.pages = [...nav.pages, ...nav.topics.filter((p) => !(CONFIG.areas || []).includes(p.area)).sort(byTitle)];
+    const hist = history[lang].length && !docs.some((d) => d.rel === 'history.md') ? { rel: 'history.md', title: (HISTORY_UI[lang] || HISTORY_UI.en).title } : null;
+    if (hist) nav.pages.push(hist);
     // sections (docs.json, as the app's menu): a heading over their areas, plus pages such as What's new; pages in no section stay under More
     nav.sections = (CONFIG.sections || []).map((s) => ({ id: s.id, name: s.names?.[lang] || s.names?.en || s.id,
       areas: s.areas.map((id) => nav.areas.find((a) => a.id === id)).filter(Boolean),
@@ -261,6 +289,12 @@ for (const t of list) {
     nav.whatsNew = docs.find((d) => d.rel === 'whats-new.md') && { rel: 'whats-new.md', title: docs.find((d) => d.rel === 'whats-new.md').meta.title };
     nav.videos = docs.filter((d) => d.kind === 'guide' && /\]\(video\/[^)]+\.(webm|mp4)\)/.test(d.body))
       .map((d) => ({ rel: d.rel, name: d.meta.area ? areaName(d.meta.area, lang) : d.meta.title })).sort((a, b) => a.name.localeCompare(b.name, lang));
+    if (hist) { // built into each release folder, so it opens inside that release's menu; not in catalog.json or the search index
+      const body = historyPage(lang);
+      fs.writeFileSync(path.join(out, hist.rel), stringify({ title: hist.title }, body), 'utf8');
+      fs.writeFileSync(path.join(out, 'history.html'), page({ title: hist.title, html: render(body), lang, version: t.version, rel: hist.rel, nav, meta: {}, depth: 0, updated: history[lang][0].date }), 'utf8');
+      count++;
+    }
     const index = [], linkIds = {}, keyPages = {};
     for (const d of docs) {
       const depth = d.rel.split('/').length - 1;

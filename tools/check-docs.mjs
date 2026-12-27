@@ -3,7 +3,7 @@
 //   --all     also checks the frozen release folders (default: content/ only)
 import fs from 'node:fs';
 import path from 'node:path';
-import { ROOT, CONFIG, ID_RE, walk, readText, parse, sections, links, isExternal, kindOf, sourceHash, trees, redirects, expandIncludes, INCLUDE_RE } from './lib.mjs';
+import { ROOT, CONFIG, ID_RE, walk, readText, parse, sections, links, isExternal, kindOf, sourceHash, trees, redirects, expandIncludes, INCLUDE_RE, HISTORY_DIR, historyVersions, parseHistory } from './lib.mjs';
 
 const strict = process.argv.includes('--strict');
 const all = process.argv.includes('--all');
@@ -137,6 +137,34 @@ for (const [from, to] of Object.entries(redirects())) {
   else if (fs.existsSync(path.join(content, from))) err(f, 0, 'the page still exists – remove the redirect or the page');
   else if (!fs.existsSync(path.join(content, to))) err(f, 0, `target not found: ${to}`);
   if (to in redirects()) err(f, 0, `chain: ${to} is redirected too – point to the final page`);
+}
+
+// change history: one entry per released version, the same changes in every language
+for (const name of fs.existsSync(HISTORY_DIR) ? fs.readdirSync(HISTORY_DIR) : []) if (name !== 'media' && !historyVersions().includes(name)) err('history/' + name, 0, 'not a solution version (e.g. 20272.0.0.1)');
+for (const v of historyVersions()) {
+  if (!fs.existsSync(path.join(HISTORY_DIR, v, CONFIG.master + '.md'))) { err('history/' + v, 0, 'no English entry'); continue; }
+  let master;
+  for (const lang of [CONFIG.master, ...CONFIG.languages.filter((l) => l !== CONFIG.master)]) {
+    const f = 'history/' + v + '/' + lang + '.md', p = path.join(ROOT, f);
+    if (!fs.existsSync(p)) { warn(f, 0, 'not translated (English shown)'); continue; }
+    const text = readText(p), { meta } = parse(text);
+    const e = parseHistory(text, (l, m) => err(f, l, m));
+    if (!e.title || !e.summary || !e.changes.length) err(f, 0, 'an entry needs a title, a summary and at least one change');
+    if (e.version !== v) err(f, 1, 'the version in the front matter is not the folder name');
+    if (!/^\d+\.\d+$/.test(e.release)) err(f, 1, 'release (e.g. 27.2) is required');
+    if (!/^\d{4}-\d{2}-\d{2}$/.test(e.date)) err(f, 1, 'date (YYYY-MM-DD) is required');
+    if (/<!--|TODO|\bAIWO-|#\d{2,}/.test(text)) err(f, 0, 'comments, TODOs, record or issue numbers do not belong in a public entry');
+    for (const l of links(text)) {
+      if (isExternal(l.href)) continue;
+      const media = '../../history/media/';
+      if (l.href.startsWith(media)) { if (!fs.existsSync(path.join(HISTORY_DIR, 'media', l.href.slice(media.length)))) err(f, l.line, 'media file not found: ' + l.href); }
+      else if (!fs.existsSync(path.join(ROOT, 'content', CONFIG.master, l.href.split('#')[0]))) err(f, l.line, 'link target not found: ' + l.href);
+    }
+    const shape = [e.version, e.release, e.hotfix, e.date, ...e.changes.map((c) => c.type + ':' + c.area)].join(' ');
+    if (lang === CONFIG.master) { master = { shape, hash: sourceHash(text) }; if (meta['source-hash']) warn(f, 1, 'source-hash belongs in translations only'); continue; }
+    if (shape !== master.shape) err(f, 0, 'version, date, or the types and areas of the changes differ from English');
+    if (meta['source-hash'] !== master.hash) warn(f, 1, 'outdated translation (translate, then node tools/translations.mjs stamp-history)');
+  }
 }
 
 for (const w of warnings) console.log('warning  ' + w);
