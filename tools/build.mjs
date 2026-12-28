@@ -336,7 +336,7 @@ for (const t of list) {
       const bounds = [{ id: '', text: d.meta.title, line: 0 }, ...secs.map((s) => ({ id: s.id, text: s.text, line: s.line }))];
       bounds.forEach((b, i) => {
         const text = stripMd(lines.slice(b.line, i + 1 < bounds.length ? bounds[i + 1].line - 1 : lines.length).join(' '));
-        if (text || b.id) index.push({ page: d.rel.replace(/\.md$/, ''), key, kind: d.kind, title: d.meta.title, section: b.id ? stripMd(b.text) : '', anchor: b.id, text: text.slice(0, 400) });
+        if (text || b.id) index.push({ page: d.rel.replace(/\.md$/, ''), key, kind: d.kind, title: d.meta.title, section: b.id ? stripMd(b.text) : '', anchor: b.id, text });
       });
       for (const l of links(d.body).filter((l) => l.id)) linkIds[l.id] = { text: l.text, href: l.href, page: d.rel };
     }

@@ -5,15 +5,22 @@
   var brand = document.querySelector('a.brand');
   if (!inputs.length || !brand) return;
   var up = brand.getAttribute('href').replace(/index\.html$/, '');
-  function load() { return data ? Promise.resolve(data) : fetch(up + 'search-index.json').then(function (r) { return r.json(); }).then(function (d) { return (data = d); }); }
+  function load() { return data ? Promise.resolve(data) : fetch(up + 'search-index.json').then(function (r) { return r.json(); }).then(function (d) {
+    d.forEach(function (e) { e.head = fold(e.title + ' ' + e.section); e.hay = e.head + ' ' + fold(e.text); });
+    return (data = d);
+  }); }
   function esc(s) { return s.replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
+  // lower case without accents ("ordenes" finds "órdenes"), as the search in the app
+  function fold(s) { return s.toLowerCase().normalize('NFKD').replace(/[\u0300-\u036f]/g, ''); }
   function mark(s, words) {
-    var out = esc(s);
-    words.forEach(function (w) { out = out.replace(new RegExp('(' + esc(w).replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + ')', 'gi'), '<mark>$1</mark>'); });
+    var low = '', at = [], on = [], out = '', i, k;
+    for (i = 0; i < s.length; i++) { var f = fold(s[i]); for (k = 0; k < f.length; k++) at.push(i); low += f; }
+    words.forEach(function (w) { for (var p = low.indexOf(w); p >= 0; p = low.indexOf(w, p + w.length)) for (k = p; k < p + w.length; k++) on[at[k]] = true; });
+    for (i = 0; i < s.length; i++) out += (on[i] && !on[i - 1] ? '<mark>' : '') + esc(s[i]) + (on[i] && !on[i + 1] ? '</mark>' : '');
     return out;
   }
   function snippet(text, words) {
-    var low = text.toLowerCase(), at = -1;
+    var low = fold(text), at = -1;
     for (var i = 0; i < words.length && at < 0; i++) at = low.indexOf(words[i]);
     if (at < 0) return text.slice(0, 110);
     var from = Math.max(0, at - 40);
@@ -22,11 +29,11 @@
   Array.prototype.forEach.call(inputs, function (q) {
     var res = document.getElementById(q.dataset.results);
     q.addEventListener('input', function () {
-      var words = q.value.toLowerCase().split(/\s+/).filter(Boolean);
+      var words = fold(q.value).split(/\s+/).filter(Boolean);
       if (!words.length) { res.hidden = true; return; }
       load().then(function (d) {
         var hits = d.map(function (e) {
-          var head = (e.title + ' ' + e.section).toLowerCase(), hay = head + ' ' + e.text.toLowerCase(), score = 0;
+          var head = e.head, hay = e.hay, score = 0;
           for (var i = 0; i < words.length; i++) { if (hay.indexOf(words[i]) < 0) return null; score += head.indexOf(words[i]) >= 0 ? 2 : 1; }
           return { e: e, s: score };
         }).filter(Boolean).sort(function (a, b) { return b.s - a.s; }).slice(0, 12);

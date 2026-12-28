@@ -33,7 +33,7 @@ The build publishes every frozen release and the current one:
 |---|---|
 | `/<version>/<lang>/topics/<key>.md` | the topic as Markdown – what the app's Help pane reads |
 | `/<version>/<lang>/topics/<key>.html` | the same topic as a web page |
-| `/<version>/<lang>/search-index.json` | search index: one entry per section (key, title, anchor, text) |
+| `/<version>/<lang>/search-index.json` | search index: one entry per section (key, title, anchor, the whole text without Markdown) |
 | `/<version>/<lang>/keys.json` | help key → page (`{"ai_workorder": "topics/ai_workorder.md"}`), every key of every topic – how the Help pane finds a key that is not the file name |
 | `/<version>/<lang>/catalog.json` | the topics, guides and other pages with title, `area` and `order` – the app's Help Center builds its area tiles from it |
 | `/<version>/<lang>/links.json` | core link ids (`{#id}`) of that release and language, for customer overrides in the app |
