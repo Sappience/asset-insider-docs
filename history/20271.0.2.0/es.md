@@ -1,13 +1,13 @@
 ---
-title: Asset Insider 27.1 – corrección 2
-source-hash: 457e827f993b
+title: Asset Insider 27.1 – versión 20271.0.2.0
+source-hash: d45e04222ea9
 version: 20271.0.2.0
 release: 27.1
 hotfix: 2
 date: 2026-12-13
 ---
 
-La corrección 2 trae nuevos diálogos para órdenes de trabajo y tareas, aprobadores gestionados directamente en la política de aprobación, una exportación e importación de Excel de planes de mantenimiento más sencilla y nueve correcciones.
+Esta versión trae nuevos diálogos para órdenes de trabajo y tareas, aprobadores gestionados directamente en la política de aprobación, una exportación e importación de Excel de planes de mantenimiento más sencilla y nueve correcciones.
 
 ## Nuevo {#new}
 

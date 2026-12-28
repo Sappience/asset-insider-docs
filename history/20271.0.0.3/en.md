@@ -1,5 +1,5 @@
 ---
-title: Asset Insider 27.1
+title: Asset Insider 27.1 – version 20271.0.0.3
 version: 20271.0.0.3
 release: 27.1
 date: 2026-11-23

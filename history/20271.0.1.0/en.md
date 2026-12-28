@@ -1,12 +1,12 @@
 ---
-title: Asset Insider 27.1 – hotfix 1
+title: Asset Insider 27.1 – version 20271.0.1.0
 version: 20271.0.1.0
 release: 27.1
 hotfix: 1
 date: 2026-12-04
 ---
 
-Hotfix 1 adds the Missed status, eligible assets on event plans and a much extended Excel export and import of maintenance plans, plus five fixes.
+This version adds the Missed status, eligible assets on event plans and a much extended Excel export and import of maintenance plans, plus five fixes.
 
 ## New {#new}
 

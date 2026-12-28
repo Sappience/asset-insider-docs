@@ -1,13 +1,13 @@
 ---
-title: Asset Insider 27.1 – corrección 1
-source-hash: cc3e84a85689
+title: Asset Insider 27.1 – versión 20271.0.1.0
+source-hash: 2370db63b405
 version: 20271.0.1.0
 release: 27.1
 hotfix: 1
 date: 2026-12-04
 ---
 
-La corrección 1 añade el estado No realizado, los activos elegibles en los planes por evento y una exportación e importación de Excel de planes de mantenimiento mucho más amplia, además de cinco correcciones.
+Esta versión añade el estado No realizado, los activos elegibles en los planes por evento y una exportación e importación de Excel de planes de mantenimiento mucho más amplia, además de cinco correcciones.
 
 ## Nuevo {#new}
 

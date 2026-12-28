@@ -240,7 +240,7 @@ function historyPage(lang) {
   const h = HISTORY_UI[lang] || HISTORY_UI.en;
   const list = (e, k) => '**' + h[k] + '**\n\n' + e.changes.filter((c) => c.type === k).map((c) => '- *' + areaName(c.area, lang) + '* – ' + c.text).join('\n') + '\n';
   return h.intro + '\n\n' + history[lang].map((e) => [
-    '## ' + e.title + ' {#v' + e.version.replace(/\./g, '-') + '}\n', '*' + longDate(e.date, lang) + ' · ' + h.version + ' ' + e.version + '*\n', e.summary + '\n',
+    '## ' + e.title + ' {#v' + e.version.replace(/\./g, '-') + '}\n', '*' + longDate(e.date, lang) + (e.title.includes(e.version) ? '' : ' · ' + h.version + ' ' + e.version) + '*\n', e.summary + '\n',
     ...HISTORY_TYPES.filter((k) => e.changes.some((c) => c.type === k)).map((k) => list(e, k)),
   ].join('\n')).join('\n');
 }

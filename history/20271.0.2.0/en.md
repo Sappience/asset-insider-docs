@@ -1,12 +1,12 @@
 ---
-title: Asset Insider 27.1 – hotfix 2
+title: Asset Insider 27.1 – version 20271.0.2.0
 version: 20271.0.2.0
 release: 27.1
 hotfix: 2
 date: 2026-12-13
 ---
 
-Hotfix 2 brings new dialogs for work orders and tasks, approvers managed right on the approval policy, an easier Excel export and import of maintenance plans, and nine fixes.
+This version brings new dialogs for work orders and tasks, approvers managed right on the approval policy, an easier Excel export and import of maintenance plans, and nine fixes.
 
 ## New {#new}
 
