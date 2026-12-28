@@ -117,8 +117,8 @@ Las pestañas **Empresas**, **Ubicaciones** y **Personas** del parámetro listan
 
 ## Rellenar valores {#values}
 
-1. Abra el activo, la empresa, la ubicación o la persona y su pestaña **Parámetros** (en empresas y ubicaciones la pestaña
-   todavía se llama **Parameters**). Cada parámetro es un campo, según el **Orden de visualización**.
+1. Abra el activo, la empresa, la ubicación o la persona y su pestaña **Parámetros**. Cada parámetro es un
+   campo, según el **Orden de visualización**.
 2. Escriba o elija el valor. Se guarda al instante; junto a los comandos aparece **Guardado**.
 3. Para añadir un parámetro que el registro aún no tiene, seleccione **Nuevo parámetro**, elija el **Parámetro** y guarde.
 
