@@ -1,5 +1,5 @@
 ---
-title: Asset Insider 27.1 – version 20271.0.2.0
+title: Asset Insider 27.1.2
 version: 20271.0.2.0
 release: 27.1
 hotfix: 2

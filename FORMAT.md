@@ -181,7 +181,7 @@ app shows a user the entries up to the version installed in their environment.
 
 ```markdown
 ---
-title: Asset Insider 27.1 – version 20271.0.2.0
+title: Asset Insider 27.1.2
 version: 20271.0.2.0
 release: 27.1
 hotfix: 2
@@ -202,7 +202,8 @@ Two or three sentences: what the version is about.
 - **Sections** `new`, `improved`, `fixed`, `removed`, in that order; an empty one is left out. The heading is translated, the id is not.
 - **A change is one line:** `- (area) text`, the area one of `docs.json` `areas`. A link to a topic is written from the language folder
   (`topics/ai_workorder.md`), a picture as `../../history/media/<name>.png` (the file in `history/media/`).
-- **Title and summary name the version**, never a hotfix or its number; `hotfix:` in the head is for the tools only.
+- **The title is *Asset Insider* and the short version**: 27.1, 27.1.1, 27.1.2 (release and the third number of the solution version; the check
+  compares it). The full number stands in small text. Neither title nor summary names a hotfix; `hotfix:` in the head is for the tools only.
 - **Only what a user can notice**, in their words. No client names, issue or record numbers, internal names or security details.
 - **Add an entry when the version is released**, never before: administrators see the newest entry as an available version. The source is
   the approved release note in the Asset Insider repo (`tools/help/whats-new-to-docs.mjs … --history`).

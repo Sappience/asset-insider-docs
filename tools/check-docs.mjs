@@ -151,6 +151,8 @@ for (const v of historyVersions()) {
     const e = parseHistory(text, (l, m) => err(f, l, m));
     if (!e.title || !e.summary || !e.changes.length) err(f, 0, 'an entry needs a title, a summary and at least one change');
     if (e.version !== v) err(f, 1, 'the version in the front matter is not the folder name');
+    const short = e.release + (+v.split('.')[2] ? '.' + +v.split('.')[2] : '');
+    if (e.title !== 'Asset Insider ' + short) err(f, 1, 'the title is "Asset Insider ' + short + '"');
     if (!/^\d+\.\d+$/.test(e.release)) err(f, 1, 'release (e.g. 27.2) is required');
     if (!/^\d{4}-\d{2}-\d{2}$/.test(e.date)) err(f, 1, 'date (YYYY-MM-DD) is required');
     if (/<!--|TODO|\bAIWO-|#\d{2,}/.test(text)) err(f, 0, 'comments, TODOs, record or issue numbers do not belong in a public entry');

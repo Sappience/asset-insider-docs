@@ -1,6 +1,6 @@
 ---
-title: Asset Insider 27.1 – versión 20271.0.2.0
-source-hash: d45e04222ea9
+title: Asset Insider 27.1.2
+source-hash: 5ace23161eb8
 version: 20271.0.2.0
 release: 27.1
 hotfix: 2
