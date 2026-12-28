@@ -122,9 +122,14 @@ The tabs of a transaction show its lines and what happened to it – for example
 
 ## Get help {#help}
 
-**The Help button.** Every list and form has a **Help** button in the command bar. It opens the **Help** panel on the right, at
-the topic of the screen you are on – for example *Assets* on an asset. The topic says what the screen is for, when to use it and
-how it works; for the steps, open the guide.
+**The Help button.** A question mark in a circle. You find it in two places:
+
+- in the **blue header**, at the top right – on every screen;
+- in the **command bar** of lists, forms and the tables on a form, with the text **Help**. Pages such as **Maintenance Plans** and
+  **Criticality Matrix** have it at the right end of their command bar; where there is little room, only the icon shows.
+
+Both open the **Help** panel on the right, at the topic of the screen you are on – for example *Assets* on an asset. The topic says
+what the screen is for, when to use it and how it works; for the steps, open the guide.
 
 - The **buttons under the search box** open the guides and videos about this screen. Blue buttons come from Asset Insider, white
   ones from your organisation.
@@ -132,8 +137,7 @@ how it works; for the steps, open the guide.
 - **←** goes back to the topic you came from, and the house icon opens the **Help Center**.
 - The headset icon – **Open a ticket in the Customer Portal** – is for a question the help doesn't answer.
 
-The panel stays open while you work; close it with **✕**. Pages such as **Maintenance Plans**, **Map** and **Timeline** have
-their own **Help** button with the same panel.
+The panel stays open while you work; close it with **✕**.
 
 ![The Help panel next to an asset form](img/help-pane.png)
 
@@ -189,7 +193,7 @@ Each guide walks through one process from start to end:
 |---|---|
 | Asset Insider isn't in your list of apps | You have no security role for it yet. Ask your administrator. |
 | A page or button you expect is missing | Your security role doesn't include it. Ask your administrator. |
-| The **Help** button is missing on a list or form | It may be under **⋮** (More commands) at the end of the command bar when the window is narrow. |
+| The **Help** button is missing on a list or form | It may be under **⋮** (More commands) at the end of the command bar when the window is narrow. The **Help** button in the blue header is always there. |
 | The **Help** panel says **No help for this screen yet** | Use **Search help** or open the **Help Center**, or ask in the Customer Portal. |
 | The app is still in the old language after a change | Reload the page (F5). If parts stay in English, that text isn't translated yet. |
 | The form doesn't save | Fill in the fields marked with a red asterisk; the message at the top of the form names them. |

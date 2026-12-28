@@ -2,7 +2,7 @@
 title: Guía de primeros pasos
 area: getting-started
 order: 1
-source-hash: ec6456afabff
+source-hash: 15dd46a04c71
 ---
 
 Esta guía es un recorrido de primer día por Asset Insider: abre la aplicación, se orienta en el mapa del sitio, trabaja con listas
@@ -132,9 +132,15 @@ de compra.
 
 ## Obtener ayuda {#help}
 
-**El botón Ayuda.** Cada lista y cada formulario tienen un botón **Ayuda** en la barra de comandos. Abre el panel **Ayuda** a la
-derecha, en el tema de la pantalla en la que está; por ejemplo, *Activos* en un activo. El tema explica para qué sirve la
-pantalla, cuándo usarla y cómo funciona; para los pasos, abra la guía.
+**El botón Ayuda.** Un signo de interrogación en un círculo. Está en dos sitios:
+
+- en la **barra azul superior**, a la derecha, en todas las pantallas;
+- en la **barra de comandos** de las listas, los formularios y las tablas de un formulario, con el texto **Ayuda**. En páginas como
+  **Planes de mantenimiento** y **Matriz de criticidad** está en el extremo derecho de la barra de comandos; donde hay poco
+  espacio, solo se ve el icono.
+
+Los dos abren el panel **Ayuda** a la derecha, en el tema de la pantalla en la que está; por ejemplo, *Activos* en un activo. El
+tema explica para qué sirve la pantalla, cuándo usarla y cómo funciona; para los pasos, abra la guía.
 
 - Los **botones bajo el cuadro de búsqueda** abren las guías y los vídeos sobre esta pantalla. Los botones azules son de Asset
   Insider; los blancos, de su organización.
@@ -142,8 +148,7 @@ pantalla, cuándo usarla y cómo funciona; para los pasos, abra la guía.
 - **←** vuelve al tema del que viene, y el icono de la casa abre el **Centro de ayuda**.
 - El icono de los auriculares, **Abrir un ticket en el Portal de clientes**, es para una pregunta que la ayuda no responde.
 
-El panel sigue abierto mientras trabaja; ciérrelo con **✕**. Páginas como **Planes de mantenimiento**, **Mapa** y **Cronología
-de activos** tienen su propio botón **Ayuda** con el mismo panel.
+El panel sigue abierto mientras trabaja; ciérrelo con **✕**.
 
 ![El panel Ayuda junto a un formulario de activo](img/help-pane.png)
 
@@ -201,7 +206,7 @@ Cada guía recorre un proceso de principio a fin:
 |---|---|
 | Asset Insider no está en su lista de aplicaciones | Todavía no tiene un rol de seguridad para ella. Pregunte a su administrador. |
 | Falta una página o un botón que espera | Su rol de seguridad no lo incluye. Pregunte a su administrador. |
-| Falta el botón **Ayuda** en una lista o un formulario | Puede estar en **⋮** (Más comandos), al final de la barra de comandos, cuando la ventana es estrecha. |
+| Falta el botón **Ayuda** en una lista o un formulario | Puede estar en **⋮** (Más comandos), al final de la barra de comandos, cuando la ventana es estrecha. El botón **Ayuda** de la barra azul superior siempre está ahí. |
 | El panel **Ayuda** dice **Todavía no hay ayuda para esta pantalla** | Use **Buscar en la ayuda** o abra el **Centro de ayuda**, o pregunte en el Portal del Cliente. |
 | La aplicación sigue en el idioma anterior después de un cambio | Vuelva a cargar la página (F5). Si algunas partes siguen en inglés, ese texto aún no está traducido. |
 | El formulario no se guarda | Rellene los campos marcados con un asterisco rojo; el mensaje de la parte superior del formulario los nombra. |
