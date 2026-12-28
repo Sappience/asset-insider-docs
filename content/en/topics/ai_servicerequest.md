@@ -71,7 +71,7 @@ Step by step: [What happens next](../guides/service-requests/index.md#next).
 
 | Service Request Status | Stage | Means |
 |---|---|---|
-| **Created** | Initiation, then Submition once the form has been opened (the stage name is spelled so in the app) | being written |
+| **Created** | Initiation, then Submission once the form has been opened | being written |
 | **Submitted** | Assessment | waiting for the maintenance team |
 | **In Progress** | In Progress | a work order has been created |
 | **Completed** | Completed | the work order is completed |

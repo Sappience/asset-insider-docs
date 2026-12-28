@@ -84,7 +84,7 @@ administrators.
 
 | Service Request Status | Stage | Means |
 |---|---|---|
-| **Created** | Submition | saved, not submitted yet |
+| **Created** | Submission | saved, not submitted yet |
 | **Submitted** | Assessment | waiting for the maintenance team |
 | **In Progress** | In Progress | a work order exists; open it from **Work Order** |
 | **Completed** | Completed | the work order is completed; **Completed On** shows when |

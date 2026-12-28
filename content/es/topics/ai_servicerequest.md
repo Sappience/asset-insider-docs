@@ -3,7 +3,7 @@ title: Solicitudes de servicio
 keys: [ai_servicerequest, ai_bpf_servicerequest, ai_servicecategory, ai_problemtype]
 area: service-requests
 order: 10
-source-hash: 6357b45427be
+source-hash: a70e0fa15c29
 ---
 
 Una solicitud de servicio informa de un problema o pide un servicio, normalmente para un activo. Abra las solicitudes de servicio

@@ -3,7 +3,7 @@ title: Заявки за услуга
 keys: [ai_servicerequest, ai_bpf_servicerequest, ai_servicecategory, ai_problemtype]
 area: service-requests
 order: 10
-source-hash: 6357b45427be
+source-hash: a70e0fa15c29
 ---
 
 Заявката за услуга съобщава за проблем или иска услуга – обикновено за актив. Отворете заявките за услуга от **Задачи → Заявки за

@@ -2,7 +2,7 @@
 title: Guía de solicitudes de servicio
 area: service-requests
 order: 10
-source-hash: 0499aac0cb12
+source-hash: 1350f7fada6a
 ---
 
 Esta guía sigue una solicitud de servicio de principio a fin: informa de un problema en un activo, envía la solicitud, el equipo
