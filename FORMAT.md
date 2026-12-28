@@ -38,7 +38,7 @@ The build publishes every frozen release and the current one:
 | `/<version>/<lang>/catalog.json` | the topics, guides and other pages with title, `area` and `order` – the app's Help Center builds its area tiles from it |
 | `/<version>/<lang>/links.json` | core link ids (`{#id}`) of that release and language, for customer overrides in the app |
 | `/history/<lang>.json` | the change history, newest first – what the app's What's new page reads |
-| `/<version>/<lang>/history.html` | the change history as a web page |
+| `/<version>/<lang>/history.html` | the change history as a web page, titled *What's new*: the same list, search and filters as in the app |
 | `/latest/…` | the newest frozen release (the current one until the first freeze) – for links outside the app |
 
 ## Topic file

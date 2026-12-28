@@ -98,6 +98,42 @@ figure.video figcaption { background: #fff; padding: 10px 14px; font-size: 15px;
 .toc a:hover { color: var(--link); }
 .toc a[aria-current] { color: var(--navy); font-weight: 600; border-left-color: var(--blue); }
 
+/* What's new (history.html) – as in the app: search, area and type filters, a card per version */
+input.wn-q, select.wn-area { padding: 8px 12px; border: 1.6px solid var(--border); border-radius: var(--radius); font: inherit; color: var(--text); background: #fff; min-width: 0; }
+input.wn-q { flex: 1 1 240px; max-width: 420px; }
+select.wn-area { flex: 0 1 260px; }
+input.wn-q:focus, select.wn-area:focus { border-color: var(--blue); outline: none; box-shadow: 0 0 0 3px rgba(0, 120, 249, .18); }
+.wn-tools { margin: 0 0 18px; }
+.wn-row { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 14px; margin-top: 12px; }
+.wn-types { display: flex; flex-wrap: wrap; gap: 8px; }
+.wn-chip { font: inherit; font-size: 15px; color: var(--navy); background: #fff; border: 1.6px solid var(--border); border-radius: 999px; padding: 3px 14px; cursor: pointer; }
+.wn-chip:hover { border-color: var(--blue); }
+.wn-chip[aria-pressed="true"] { background: var(--link); border-color: var(--link); color: #fff; }
+.wn-link { font: inherit; font-size: 15px; color: var(--link); background: none; border: 0; padding: 3px 2px; cursor: pointer; }
+.wn-link:hover { color: var(--blue); text-decoration: underline; }
+.wn-tools[hidden], .wn-link[hidden], .wn[hidden], .wn [hidden] { display: none; }
+.wn-none:empty { display: none; }
+.wn { border: 1px solid var(--border); border-radius: var(--radius); margin: 0 0 12px; background: #fff; box-shadow: 0 2px 10px rgba(16, 53, 91, .06); }
+.wn > summary { list-style: none; position: relative; cursor: pointer; padding: 13px 18px 13px 46px; border-radius: var(--radius); }
+.wn > summary::-webkit-details-marker { display: none; }
+.wn > summary::before { content: ""; position: absolute; left: 20px; top: 23px; width: 8px; height: 8px; border-right: 2px solid var(--muted); border-bottom: 2px solid var(--muted); transform: rotate(-45deg); transition: transform .15s; }
+.wn[open] > summary::before { transform: rotate(45deg); }
+.wn > summary:hover { background: var(--soft); }
+.wn h2 { font-size: 20px; margin: 0; }
+.wn-sub { margin: 2px 0 0; font-size: 14.5px; color: var(--muted); }
+.wn-counts b { font-weight: inherit; }
+.wn-counts > span:not(.last)::after { content: ", "; }
+.wn-body { padding: 0 18px 14px 46px; }
+.wn-about { margin: 4px 0 0; }
+.wn h3 { display: flex; align-items: center; gap: 8px; font-size: 16px; margin: 18px 0 4px; color: var(--kind); }
+.wn h3::before { content: ""; width: 9px; height: 9px; border-radius: 50%; background: var(--kind); }
+.wn-kind.new { --kind: #0b6a0b; } .wn-kind.improved { --kind: var(--link); } .wn-kind.fixed { --kind: #a4380b; } .wn-kind.removed { --kind: var(--muted); }
+.wn ul { list-style: none; margin: 0; padding: 0; }
+.wn li { display: grid; grid-template-columns: 170px minmax(0, 1fr); gap: 2px 16px; margin: 0; padding: 7px 0; border-top: 1px solid var(--line); }
+.wn li:first-child, .wn li.first { border-top: 0; }
+.wn-in { color: var(--muted); font-size: 14.5px; line-height: 1.85; }
+@media (max-width: 600px) { .wn > summary { padding-left: 38px; } .wn > summary::before { left: 14px; } .wn-body { padding: 0 16px 12px; } .wn li { grid-template-columns: minmax(0, 1fr); } .wn-in { line-height: 1.4; } }
+
 /* home page */
 .hero { margin: -28px -48px 8px; padding: 44px 48px 36px; background: linear-gradient(180deg, var(--soft), #fff); border-bottom: 1px solid var(--line); }
 .hero h1 { font-size: 42px; margin-top: 0; }
@@ -203,7 +239,7 @@ h3.sec-title { font-size: 14px; font-weight: 700; letter-spacing: .07em; text-tr
 
 /* print: the page only */
 @media print {
-  .top, .secnav, aside, .toc, .site-foot, .skip, .zoom, .page-foot a, .hero-search, figure.video { display: none !important; }
+  .top, .secnav, aside, .toc, .site-foot, .skip, .zoom, .wn-tools, .page-foot a, .hero-search, figure.video { display: none !important; }
   .wrap { display: block; }
   main { padding: 0; max-width: none; }
   body { font-size: 12pt; }

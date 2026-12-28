@@ -16,9 +16,12 @@ const UI = {
 };
 const ui = (lang) => UI[lang] || UI.en;
 const HISTORY_UI = {
-  en: { title: 'Change history', intro: 'What every version of Asset Insider delivered and fixed, the newest first. In the app, **Help Center → What’s new** shows the versions installed in your environment.', new: 'New', improved: 'Improved', fixed: 'Fixed', removed: 'Removed or replaced', version: 'version' },
-  bg: { title: 'История на промените', intro: 'Какво донесе и поправи всяка версия на Asset Insider, най-новата първа. В приложението **Помощен център → Какво ново** показва версиите, инсталирани във вашата среда.', new: 'Ново', improved: 'Подобрено', fixed: 'Поправено', removed: 'Премахнато или заменено', version: 'версия' },
-  es: { title: 'Historial de cambios', intro: 'Lo que cada versión de Asset Insider aportó y corrigió, la más reciente primero. En la aplicación, **Centro de ayuda → Novedades** muestra las versiones instaladas en su entorno.', new: 'Nuevo', improved: 'Mejorado', fixed: 'Corregido', removed: 'Eliminado o sustituido', version: 'versión' },
+  en: { title: 'What’s new', intro: 'What every version of Asset Insider brought and fixed, the newest first. In the app, **Help Center → What’s new** shows the versions installed in your environment.', new: 'New', improved: 'Improved', fixed: 'Fixed', removed: 'Removed or replaced', version: 'version',
+    search: 'Search the changes', area: 'Area', allAreas: 'All areas', types: 'Type of change', expand: 'Expand all', collapse: 'Collapse all', clear: 'Clear filters', none: 'No changes match. Change the filters or the search.' },
+  bg: { title: 'Какво ново', intro: 'Какво донесе и поправи всяка версия на Asset Insider, най-новата първа. В приложението **Помощен център → Какво ново** показва версиите, инсталирани във вашата среда.', new: 'Ново', improved: 'Подобрено', fixed: 'Поправено', removed: 'Премахнато или заменено', version: 'версия',
+    search: 'Търсене в промените', area: 'Област', allAreas: 'Всички области', types: 'Вид промяна', expand: 'Разгъване на всички', collapse: 'Свиване на всички', clear: 'Изчистване на филтрите', none: 'Няма съвпадащи промени. Променете филтрите или търсенето.' },
+  es: { title: 'Novedades', intro: 'Lo que cada versión de Asset Insider aportó y corrigió, la más reciente primero. En la aplicación, **Centro de ayuda → Novedades** muestra las versiones instaladas en su entorno.', new: 'Nuevo', improved: 'Mejorado', fixed: 'Corregido', removed: 'Eliminado o sustituido', version: 'versión',
+    search: 'Buscar en los cambios', area: 'Área', allAreas: 'Todas las áreas', types: 'Tipo de cambio', expand: 'Expandir todo', collapse: 'Contraer todo', clear: 'Borrar filtros', none: 'Ningún cambio coincide. Cambie los filtros o la búsqueda.' },
 };
 
 // last change of every content file, from git (repo path → YYYY-MM-DD); empty outside a git checkout (CI: fetch-depth 0)
@@ -118,7 +121,7 @@ function home({ title, intro, nav, lang, up }) {
   <div class="hero-search"><input class="q" type="search" placeholder="${esc(u.searchHelp)}" aria-label="${esc(u.searchHelp)}" data-results="hero-results" data-none="${esc(u.noResults)}"><ul id="hero-results" class="results" hidden></ul></div>
   <div class="cards">
     ${start ? `<a class="card start" href="${href(start.rel)}"><small>${esc(u.startHere)}</small><strong>${esc(start.title)}</strong><span>${esc(u.startText)}</span></a>` : ''}
-    ${whatsNew ? `<a class="card" href="${href(whatsNew.rel)}"><small>${esc(u.release)} ${esc(CONFIG.current)}</small><strong>${esc(whatsNew.title)}</strong></a>` : ''}
+    ${whatsNew ? `<a class="card" href="${href(whatsNew.rel)}"><small>${esc(whatsNew.small || `${u.release} ${CONFIG.current}`)}</small><strong>${esc(whatsNew.title)}</strong></a>` : ''}
   </div>
 </section>
 <h2 id="areas">${esc(u.areas)}</h2>
@@ -245,6 +248,29 @@ function historyPage(lang) {
   ].join('\n')).join('\n');
 }
 
+/** The same page for the site, as What's new in the app: search, area, types, a card per version (site.js filters; without scripts the cards still open and close). */
+function historyHtml(lang) {
+  const h = HISTORY_UI[lang] || HISTORY_UI.en;
+  const inline = (x) => marked.parseInline(x).replace(/<a href="(https?:\/\/[^"]+)"/g, '<a href="$1" target="_blank" rel="noopener"');
+  const all = history[lang].flatMap((e) => e.changes);
+  const areas = (CONFIG.areas || []).filter((id) => all.some((c) => c.area === id));
+  const count = (list, k) => list.filter((c) => c.type === k).length;
+  const types = HISTORY_TYPES.filter((k) => count(all, k));
+  const tools = `<div class="wn-tools" data-expand="${esc(h.expand)}" data-collapse="${esc(h.collapse)}" hidden>
+<div class="wn-row"><input class="wn-q" type="search" placeholder="${esc(h.search)}" aria-label="${esc(h.search)}"><select class="wn-area" aria-label="${esc(h.area)}"><option value="">${esc(h.allAreas)}</option>${areas.map((id) => `<option value="${id}">${esc(areaName(id, lang))}</option>`).join('')}</select></div>
+<div class="wn-row"><div class="wn-types" role="group" aria-label="${esc(h.types)}">${types.map((k) => `<button type="button" class="wn-chip" data-type="${k}" aria-pressed="false">${esc(h[k])} · <span>${count(all, k)}</span></button>`).join('')}</div><button type="button" class="wn-link wn-clear" hidden>${esc(h.clear)}</button><button type="button" class="wn-link wn-all">${esc(h.expand)}</button></div>
+</div>`;
+  const card = (e, i) => {
+    const kinds = HISTORY_TYPES.filter((k) => count(e.changes, k));
+    return `<details class="wn"${i ? '' : ' open'}>
+<summary><h2 id="v${e.version.replace(/\./g, '-')}">${esc(e.title)} <a class="anchor" href="#v${e.version.replace(/\./g, '-')}" aria-hidden="true" tabindex="-1">#</a></h2><p class="wn-sub"><time datetime="${e.date}">${esc(longDate(e.date, lang))}</time> · <span class="wn-counts">${kinds.map((k, n) => `<span data-type="${k}"${n === kinds.length - 1 ? ' class="last"' : ''}>${esc(h[k])}: <b>${count(e.changes, k)}</b></span>`).join('')}</span> · ${esc(h.version)} ${esc(e.version)}</p></summary>
+<div class="wn-body">${e.fallback ? `<p class="note">${esc(ui(lang).fallback)}</p>` : ''}<p class="wn-about">${inline(e.summary)}</p>
+${kinds.map((k) => `<section class="wn-kind ${k}" data-type="${k}"><h3>${esc(h[k])}</h3><ul>${e.changes.filter((c) => c.type === k).map((c) => `<li data-area="${c.area}"><span class="wn-in">${esc(areaName(c.area, lang))}</span><span>${inline(c.text)}</span></li>`).join('')}</ul></section>`).join('\n')}</div>
+</details>`;
+  };
+  return `<p>${inline(h.intro)}</p>\n${tools}\n<p class="wn-none" role="status"></p>\n<div class="wn-list" data-none="${esc(h.none)}">${history[lang].map(card).join('\n')}</div>`;
+}
+
 for (const t of list) {
   const en = walk(path.join(t.dir, CONFIG.master));
   for (const lang of CONFIG.languages) {
@@ -279,20 +305,20 @@ for (const t of list) {
       .filter((a) => a.guide || a.topics.length);
     nav.pages = [...nav.pages, ...nav.topics.filter((p) => !(CONFIG.areas || []).includes(p.area)).sort(byTitle)];
     const hist = history[lang].length && !docs.some((d) => d.rel === 'history.md') ? { rel: 'history.md', title: (HISTORY_UI[lang] || HISTORY_UI.en).title } : null;
-    if (hist) nav.pages.push(hist);
+    if (hist) nav.pages = [hist, ...nav.pages.filter((p) => p.rel !== 'whats-new.md' || docs.find((d) => d.rel === p.rel).meta.status !== 'sample')]; // a sample page never stands next to the real one
     // sections (docs.json, as the app's menu): a heading over their areas, plus pages such as What's new; pages in no section stay under More
     nav.sections = (CONFIG.sections || []).map((s) => ({ id: s.id, name: s.names?.[lang] || s.names?.en || s.id,
       areas: s.areas.map((id) => nav.areas.find((a) => a.id === id)).filter(Boolean),
       pages: (s.pages || []).map((r) => nav.pages.find((p) => p.rel === r)).filter(Boolean) })).filter((s) => s.areas.length || s.pages.length);
     const inSection = new Set(nav.sections.flatMap((s) => s.pages.map((p) => p.rel)));
     nav.pages = nav.pages.filter((p) => !inSection.has(p.rel));
-    nav.whatsNew = docs.find((d) => d.rel === 'whats-new.md') && { rel: 'whats-new.md', title: docs.find((d) => d.rel === 'whats-new.md').meta.title };
+    nav.whatsNew = hist ? { rel: hist.rel, title: hist.title, small: history[lang][0].title } : docs.find((d) => d.rel === 'whats-new.md') && { rel: 'whats-new.md', title: docs.find((d) => d.rel === 'whats-new.md').meta.title };
     nav.videos = docs.filter((d) => d.kind === 'guide' && /\]\(video\/[^)]+\.(webm|mp4)\)/.test(d.body))
       .map((d) => ({ rel: d.rel, name: d.meta.area ? areaName(d.meta.area, lang) : d.meta.title })).sort((a, b) => a.name.localeCompare(b.name, lang));
     if (hist) { // built into each release folder, so it opens inside that release's menu; not in catalog.json or the search index
       const body = historyPage(lang);
       fs.writeFileSync(path.join(out, hist.rel), stringify({ title: hist.title }, body), 'utf8');
-      fs.writeFileSync(path.join(out, 'history.html'), page({ title: hist.title, html: render(body), lang, version: t.version, rel: hist.rel, nav, meta: {}, depth: 0, updated: history[lang][0].date }), 'utf8');
+      fs.writeFileSync(path.join(out, 'history.html'), page({ title: hist.title, html: historyHtml(lang), lang, version: t.version, rel: hist.rel, nav, meta: {}, depth: 0, updated: history[lang][0].date }), 'utf8');
       count++;
     }
     const index = [], linkIds = {}, keyPages = {};

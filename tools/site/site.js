@@ -75,6 +75,74 @@
     if (v.readyState >= 1) show(); else v.addEventListener('loadedmetadata', show);
   });
 
+  // What's new: search, area and type filters over the version cards, as in the app
+  var tools = document.querySelector('.wn-tools');
+  if (tools) {
+    var each = function (list, f) { Array.prototype.forEach.call(list, f); };
+    var cards = document.querySelectorAll('.wn'), chips = tools.querySelectorAll('.wn-chip'), q = tools.querySelector('.wn-q'), area = tools.querySelector('.wn-area');
+    var all = tools.querySelector('.wn-all'), clear = tools.querySelector('.wn-clear'), none = document.querySelector('.wn-none'), noneText = document.querySelector('.wn-list').getAttribute('data-none');
+    var fold = function (s) { return s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase(); };
+    each(cards, function (c) { each(c.querySelectorAll('li'), function (li) { li.wnText = fold(li.textContent + ' ' + c.querySelector('summary').textContent); }); });
+    var shown = function () { return Array.prototype.filter.call(cards, function (c) { return !c.hidden; }); };
+    var label = function () {
+      var list = shown();
+      all.hidden = list.length < 2;
+      all.textContent = tools.getAttribute(list.every(function (c) { return c.open; }) ? 'data-collapse' : 'data-expand');
+    };
+    var filter = function () {
+      var words = fold(q.value).split(/\s+/).filter(Boolean), on = [], total = {};
+      each(chips, function (b) { if (b.getAttribute('aria-pressed') === 'true') on.push(b.getAttribute('data-type')); });
+      var active = !!(words.length || area.value || on.length);
+      each(cards, function (c, i) {
+        var hits = 0, last = null;
+        each(c.querySelectorAll('.wn-kind'), function (s) {
+          var k = s.getAttribute('data-type'), n = 0;
+          each(s.querySelectorAll('li'), function (li) {
+            li.hidden = !((!area.value || li.getAttribute('data-area') === area.value) && words.every(function (w) { return li.wnText.indexOf(w) >= 0; }));
+            li.classList.toggle('first', !li.hidden && !n);
+            if (!li.hidden) n++;
+          });
+          total[k] = (total[k] || 0) + n;
+          if (on.length && on.indexOf(k) < 0) n = 0;
+          s.hidden = !n;
+          hits += n;
+          var count = c.querySelector('.wn-counts [data-type="' + k + '"]');
+          count.hidden = !n;
+          count.classList.remove('last');
+          count.querySelector('b').textContent = n;
+          if (n) last = count;
+        });
+        if (last) last.classList.add('last');
+        c.hidden = !hits;
+        c.querySelector('.wn-about').hidden = active;
+        c.open = active || !i;
+      });
+      each(chips, function (b) { b.querySelector('span').textContent = total[b.getAttribute('data-type')] || 0; });
+      clear.hidden = !active;
+      none.textContent = shown().length ? '' : noneText;
+      label();
+    };
+    q.addEventListener('input', filter);
+    area.addEventListener('change', filter);
+    each(chips, function (b) { b.addEventListener('click', function () { b.setAttribute('aria-pressed', b.getAttribute('aria-pressed') === 'true' ? 'false' : 'true'); filter(); }); });
+    clear.addEventListener('click', function () { q.value = ''; area.value = ''; each(chips, function (b) { b.setAttribute('aria-pressed', 'false'); }); filter(); q.focus(); });
+    all.addEventListener('click', function () { var open = !shown().every(function (c) { return c.open; }); each(shown(), function (c) { c.open = open; }); label(); });
+    each(cards, function (c) { c.addEventListener('toggle', label); });
+    // a link to a version opens its card; a filter that hides it is cleared
+    var target = function () {
+      var h = location.hash && document.getElementById(decodeURIComponent(location.hash.slice(1))), c = h && h.closest('.wn');
+      if (!c) return;
+      if (c.hidden) clear.click();
+      c.open = true;
+      h.scrollIntoView();
+    };
+    window.addEventListener('hashchange', target);
+    window.addEventListener('beforeprint', function () { each(cards, function (c) { c.open = true; }); });
+    tools.hidden = false;
+    filter();
+    target();
+  }
+
   // "On this page": mark the section in view
   var links = document.querySelectorAll('.toc a');
   if (links.length && 'IntersectionObserver' in window) {
