@@ -58,7 +58,7 @@ The two ways differ in two points:
 | | By hand | By a maintenance plan |
 |---|---|---|
 | Due date | start date plus **Expected Duration**; weekends and [non-working days](ai_workordertype.md#non-working-days) are skipped. A due date that is already filled in stays | calendar time, counted from the date of the plan's action; weekends and non-working days aren't skipped |
-| *Select Parameter* | the **default** value of the parameter | the **asset's own** value of the parameter |
+| *Select Parameter* | the **asset's own** value of the parameter; when the asset has none, the parameter's **default** value | the **asset's own** value of the parameter; when the asset has none, the field stays empty |
 
 ### Changing a template {#changes}
 
@@ -69,6 +69,8 @@ and completed tasks, people who have begun and items that have been moved stay. 
 To take over a changed template, clear the field, save, and choose the template again.
 
 A task template can be shared. A change to it reaches every work order template that uses it.
+
+Inactive task, assignee and item templates are not copied to new work orders. Deactivate one to leave it out without deleting it.
 
 ## What it changes {#effects}
 
@@ -105,8 +107,8 @@ than *Service*.
 
 ### Work Order Type, Priority and Description {#general}
 
-**Work Order Type** and **Work Order Priority** are required. When a user chooses the template, the work order also takes over
-**Report As Downtime** from the [type](ai_workordertype.md#work-order-types). **Work Order Description** tells the person who does the
+**Work Order Type** and **Work Order Priority** are required. The work order also takes over **Report As Downtime**
+from the [type](ai_workordertype.md#work-order-types), by hand and from a maintenance plan. **Work Order Description** tells the person who does the
 work what the job is about; leave the single steps to the tasks.
 
 ### Expected Duration {#duration}

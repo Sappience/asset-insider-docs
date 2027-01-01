@@ -3,7 +3,7 @@ title: Plantillas de órdenes de trabajo
 keys: [ai_workordertemplate, ai_tasktemplate, ai_assigneetemplate, ai_itemtemplate, ai_pipelinetemplate]
 area: maintenance
 order: 40
-source-hash: 77b0616b6e50
+source-hash: e904d2d4d137
 ---
 
 Una plantilla describe un trabajo estándar una sola vez, para que cada orden de trabajo de ese trabajo empiece igual: el tipo, las
@@ -63,7 +63,7 @@ Las dos maneras se diferencian en dos puntos:
 | | A mano | Con un plan de mantenimiento |
 |---|---|---|
 | Fecha de vencimiento | fecha de inicio más **Duración esperada**; se omiten los fines de semana y los [días no laborables](ai_workordertype.md#non-working-days). Una fecha de vencimiento ya rellenada se conserva | tiempo de calendario, contado desde la fecha de la acción del plan; los fines de semana y los días no laborables no se omiten |
-| *Seleccionar parámetro* | el valor **predeterminado** del parámetro | el valor **propio del activo** para el parámetro |
+| *Seleccionar parámetro* | el valor **propio del activo** para el parámetro; si el activo no lo tiene, el valor **predeterminado** del parámetro | el valor **propio del activo** para el parámetro; si el activo no lo tiene, el campo queda vacío |
 
 ### Cambiar una plantilla {#changes}
 
@@ -75,6 +75,9 @@ tareas empezadas y completadas, las personas que ya han comenzado y los artícul
 que ya tiene no cambia nada. Para tomar una plantilla cambiada, vacíe el campo, guarde y elija la plantilla de nuevo.
 
 Una plantilla de tarea se puede compartir. Un cambio en ella llega a todas las plantillas de órdenes de trabajo que la usan.
+
+Las plantillas inactivas de tareas, asignados y artículos no se copian a las órdenes de trabajo nuevas. Desactive una para dejarla fuera
+sin eliminarla.
 
 ## Qué cambia {#effects}
 
@@ -111,8 +114,8 @@ El nombre. Los usuarios y los planes de mantenimiento eligen la plantilla por é
 
 ### Tipo de orden de trabajo, prioridad y descripción {#general}
 
-**Tipo de orden de trabajo** y **Prioridad de la orden de trabajo** son obligatorios. Cuando un usuario elige la plantilla, la orden
-de trabajo también toma **Informar como inactividad** del [tipo](ai_workordertype.md#work-order-types). **Descripción de la orden de
+**Tipo de orden de trabajo** y **Prioridad de la orden de trabajo** son obligatorios. La orden de trabajo también toma
+**Informar como inactividad** del [tipo](ai_workordertype.md#work-order-types), a mano y con un plan de mantenimiento. **Descripción de la orden de
 trabajo** dice a quien hace el trabajo de qué se trata; deje los pasos sueltos para las tareas.
 
 ### Duración esperada {#duration}

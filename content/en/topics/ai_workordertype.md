@@ -41,8 +41,8 @@ The name users pick. Name the kind of work, not the asset or the reason: *Repair
 
 ### Report As Downtime {#type-downtime}
 
-Marks work orders of this type as downtime; a work order takes the value from its type when a user chooses the type, and it can be
-changed there. Choose it for work during which the asset can't be used, such as a repair. Leave it off for a visual inspection. See
+Marks work orders of this type as downtime; a work order takes the value from its type when a user chooses the type or a
+maintenance plan creates the order, and it can be changed there. Choose it for work during which the asset can't be used, such as a repair. Leave it off for a visual inspection. See
 [Report As Downtime](ai_workorder.md#downtime).
 
 ### Description {#type-description}
@@ -138,6 +138,8 @@ Specific*) and **Date**.
 When Asset Insider works out a duration in days – of a work order, a task or a pipeline – it skips weekends and the days in this list.
 A job of three days that starts on Thursday morning ends on Tuesday morning; when the Monday is a holiday, it ends on Wednesday
 morning.
+
+Only active entries count: a deactivated day is a working day again.
 
 Work orders created by a maintenance plan are the exception: their due date is counted in calendar days.
 

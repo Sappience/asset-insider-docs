@@ -3,7 +3,7 @@ title: Parámetros
 keys: [ai_parameter, ai_parametervalue, ai_parametertogroup, ai_parametertocategory, ai_dropdownoption, ai_multiplevaluesparameter, ai_dynamicparameter, ai_unitofmeasure, parameters-panel]
 area: custom-parameters
 order: 10
-source-hash: 007bb3e01fbd
+source-hash: 56f613abe363
 ---
 
 Los parámetros son sus propios campos: cualquier dato que quiera registrar sobre activos, empresas, ubicaciones o personas y para el
@@ -248,7 +248,8 @@ Para un parámetro dinámico, elija qué cifra de sus lecturas se usa: último v
 ### Cuándo se recalcula {#calculation-update}
 
 El valor se vuelve a calcular cada vez que se guarda el valor o una lectura de uno de sus lados. Nadie puede escribir encima. Ambos lados
-necesitan un valor, y dividir entre cero deja el resultado vacío.
+necesitan un valor: cuando se vacía el valor de uno, el resultado también se vacía. Dividir entre cero también deja el resultado
+vacío.
 
 *Ejemplo:* un SAI tiene **Load** (dinámico, en kW) y **Capacity** (estático, en kW). Un cálculo con la última carga notificada ÷ la
 capacidad da 0,72 para una carga de 36 y una capacidad de 50. Con la siguiente lectura, de 40, pasa a 0,8.

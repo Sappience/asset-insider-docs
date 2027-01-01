@@ -241,7 +241,7 @@ For a dynamic parameter, choose which figure of its readings to use: last report
 ### When it is recalculated {#calculation-update}
 
 The value is worked out again whenever the value or a reading of one of its sides is saved. Nobody can type over it. Both sides
-need a value, and dividing by zero leaves the result empty.
+need a value: when the value of one is emptied, the result is emptied too. Dividing by zero also leaves the result empty.
 
 *Example:* a UPS has **Load** (dynamic, in kW) and **Capacity** (static, in kW). A calculation with the last reported load ÷ the
 capacity gives 0.72 for a load of 36 and a capacity of 50. With the next reading of 40 it becomes 0.8.

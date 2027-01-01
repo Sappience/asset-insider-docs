@@ -3,7 +3,7 @@ title: Ajustes de mantenimiento
 keys: [ai_workordertype, ai_maintenancetype, ai_role, ai_failuretype, ai_failurecause, ai_failureaction, ai_resolution, ai_rootcause, ai_nonworkingday]
 area: maintenance
 order: 50
-source-hash: 4031423047eb
+source-hash: 7bebd14693fa
 shape: setup
 ---
 
@@ -46,7 +46,7 @@ El nombre que eligen los usuarios. Nombre la clase de trabajo, no el activo ni e
 ### Informar como inactividad {#type-downtime}
 
 Marca las órdenes de trabajo de este tipo como inactividad; una orden de trabajo toma el valor de su tipo cuando un usuario elige el
-tipo, y allí se puede cambiar. Elíjalo para trabajos durante los que no se puede usar el activo, como una reparación. Déjelo
+tipo o un plan de mantenimiento crea la orden, y allí se puede cambiar. Elíjalo para trabajos durante los que no se puede usar el activo, como una reparación. Déjelo
 desactivado para una inspección visual. Vea [Informar como inactividad](ai_workorder.md#downtime).
 
 ### Descripción {#type-description}
@@ -142,6 +142,8 @@ las unidades que dependen de ella.
 Cuando Asset Insider calcula una duración en días – de una orden de trabajo, una tarea o un pipeline – omite los fines de semana y
 los días de esta lista. Un trabajo de tres días que empieza el jueves por la mañana termina el martes por la mañana; cuando el lunes
 es festivo, termina el miércoles por la mañana.
+
+Solo cuentan las entradas activas: un día desactivado vuelve a ser laborable.
 
 Las órdenes de trabajo que crea un plan de mantenimiento son la excepción: su fecha de vencimiento se cuenta en días naturales.
 
