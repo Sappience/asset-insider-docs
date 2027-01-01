@@ -3,7 +3,7 @@ title: Órdenes de compra
 keys: [ai_purchaseorder, ai_purchaseorderitem, ai_purchaseorderline, new_purchaseorder]
 area: purchase-orders
 order: 10
-source-hash: 7f3cb78dea5b
+source-hash: 75b6872433eb
 ---
 
 Una orden de compra compra activos y artículos a un proveedor y los entrega en una ubicación. Abra las órdenes de compra desde
@@ -62,8 +62,7 @@ Una etapa no se puede devolver atrás.
 
 Si se aplica una [política de aprobación](ai_approvalpolicy.md) a la ubicación de destino (y a la categoría), la orden muestra
 **Sujeto de aprobación** y usted activa **Enviar para aprobación**. Una orden aprobada sigue hacia el proveedor. Una orden de
-compra rechazada se cancela. Sin respuesta a tiempo también se cancela, salvo con aprobadores en paralelo: entonces sigue abierta
-y puede enviarla de nuevo.
+compra rechazada se cancela. Sin respuesta en 28 días también se cancela.
 
 ### Confirmación del proveedor {#confirmation}
 
@@ -87,7 +86,7 @@ partes. Ambos se pueden repartir entre varios días y personas. Vea [Recibir act
 | Se recibe un activo | se crea el activo, con su garantía y un coste de adquisición |
 | Se reciben artículos | la cantidad se suma al inventario disponible |
 | Se ha recibido todo | la orden queda recibida por completo y *Entregado*, y pasa a ser de solo lectura |
-| La orden se rechaza, o los aprobadores secuenciales no responden a tiempo | la orden queda *Cancelada* y pasa a ser de solo lectura |
+| La orden se rechaza, o los aprobadores no responden en 28 días | la orden queda *Cancelada* y pasa a ser de solo lectura |
 
 Si la orden procede de una solicitud de activo, cada línea de la solicitud recibe su activo y se completa en cuanto se recibe ese
 activo.
@@ -212,7 +211,7 @@ artículos con sus cantidades y precios. La pestaña **Aprobadores** muestra a q
 | *Enviado* | se ha preguntado a los aprobadores; la orden espera |
 | *Aprobado* | se rellena la fecha de aprobación; la orden se puede confirmar |
 | *Rechazado* | un aprobador dijo que no; la orden se cancela |
-| *Tiempo agotado* | no hubo respuesta a tiempo; la orden se cancela o, con aprobadores en paralelo, puede enviarla de nuevo |
+| *Tiempo agotado* | no hubo respuesta en 28 días; la orden se cancela |
 | *No se encontraron aprobadores* | la política no encontró a nadie a quien preguntar; corrija la política y envíe de nuevo |
 
 ### Confirmado por proveedor {#confirmed}

@@ -2,7 +2,7 @@
 title: Guía de aprobaciones
 area: approvals
 order: 10
-source-hash: 373c7c7b011e
+source-hash: 4f2b2b3d6d9a
 ---
 
 Esta guía muestra cómo configurar las aprobaciones y cómo pasa por ellas una transacción: crea una política de aprobación, añade
@@ -93,10 +93,11 @@ Se pregunta a los aprobadores enseguida.
 | **Enviado** | se ha preguntado a los aprobadores |
 | **Aprobado** | todos los necesarios han aprobado; **Fecha de aprobación** muestra cuándo, y la transacción sigue |
 | **Rechazado** | un aprobador ha rechazado; la transacción se cancela |
-| **Tiempo agotado** | no hubo respuesta a tiempo; normalmente la transacción se cancela |
+| **Tiempo agotado** | no hubo respuesta en 28 días; normalmente la transacción se cancela |
 | **No se encontraron aprobadores** | la política no encontró a nadie a quien preguntar |
 
-La pestaña **Aprobadores** muestra a quién se preguntó, en qué orden y qué respondió.
+La pestaña **Aprobadores** muestra a quién se preguntó, en qué orden y qué respondió. Si envía la transacción de nuevo, muestra solo
+los aprobadores del último envío.
 
 ![La pestaña Aprobadores de una orden de compra](img/approvers-tab.png)
 
@@ -117,5 +118,5 @@ Para pasar una solicitud abierta a otra persona (por ejemplo, durante unas vacac
 |---|---|
 | **No se encontraron aprobadores** | La política no tiene aprobadores activos, o el rol no tiene a nadie en la unidad de negocio de la ubicación. Añada o corrija los aprobadores en **Usuarios de aprobación** y envíe la transacción de nuevo. |
 | La transacción no tiene **Política de aprobación** | Ninguna política coincide con el proceso, la ubicación y la categoría. Revise **Proceso**, **Tipo de política**, **Aplicar política** y **Categoría** de la política, y que esté activa. |
-| **Tiempo agotado** | Nadie respondió a tiempo. Compruebe que los aprobadores ven Aprobaciones de Power Automate y luego cree o envíe la transacción de nuevo. |
+| **Tiempo agotado** | Nadie respondió en 28 días. Compruebe que los aprobadores ven Aprobaciones de Power Automate y luego cree la transacción de nuevo. Un arrendamiento/alquiler que sigue abierto se puede enviar de nuevo. |
 | **Rechazado** | Lea el comentario del aprobador en la pestaña **Aprobadores**. Corrija lo que se pidió y cree una nueva transacción. |

@@ -59,7 +59,7 @@ A stage can't be moved back.
 
 When an [approval policy](ai_approvalpolicy.md) applies to the ship-to location (and category), the order shows **Subject of
 Approval** and you set **Send for Approval**. An approved order goes on to the vendor. A rejected purchase order is canceled.
-Without an answer in time it is canceled too, except with parallel approvers: then it stays open and you can send it again.
+Without an answer within 28 days it is canceled too.
 
 ### Vendor confirmation {#confirmation}
 
@@ -82,7 +82,7 @@ be spread over days and people. See [Receive assets](#receive-assets) and [Recei
 | An asset is received | the asset is created, with its warranty and an acquisition cost |
 | Items are received | the quantity is added to the available stock |
 | Everything is received | the order is fully received and *Delivered*, and becomes read-only |
-| The order is rejected, or sequential approvers don't answer in time | the order is *Canceled* and becomes read-only |
+| The order is rejected, or the approvers don't answer within 28 days | the order is *Canceled* and becomes read-only |
 
 When the order came from an asset request, each request line gets its asset and is completed as soon as that asset is received.
 
@@ -204,7 +204,7 @@ their quantities and prices. The **Approvers** tab shows who was asked and what 
 | *Submitted* | the approvers have been asked; the order waits |
 | *Approved* | the approval date is filled in; the order can be confirmed |
 | *Rejected* | an approver said no; the order is canceled |
-| *Timed Out* | no answer in time; the order is canceled, or with parallel approvers you can send it again |
+| *Timed Out* | no answer within 28 days; the order is canceled |
 | *No Approvers Found* | the policy found nobody to ask; fix the policy and send again |
 
 ### Confirmed by vendor {#confirmed}

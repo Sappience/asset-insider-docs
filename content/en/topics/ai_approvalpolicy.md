@@ -68,10 +68,11 @@ On the transaction, set **Send for Approval**. **Approval Status** then shows:
 | **Submitted** | the approvers have been asked |
 | **Approved** | everyone needed approved; the transaction goes on |
 | **Rejected** | an approver rejected; the transaction is canceled |
-| **Timed Out** | no answer in time; the transaction is usually canceled |
+| **Timed Out** | no answer within 28 days; the transaction is usually canceled |
 | **No Approvers Found** | the policy found nobody to ask; fix the policy and send again |
 
-The **Approvers** tab of the transaction lists who was asked and their answer.
+The **Approvers** tab of the transaction lists who was asked and their answer. After the transaction is sent again, it lists only
+the approvers of the latest send.
 
 ### Answer an approval {#respond}
 
@@ -90,9 +91,9 @@ What happens to the transaction after the answer:
 | Process | Approved | Rejected | No answer in time |
 |---|---|---|---|
 | Asset request | can be processed | canceled | canceled |
-| Purchase order | goes to the next stage | canceled | with parallel approvers you can send it again; with sequential ones it is canceled |
+| Purchase order | goes to the next stage | canceled | canceled |
 | Transfer order | *Prepared*, ready to ship | canceled | canceled |
-| Lease/rent | can be submitted | canceled | as a purchase order |
+| Lease/rent | can be submitted | canceled | with parallel approvers you can send it again; with sequential ones it is canceled |
 | Disposal | *In Progress* | canceled | canceled |
 
 A canceled disposal frees its asset again.
@@ -254,6 +255,12 @@ goes to the end. Requests that were already sent don't change.
 **Approval Date** is filled in when the transaction is approved. A rejected transaction can't be sent again: read the comment on
 the **Approvers** tab and create a new one. After *No Approvers Found*, **Send for Approval** goes back to *No*, so you can send
 it again once the policy has approvers. When the transaction is canceled while it waits, the approval stops.
+
+The approvers have 28 days to answer, counted from the moment the transaction was sent – for all of them together, also when they
+are asked one after the other. Then **Approval Status** becomes *Timed Out*.
+
+Each time you send a transaction, the approval starts from the beginning: the current approvers of the policy are asked, and the
+**Approval Date** of an earlier approval is cleared.
 
 ### Reassign To {#reassign}
 

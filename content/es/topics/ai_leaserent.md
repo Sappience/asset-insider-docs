@@ -3,7 +3,7 @@ title: Arrendamiento y alquiler
 keys: [ai_leaserent, ai_leaserentitem, ai_leaserentline, new_leaserent, ai_contract]
 area: purchase-orders
 order: 30
-source-hash: 35408fc0e928
+source-hash: fe3fa92e31f6
 ---
 
 Un arrendamiento/alquiler registra activos que usted arrienda o alquila a otra parte, o que alquila a un cliente, con el contrato
@@ -206,7 +206,7 @@ Es posible una vez firmado el contrato y no se puede deshacer. El activo recibe 
 ### Aprobación {#approval}
 
 Cuando se aplica una [política de aprobación](ai_approvalpolicy.md#matching) para *Arrendamiento/alquiler*, el arrendamiento/alquiler
-muestra **Sujeto de aprobación** y no se puede enviar antes de que se apruebe. Si se rechaza, se cancela. Si nadie responde a tiempo,
+muestra **Sujeto de aprobación** y no se puede enviar antes de que se apruebe. Si se rechaza, se cancela. Si nadie responde en 28 días,
 **Enviar para aprobación** vuelve a *No* y puede enviarlo de nuevo, salvo que la política tenga aprobadores secuenciales a los que se
 estaba preguntando: entonces se cancela.
 

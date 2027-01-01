@@ -3,7 +3,7 @@ title: Políticas de aprobación
 keys: [ai_approvalpolicy, ai_approvaluser, ai_approver, approvals]
 area: approvals
 order: 10
-source-hash: 45f59d96003e
+source-hash: f11374b94edb
 ---
 
 Una política de aprobación dice quién debe aprobar una transacción antes de que siga adelante. Las políticas se configuran en
@@ -73,10 +73,11 @@ En la transacción, active **Enviar para aprobación**. **Estado de aprobación*
 | **Enviado** | se ha preguntado a los aprobadores |
 | **Aprobado** | todos los necesarios han aprobado; la transacción sigue |
 | **Rechazado** | un aprobador ha rechazado; la transacción se cancela |
-| **Tiempo agotado** | no hubo respuesta a tiempo; normalmente la transacción se cancela |
+| **Tiempo agotado** | no hubo respuesta en 28 días; normalmente la transacción se cancela |
 | **No se encontraron aprobadores** | la política no encontró a nadie a quien preguntar; corrija la política y envíela de nuevo |
 
-La pestaña **Aprobadores** de la transacción muestra a quién se preguntó y qué respondió.
+La pestaña **Aprobadores** de la transacción muestra a quién se preguntó y qué respondió. Si la transacción se envía de nuevo,
+muestra solo los aprobadores del último envío.
 
 ### Responder a una aprobación {#respond}
 
@@ -96,9 +97,9 @@ Qué ocurre con la transacción después de la respuesta:
 | Proceso | Aprobado | Rechazado | Sin respuesta a tiempo |
 |---|---|---|---|
 | Solicitud de activo | se puede tramitar | cancelada | cancelada |
-| Orden de compra | pasa a la etapa siguiente | cancelada | con aprobadores en paralelo puede enviarla de nuevo; con secuenciales se cancela |
+| Orden de compra | pasa a la etapa siguiente | cancelada | cancelada |
 | Orden de transferencia | *Preparado*, lista para enviar | cancelada | cancelada |
-| Arrendamiento/alquiler | se puede enviar | cancelado | como una orden de compra |
+| Arrendamiento/alquiler | se puede enviar | cancelado | con aprobadores en paralelo puede enviarlo de nuevo; con secuenciales se cancela |
 | Enajenación | *En progreso* | cancelada | cancelada |
 
 Una enajenación cancelada vuelve a dejar libre su activo.
@@ -262,6 +263,12 @@ secuencial pasa al final. Las solicitudes que ya se enviaron no cambian.
 comentario en la pestaña **Aprobadores** y cree una nueva. Después de *No se encontraron aprobadores*, **Enviar para aprobación** vuelve a
 *No*, así que puede enviarla de nuevo cuando la política tenga aprobadores. Si la transacción se cancela mientras espera, la aprobación se
 detiene.
+
+Los aprobadores tienen 28 días para responder desde el envío de la transacción, en total para todos, también cuando se les pregunta
+uno tras otro. Después, **Estado de aprobación** pasa a *Tiempo agotado*.
+
+Cada vez que envía una transacción, la aprobación empieza desde el principio: se pregunta a los aprobadores actuales de la política y
+se borra la **Fecha de aprobación** de una aprobación anterior.
 
 ### Reasignar a {#reassign}
 

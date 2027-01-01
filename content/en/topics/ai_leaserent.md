@@ -204,7 +204,7 @@ Possible once the contract is signed, and can't be undone. The asset gets a *Rec
 ### Approval {#approval}
 
 When an [approval policy](ai_approvalpolicy.md#matching) for *Leasing/Renting* applies, the lease/rent shows **Subject of
-Approval** and can't be submitted before it is approved. When it is rejected, it is canceled. When nobody answers in time,
+Approval** and can't be submitted before it is approved. When it is rejected, it is canceled. When nobody answers within 28 days,
 **Send for Approval** goes back to *No* and you can send it again – unless the policy has sequential approvers who were being
 asked: then it is canceled.
 

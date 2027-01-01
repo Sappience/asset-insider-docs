@@ -86,10 +86,11 @@ The approvers are asked at once.
 | **Submitted** | the approvers have been asked |
 | **Approved** | everyone needed approved; **Approval Date** shows when, and the transaction goes on |
 | **Rejected** | an approver rejected; the transaction is canceled |
-| **Timed Out** | no answer in time; the transaction is usually canceled |
+| **Timed Out** | no answer within 28 days; the transaction is usually canceled |
 | **No Approvers Found** | the policy found nobody to ask |
 
-The **Approvers** tab lists who was asked, in which order, and their answer.
+The **Approvers** tab lists who was asked, in which order, and their answer. After you send the transaction again, it lists only the
+approvers of the latest send.
 
 ![The Approvers tab of a purchase order](img/approvers-tab.png)
 
@@ -109,5 +110,5 @@ To hand an open request to someone else – for example during a holiday – ope
 |---|---|
 | **No Approvers Found** | The policy has no active approvers, or the role has nobody in the location's business unit. Add or fix the approvers in **Approval Users**, then send the transaction again. |
 | No **Approval Policy** on the transaction | No policy matches the process, location and category. Check the policy's **Process**, **Policy Type**, **Policy Apply** and **Category**, and that it is active. |
-| **Timed Out** | Nobody answered in time. Check that the approvers can see Power Automate Approvals, then create or send the transaction again. |
+| **Timed Out** | Nobody answered within 28 days. Check that the approvers can see Power Automate Approvals, then create the transaction again. A lease/rent that is still open can be sent again. |
 | **Rejected** | Read the approver's comment on the **Approvers** tab. Fix what was asked and create a new transaction. |
