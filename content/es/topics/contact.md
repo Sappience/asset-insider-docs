@@ -3,7 +3,7 @@ title: Personas
 keys: [contact]
 area: master-data
 order: 40
-source-hash: 15786965d96f
+source-hash: 6377d6f24e9f
 shape: setup
 ---
 
@@ -84,7 +84,8 @@ persona.
 El vínculo funciona desde los dos lados: también se puede hacer en el usuario, y el otro registro lo sigue. Cuando la persona o el
 usuario ya están vinculados a otro, la aplicación rechaza el vínculo e indica el otro registro; quite primero ese vínculo.
 
-Cuando elige otro usuario, los activos pasan al nuevo y termina el acceso compartido del anterior.
+Cuando elige otro usuario, los activos pasan al nuevo y termina el acceso compartido del anterior. Cuando vacía
+**Usuario del sistema**, también termina el acceso compartido, pero el propietario de los activos no cambia.
 
 ### Asociar usuario para muchas personas {#associate-user}
 

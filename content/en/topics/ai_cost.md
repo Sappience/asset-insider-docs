@@ -145,7 +145,8 @@ burden any asset until a filter is fitted.
 
 - When the contract is signed, the down payment is booked for each asset, if there is one.
 - From then on the app checks every day whether the next payment is due. If it is, it books an instalment for each asset and moves the
-  next payment forward by the payment frequency: a week, or 1, 3, 6 or 12 months.
+  next payment forward by the payment frequency: a week, or 1, 3, 6 or 12 months, counted from the due date. The instalment is
+  dated on the due date. Missed payments are booked one a day until the contract has caught up.
 - On the end date the contract becomes *Expired* and the instalments stop.
 
 Whether it is a cost or revenue depends on the contract: you pay for what you lease, and receive for what you rent out.

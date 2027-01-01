@@ -3,7 +3,7 @@ title: Arrendamiento y alquiler
 keys: [ai_leaserent, ai_leaserentitem, ai_leaserentline, new_leaserent, ai_contract]
 area: purchase-orders
 order: 30
-source-hash: fe3fa92e31f6
+source-hash: 72db6f983898
 ---
 
 Un arrendamiento/alquiler registra activos que usted arrienda o alquila a otra parte, o que alquila a un cliente, con el contrato
@@ -63,8 +63,8 @@ centro de costes y un tipo de transacción. Cada artículo recibe una **Línea d
 | **Contrato firmado** | el contrato está firmado; los activos se actualizan |
 | **Etapa de entrega** | se entregan los activos |
 
-En un alquiler, **Enviar** reserva los activos de las líneas; si uno no se puede reservar, el envío se deshace. Un arrendamiento no
-reserva nada.
+En un alquiler, **Enviar** reserva los activos de las líneas; si uno no se puede reservar, no se reserva ninguno y el envío se
+deshace. Los activos nuevos no tienen nada que reservar. Un arrendamiento no reserva nada.
 
 ### Entrega y pagos {#delivery}
 
@@ -214,8 +214,8 @@ estaba preguntando: entonces se cancela.
 
 Es posible cuando cada línea está completa: un activo en cada línea al alquilar a otros, un activo o un número de serie en los demás
 casos, y los cuatro importes en un arrendamiento. En un alquiler, los activos de las líneas pasan entonces a *Reservado* con la reserva
-*Arrendamiento/Alquiler*. Si **Enviar** vuelve a *No*, otra transacción retiene un activo de una línea, o ninguna de las líneas tiene un
-activo existente.
+*Arrendamiento/Alquiler*. Si **Enviar** vuelve a *No*, otra transacción retiene un activo de una línea – entonces no se reserva ninguno de
+los activos – o no hay líneas. Un alquiler solo con activos nuevos se puede enviar.
 
 ### Contrato firmado {#signed-contract}
 
@@ -228,7 +228,10 @@ deshacer.
 
 **Frecuencia de pago** es *Semanal*, *Mensual*, *Trimestral*, *Semestral* o *Anual*. Cada día, Asset Insider registra el pago de cada
 contrato firmado cuyo **Próximo pago** ha llegado. **Último pago** muestra entonces ese día, y Próximo pago avanza un periodo, contado
-desde el día del registro.
+desde la fecha del pago. El coste también lleva esa fecha.
+
+Cuando hay pagos atrasados, por ejemplo porque en Próximo pago se puso una fecha pasada, Asset Insider registra un pago atrasado al
+día hasta ponerse al corriente.
 
 Cuando Próximo pago está vacío, se rellena con la **Fecha de vencimiento** más un periodo. **Un contrato sin Próximo pago o sin Fecha de
 finalización del contrato no registra nada**, así que rellene las fechas en cuanto se firme el contrato.

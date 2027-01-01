@@ -3,7 +3,7 @@ title: Verificaciones de inventario
 keys: [ai_inventorycheck, ai_inventoryline, ai_inventorycheckparametervalue, new_inventorycheck]
 area: inventory-checks
 order: 10
-source-hash: 99fea8a0bbde
+source-hash: 81c4e10617ed
 ---
 
 Una verificación de inventario cuenta los activos y artículos de una ubicación, encuentra lo que falta o está mal ubicado y, de
@@ -139,8 +139,8 @@ ubicación; sepárelos cuando el almacén cuenta en otro momento.
 
 ### Filtro de categoría {#category-filter}
 
-Limita la lista a algunas categorías, tanto para activos como para artículos. Las categorías que están directamente debajo de una
-elegida se añaden al iniciar; para niveles más profundos, elija usted mismo las categorías. Déjelo vacío para verificarlo todo.
+Limita la lista a algunas categorías, tanto para activos como para artículos. Las subcategorías de una elegida, de todos los
+niveles, se añaden al iniciar. Déjelo vacío para verificarlo todo.
 
 ### Filtro de parámetro {#parameter-filter}
 

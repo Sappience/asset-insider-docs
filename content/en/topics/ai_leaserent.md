@@ -63,8 +63,8 @@ transaction type. Each item gets one **Lease/Rent Line** per unit, where you fil
 | **Signed Contract** | the contract is signed; the assets are updated |
 | **Delivering Stage** | the assets are delivered |
 
-For a rent, **Submit** reserves the assets on the lines; if one can't be reserved, the submit is undone. A lease reserves
-nothing.
+For a rent, **Submit** reserves the assets on the lines; if one can't be reserved, none is and the submit is undone. New
+assets have nothing to reserve. A lease reserves nothing.
 
 ### Delivery and payments {#delivery}
 
@@ -212,7 +212,8 @@ asked: then it is canceled.
 
 Possible when every line is complete: an asset on each line when renting out, an asset or a serial number otherwise, and the
 four amounts for a lease. For a rent, the assets on the lines are then *Reserved* with the reservation *Lease/Rent*. If
-**Submit** goes back to *No*, an asset on a line is held by another transaction, or none of the lines has an existing asset.
+**Submit** goes back to *No*, an asset on a line is held by another transaction – then none of the assets is
+reserved – or the order has no lines. A rent with only new assets can be submitted.
 
 ### Signed Contract {#signed-contract}
 
@@ -225,7 +226,10 @@ be undone.
 
 **Payment Frequency** is *Weekly*, *Monthly*, *Quarterly*, *Half-Yearly* or *Yearly*. Every day, Asset Insider books the payment
 of each signed contract whose **Next Payment** has come. **Last Payment** then shows that day, and Next Payment moves one period
-on, counted from the day of the booking.
+on, counted from the due date. The cost is dated on the due date too.
+
+When payments were missed, for example because Next Payment was filled in with a past date, Asset Insider books one missed
+payment a day until it has caught up.
 
 When Next Payment is empty, it is filled in with the **Maturity Date** plus one period. **A contract without a Next Payment or
 Contract End Date books nothing**, so fill in the dates as soon as the contract is signed.

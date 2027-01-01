@@ -34,7 +34,7 @@ assets and items, count them, record parameter values on the way, and complete t
 5. Select **Save**. The check gets its number, for example *AINV-00001010*.
 6. Optionally narrow the check:
    - under **Inventory Category Filters**, add categories to **Category Filter** – only assets and items in those categories, and in
-     the categories directly under them, are counted;
+     all their sub-categories, are counted;
    - under **Included Inventory Parameter**, add parameters to **Parameter Filter** – their values are recorded on each asset.
 
    ![A planned check: location, dates, category filter and parameter filter](img/check-general.png)

@@ -40,7 +40,7 @@ changes on the assets, except that they are reserved for the check.
 
 Choose the **Inventory Location** and what to check: **Assets Physical Verification**, **Items Counting**, or both. **Location
 Primary Person** is filled in from the location. Optionally plan it with **Inventory Start Date** and **Inventory Due Date**,
-narrow it with **Category Filter** (the categories directly under it are included) and choose parameters to record under **Parameter Filter**.
+narrow it with **Category Filter** (its sub-categories are included) and choose parameters to record under **Parameter Filter**.
 
 Step by step: [Plan the check](../guides/inventory-checks/index.md#plan).
 
@@ -132,8 +132,8 @@ them when the warehouse counts at another time.
 
 ### Category Filter {#category-filter}
 
-Limits the list to some categories, both for assets and for items. The categories directly under a chosen one are added at the
-start; for deeper levels, choose the categories yourself. Leave it empty to check everything.
+Limits the list to some categories, both for assets and for items. The sub-categories of a chosen one, on every level, are
+added at the start. Leave it empty to check everything.
 
 ### Parameter Filter {#parameter-filter}
 

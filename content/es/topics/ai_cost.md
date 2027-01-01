@@ -3,7 +3,7 @@ title: Costes e ingresos
 keys: [ai_cost, ai_costcenter, ai_costtype, ai_costsetup]
 area: cost-revenue
 order: 10
-source-hash: 61c062731abc
+source-hash: 4cbd59eb2380
 ---
 
 Cada coste o ingreso de un activo es una **transacción**: su compra, reparaciones, trabajos, artículos consumidos, pagos de
@@ -149,7 +149,8 @@ filtros no carga ningún activo hasta que se monta un filtro.
 
 - Cuando se firma el contrato, se registra el anticipo de cada activo, si lo hay.
 - A partir de entonces, la aplicación comprueba cada día si vence el próximo pago. Si es así, registra una cuota por cada activo y adelanta
-  el próximo pago según la frecuencia de pago: una semana, o 1, 3, 6 o 12 meses.
+  el próximo pago según la frecuencia de pago: una semana, o 1, 3, 6 o 12 meses, contados desde la fecha del pago. La cuota
+  lleva la fecha del pago. Los pagos atrasados se registran uno al día hasta que el contrato se pone al corriente.
 - En la fecha de fin, el contrato pasa a *Expirado* y las cuotas se detienen.
 
 Si es un coste o un ingreso depende del contrato: usted paga por lo que arrienda y cobra por lo que alquila a otros.

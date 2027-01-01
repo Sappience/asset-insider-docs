@@ -78,7 +78,8 @@ When the person uses the app, link them to their user in **System User**. A user
 The link works from both sides: it can also be made on the user, and the other record follows. When the person or the user is
 already linked to someone else, the app refuses the link and names the other record; remove that link first.
 
-When you choose another user, the assets go to the new one and the former user's shares end.
+When you choose another user, the assets go to the new one and the former user's shares end. When you clear
+**System User**, the shares end too, but the owner of the assets stays as it is.
 
 ### Associate User for many people {#associate-user}
 

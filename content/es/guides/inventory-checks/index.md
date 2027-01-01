@@ -2,7 +2,7 @@
 title: Guía de verificaciones de inventario
 area: inventory-checks
 order: 10
-source-hash: 17a19eea36b8
+source-hash: d9f2e40cb0df
 ---
 
 Esta guía muestra cómo contar lo que hay en una ubicación con una verificación de inventario: planifica la verificación, la inicia
@@ -37,7 +37,7 @@ detalles están en [Verificaciones de inventario](../../topics/ai_inventorycheck
 5. Seleccione **Guardar**. La verificación recibe su número, por ejemplo *AINV-00001010*.
 6. Si quiere, acote la verificación:
    - en **Categorías de inventario**, añada categorías a **Filtro de categoría**: solo se cuentan los activos y artículos
-     de esas categorías y de las que están directamente debajo de ellas;
+     de esas categorías y de todas sus subcategorías;
    - en **Parámetros de inventario**, añada parámetros a **Filtro de parámetro**: sus valores se registran en cada
      activo.
 
