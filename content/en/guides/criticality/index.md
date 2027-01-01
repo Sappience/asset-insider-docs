@@ -136,4 +136,4 @@ The [Asset Insider Map](../../topics/asset-insider-map.md) colours and filters a
 | An asset got the wrong matrix | Open its **Why this matrix**. Check the overrides' **Location**, **Category** and **Include Child** switches, and **Location or Category First**. |
 | The asset shows a different rating from what the setup gives | The asset hasn't been updated yet. Select **Recalculate** on the asset. |
 | A change in the draft doesn't reach the assets | Nothing applies until you select **Publish draft**. |
-| The page only lets you **Refresh** | The assets are being updated in the background. Wait until the bar is gone. |
+| The buttons on the page are greyed out | The assets are being updated in the background. Wait until the bar is gone. |

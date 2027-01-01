@@ -141,11 +141,15 @@ The panel stays open while you work; close it with **✕**.
 
 ![The Help panel next to an asset form](img/help-pane.png)
 
-**The Help Center.** Switch the area to **Help and Support** and open **Help Center**. Search the help, begin with **Start here**,
-or pick a topic or guide under **Help by area**. **What's new** lists what each version up to yours brought and fixed, and **About** shows your
-version and licence.
+**The Help Center.** Switch the area to **Help and Support** and open **Help Center**. Search the help, begin with
+**Getting started**, or pick a topic or guide from the areas. **What's new** lists what each version brought and fixed, and
+**About** shows your version and where to get support. More in [Help Center](../../topics/ai-help.md).
 
-![The Help Center: search, where to start and help by area](img/help-center.png)
+![The start page of the Help Center](img/help-center.png)
+
+**About** also has **Copy details for support**: it copies your version, environment, roles and browser, ready to paste into a request.
+
+![The About page](img/about.png)
 
 After an upgrade, a notice at the top of the app offers **What's new in** the new release once; select **Open** to read it.
 

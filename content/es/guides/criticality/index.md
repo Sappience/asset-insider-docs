@@ -2,7 +2,7 @@
 title: Guía de criticidad
 area: criticality
 order: 10
-source-hash: cf2d5a59e4b4
+source-hash: 17554ca07472
 ---
 
 Esta guía muestra cómo calificar lo críticos que son sus activos: configura la matriz General y sus atributos, añade excepciones
@@ -142,4 +142,4 @@ debajo de 4, media desde 4, alta desde 7.
 | Un activo recibió la matriz equivocada | Abra su **Por qué esta matriz**. Revise la **Ubicación**, la **Categoría** y los interruptores «Incluir … secundarias» de las excepciones, y **Primero ubicación o categoría**. |
 | El activo muestra una calificación distinta de la que da la configuración | El activo aún no se ha actualizado. Seleccione **Recalcular** en el activo. |
 | Un cambio en el borrador no llega a los activos | No se aplica nada hasta que seleccione **Publicar borrador**. |
-| La página solo permite **Actualizar** | Los activos se están actualizando en segundo plano. Espere hasta que desaparezca la barra. |
+| Los botones de la página están atenuados | Los activos se están actualizando en segundo plano. Espere hasta que desaparezca la barra. |
