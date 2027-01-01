@@ -83,7 +83,7 @@ The stages move by themselves; they can't be moved by hand.
 
 **Cancel** stops a created or submitted request, for example one that was raised twice. It asks for the **Reason for cancellation**.
 The person who raised it, maintenance agents and maintenance managers can cancel, and so can a System Administrator. Once a work order
-exists, the request is canceled by canceling the work order.
+exists, the request is canceled by canceling the work order. When that work order was *Missed*, **Cancel** is there again on the request.
 
 Step by step: [Cancel a request](../guides/service-requests/index.md#cancel).
 
@@ -104,7 +104,7 @@ You don't close a request by hand. It follows its work order:
 |---|---|
 | *Completed* | *Completed*; **Completed On** is filled in |
 | *Canceled* | *Canceled*, with the work order's **Reason for cancellation** |
-| *Missed* | stays *In Progress* and linked to the missed work order: the work wasn't done, so the need is still there |
+| *Missed* | stays *In Progress* and linked to the missed work order: the work wasn't done, so the need is still there. **Create Work Order** and **Cancel** are available again on the request |
 
 A completed or canceled request becomes inactive and moves out of the open requests.
 

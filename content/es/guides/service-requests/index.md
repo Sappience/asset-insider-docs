@@ -2,7 +2,7 @@
 title: Guía de solicitudes de servicio
 area: service-requests
 order: 10
-source-hash: 1350f7fada6a
+source-hash: f95432172e3f
 ---
 
 Esta guía sigue una solicitud de servicio de principio a fin: informa de un problema en un activo, envía la solicitud, el equipo
@@ -78,8 +78,8 @@ seleccione ningún botón.
 
 La solicitud queda vinculada a la orden de trabajo y pasa a *En progreso*.
 
-**Crear orden de trabajo** solo está disponible para una solicitud enviada que tenga un activo, y solo para los agentes de
-mantenimiento, los jefes de mantenimiento y los administradores.
+**Crear orden de trabajo** solo está disponible para una solicitud con activo que esté enviada, o cuya orden de trabajo quedó como
+*No realizado*, y solo para los agentes de mantenimiento, los jefes de mantenimiento y los administradores.
 
 ## Seguir la solicitud {#follow}
 
@@ -111,6 +111,7 @@ Una solicitud no se cierra a mano. Sigue a su orden de trabajo:
 - cuando la orden de trabajo se [cancela](../../topics/ai_workorder.md#cancel), la solicitud pasa a *Cancelada* con el
   **Motivo de cancelación** de la orden de trabajo;
 - cuando la orden de trabajo se marca como [no realizada](../../topics/ai_workorder.md#cancel), la solicitud sigue *En progreso*.
+  Seleccione **Crear orden de trabajo** para una nueva, o **Cancelar** si el trabajo ya no hace falta.
 
 ![Una solicitud de servicio completada](img/completed-request.png)
 
@@ -126,7 +127,7 @@ mientras está *Creado* o *Enviado*:
 3. Seleccione **Guardar y cerrar**.
 
 Pueden cancelarla la persona que creó la solicitud, los agentes de mantenimiento y los jefes de mantenimiento. Si ya existe una
-orden de trabajo, cancele la orden de trabajo en su lugar.
+orden de trabajo, cancele la orden de trabajo en su lugar, salvo que haya quedado como *No realizado*: entonces cancele la solicitud.
 
 ## Cuando la reparación la hace un proveedor de servicio {#service-order}
 
@@ -146,7 +147,7 @@ them (and whether they belong in this guide) before publishing. -->
 | No hay botón **Enviar** | La solicitud ya está enviada, o no la creó usted. Solo la persona que la creó (o un administrador) puede enviarla. |
 | **Subcategoría de servicio** o **Tipo de fallo** no ofrece nada que encaje | Revise primero la **Categoría de servicio**: solo se ofrecen sus subcategorías y los tipos de falla de estas. Pida a su administrador que añada el que falta en los ajustes de mantenimiento. |
 | Necesita cambiar una solicitud enviada | Los datos quedan bloqueados después de **Enviar**. Cancélela con un motivo e informe del problema de nuevo. |
-| No hay botón **Crear orden de trabajo** | La solicitud debe estar *Enviado* y tener un **Activo**, y usted necesita el rol AI - Maintenance Agent o AI - Maintenance Manager. |
+| No hay botón **Crear orden de trabajo** | La solicitud debe tener un **Activo** y estar *Enviado*, o *En progreso* con una orden de trabajo *No realizado*, y usted necesita el rol AI - Maintenance Agent o AI - Maintenance Manager. |
 | **No se permiten acciones manuales.** | Las etapas de la barra del proceso de negocio no se pueden mover a mano. Use **Enviar**, **Crear orden de trabajo** o **Cancelar**. |
-| La solicitud sigue *En progreso* | Su orden de trabajo aún no ha terminado. Ábrala desde **Orden de trabajo** y revise su estado. |
+| La solicitud sigue *En progreso* | Su orden de trabajo aún no ha terminado, o quedó como *No realizado*. Ábrala desde **Orden de trabajo** y revise su estado. Después de una no realizada, cree otra orden de trabajo o cancele la solicitud. |
 | La solicitud se canceló, pero nadie la canceló | Se canceló su orden de trabajo. **Motivo de cancelación** muestra el motivo de la orden de trabajo. |

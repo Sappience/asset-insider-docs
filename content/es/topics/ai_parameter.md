@@ -3,7 +3,7 @@ title: Parámetros
 keys: [ai_parameter, ai_parametervalue, ai_parametertogroup, ai_parametertocategory, ai_dropdownoption, ai_multiplevaluesparameter, ai_dynamicparameter, ai_unitofmeasure, parameters-panel]
 area: custom-parameters
 order: 10
-source-hash: 29af86ffbfa9
+source-hash: 007bb3e01fbd
 ---
 
 Los parámetros son sus propios campos: cualquier dato que quiera registrar sobre activos, empresas, ubicaciones o personas y para el
@@ -161,7 +161,7 @@ pueden filtrar y comparar.
 
 ### Aplicable a {#applicable-for}
 
-Las tablas cuyos registros pueden tener el parámetro: *Activo*, *Empresa*, *Ubicación* y/o *Contacto* (personas). Se puede añadir una
+Las tablas cuyos registros pueden tener el parámetro: *Activo*, *Empresa*, *Ubicación* y/o *Persona*. Se puede añadir una
 tabla más adelante, pero no quitarla.
 
 ### Unidad de medida {#unit}
@@ -359,8 +359,8 @@ comprueba como obligatorio. Se conserva, y puede activarlo de nuevo.
 Un parámetro dinámico recibe sus valores como lecturas: un valor y una fecha, que es hoy salvo que la cambie. Cada lectura se añade a las
 anteriores; no se sobrescribe nada.
 
-El campo muestra la última lectura notificada. Es la que se guardó la última, así que introduzca las lecturas más antiguas por orden de
-fecha.
+El campo muestra la última lectura notificada: la de fecha más reciente. Puede añadir después una lectura más antigua; se une a las
+anteriores y no cambia el último valor.
 
 ### Mostrar detalles {#reading-details}
 

@@ -3,7 +3,7 @@ title: Solicitudes de servicio
 keys: [ai_servicerequest, ai_bpf_servicerequest, ai_servicecategory, ai_problemtype]
 area: service-requests
 order: 10
-source-hash: a70e0fa15c29
+source-hash: 93fc945ba6b0
 ---
 
 Una solicitud de servicio informa de un problema o pide un servicio, normalmente para un activo. Abra las solicitudes de servicio
@@ -87,7 +87,8 @@ Las etapas avanzan solas; no se pueden mover a mano.
 
 **Cancelar** detiene una solicitud creada o enviada, por ejemplo una que se creó dos veces. Pide el **Motivo de cancelación**. Pueden
 cancelar la persona que creó la solicitud, los agentes de mantenimiento y los jefes de mantenimiento, y también un administrador del
-sistema. Cuando ya existe una orden de trabajo, la solicitud se cancela cancelando la orden de trabajo.
+sistema. Cuando ya existe una orden de trabajo, la solicitud se cancela cancelando la orden de trabajo. Si esa orden de trabajo quedó
+como *No realizado*, **Cancelar** vuelve a estar disponible en la solicitud.
 
 Paso a paso: [Cancelar una solicitud](../guides/service-requests/index.md#cancel).
 
@@ -108,7 +109,7 @@ Una solicitud no se cierra a mano. Sigue a su orden de trabajo:
 |---|---|
 | *Completado* | *Completado*; se rellena **Completado el** |
 | *Cancelada* | *Cancelada*, con el **Motivo de cancelación** de la orden de trabajo |
-| *No realizado* | sigue *En progreso* y vinculada a la orden de trabajo no realizada: el trabajo no se hizo, así que la necesidad sigue ahí |
+| *No realizado* | sigue *En progreso* y vinculada a la orden de trabajo no realizada: el trabajo no se hizo, así que la necesidad sigue ahí. **Crear orden de trabajo** y **Cancelar** vuelven a estar disponibles en la solicitud |
 
 Una solicitud completada o cancelada pasa a inactiva y sale de las solicitudes abiertas.
 

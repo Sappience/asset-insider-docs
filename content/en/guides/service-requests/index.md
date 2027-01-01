@@ -75,8 +75,8 @@ failure report. The request goes *In Progress* with the work order filled in, wi
 
 The request is linked to the work order and goes *In Progress*.
 
-**Create Work Order** is there only for a submitted request with an asset, and only for maintenance agents, maintenance managers and
-administrators.
+**Create Work Order** is there only for a request with an asset that is submitted, or whose work order was *Missed*, and only for
+maintenance agents, maintenance managers and administrators.
 
 ## Follow the request {#follow}
 
@@ -105,7 +105,8 @@ You don't close a request by hand. It follows its work order:
   filled in;
 - when the work order is [canceled](../../topics/ai_workorder.md#cancel), the request is *Canceled* with the work order's
   **Reason for cancellation**;
-- when the work order is marked as [missed](../../topics/ai_workorder.md#cancel), the request stays *In Progress*.
+- when the work order is marked as [missed](../../topics/ai_workorder.md#cancel), the request stays *In Progress*. Select
+  **Create Work Order** for a new one, or **Cancel** when the work is no longer needed.
 
 ![A completed service request](img/completed-request.png)
 
@@ -121,7 +122,7 @@ When the request is no longer needed – fixed by itself, raised twice, or on th
 3. Select **Save and close**.
 
 The person who raised the request, maintenance agents and maintenance managers can cancel it. Once a work order exists, cancel the
-work order instead.
+work order instead – unless it was *Missed*: then cancel the request.
 
 ## When the repair goes to a service provider {#service-order}
 
@@ -140,7 +141,7 @@ them (and whether they belong in this guide) before publishing. -->
 | No **Submit** button | The request is already submitted, or you didn't raise it. Only the person who raised it (or an administrator) can submit it. |
 | **Service Sub-Category** or **Failure Type** offers nothing that fits | Check the **Service Category** first: only its sub-categories, and their failure types, are offered. Ask your administrator to add the missing one in the maintenance settings. |
 | You need to change a submitted request | The details are locked after **Submit**. Cancel it with a reason and report the problem again. |
-| No **Create Work Order** button | The request must be *Submitted* and have an **Asset**, and you need the role AI - Maintenance Agent or AI - Maintenance Manager. |
+| No **Create Work Order** button | The request must have an **Asset** and be *Submitted*, or *In Progress* with a *Missed* work order, and you need the role AI - Maintenance Agent or AI - Maintenance Manager. |
 | **Manual actions are not allowed.** | The stages of the business process bar can't be moved by hand. Use **Submit**, **Create Work Order** or **Cancel**. |
-| The request stays *In Progress* | Its work order isn't finished yet. Open it from **Work Order** and check its status. |
+| The request stays *In Progress* | Its work order isn't finished yet, or it was *Missed*. Open it from **Work Order** and check its status. After a missed one, create a new work order or cancel the request. |
 | The request was canceled, but nobody canceled it | Its work order was canceled. **Reason for cancellation** shows the work order's reason. |

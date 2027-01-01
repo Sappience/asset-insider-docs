@@ -2,7 +2,7 @@
 title: Guía de parámetros personalizados
 area: custom-parameters
 order: 10
-source-hash: f3e14a1aa0bf
+source-hash: 909f979ac95a
 ---
 
 Esta guía muestra cómo registrar su propia información en activos, empresas, ubicaciones y personas: crea un parámetro, se lo da
@@ -37,13 +37,13 @@ dinámico, *Battery Health*, que un equipo de flota lee cada mes en sus cortacé
    - **Comportamiento**: *Estático* o *Dinámico*. Un parámetro dinámico siempre es *Número*;
    - **Tipo**: *Fecha*, *Número*, *Texto*, *Sí/No*, *Desplegable*, *Relación* o *Cálculo*. Para una *Relación*, elija también el
      **Tipo de relación**: *Empresa*, *Ubicación*, *Persona* o *Activo*;
-   - **Aplicable a**: las tablas *Activo*, *Empresa*, *Ubicación* y/o *Contacto* (personas);
    - si quiere, **Orden de visualización** (el orden en la pestaña **Parámetros** de un registro) y **Descripción** (se
      muestra como información sobre herramientas);
    - un valor predeterminado, para el tipo elegido;
    - para un número, la **Unidad de medida**; seleccione **+** para añadir una unidad que no está en la lista;
    - para un parámetro dinámico, el **Valor objetivo** con el que se comparan sus lecturas.
-4. En **Configuración**, una fila por cada tabla marcada:
+4. En **Configuración**, elija **Aplicable a** (las tablas *Activo*, *Empresa*, *Ubicación* y/o *Persona*) y, si lo
+   necesita, **Crear columna**. Después, en la fila de cada tabla marcada, indique:
    - **Obligatorio**: todos los registros de esa tabla deben tener un valor;
    - **Aplicar a nuevos**: los registros nuevos de esa tabla reciben el parámetro solos.
 5. Seleccione **Guardar**. La página muestra **Parámetro creado.**

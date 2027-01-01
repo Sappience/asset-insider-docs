@@ -154,7 +154,7 @@ filtered and compared.
 
 ### Applicable For {#applicable-for}
 
-The tables whose records can have the parameter: *Asset*, *Company*, *Location* and/or *Contact* (people). A table can be added
+The tables whose records can have the parameter: *Asset*, *Company*, *Location* and/or *Person*. A table can be added
 later, but not removed.
 
 ### Unit Of Measure {#unit}
@@ -352,7 +352,8 @@ checked as required. It is kept, and you can activate it again.
 A dynamic parameter gets its values as readings: a value and a date, which is today unless you change it. Each reading is added to
 the earlier ones; nothing is overwritten.
 
-The field shows the last reported reading. That is the one saved last, so enter older readings in the order of their dates.
+The field shows the last reported reading: the one with the latest date. You can add an older reading afterwards; it joins the earlier
+ones and doesn't change the last value.
 
 ### Show details {#reading-details}
 

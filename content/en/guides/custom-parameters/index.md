@@ -35,12 +35,12 @@ dynamic parameter, *Battery Health*, that a fleet team reads every month on its 
    - **Behavior** – *Static* or *Dynamic*. A dynamic parameter is always a *Number*;
    - **Type** – *Date*, *Number*, *Text*, *Yes/No*, *Dropdown*, *Relation* or *Calculation*. For a *Relation*, choose the
      **Relation Type** too: *Company*, *Location*, *Person* or *Asset*;
-   - **Applicable For** – the tables: *Asset*, *Company*, *Location* and/or *Contact* (people);
    - optionally **Display Order** (the order on a record's **Parameters** tab) and **Description** (shown as the tooltip);
    - a default value, for the type you chose;
    - for a number, the **Unit Of Measure** – select **+** to add a unit that isn't in the list;
    - for a dynamic parameter, the **Target Value** its readings are compared with.
-4. Under **Configuration**, a row per table you ticked:
+4. Under **Configuration**, choose **Applicable For** – the tables: *Asset*, *Company*, *Location* and/or *Person* – and,
+   if you need it, **Create Column**. Then set, in the row of each table you ticked:
    - **Mandatory** – every record of that table must have a value;
    - **Apply To New** – new records of that table get the parameter by themselves.
 5. Select **Save**. The page shows **Parameter created.**
