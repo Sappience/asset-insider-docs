@@ -3,7 +3,7 @@ title: Políticas de aprobación
 keys: [ai_approvalpolicy, ai_approvaluser, ai_approver, approvals]
 area: approvals
 order: 10
-source-hash: f11374b94edb
+source-hash: 107432ffecf1
 ---
 
 Una política de aprobación dice quién debe aprobar una transacción antes de que siga adelante. Las políticas se configuran en
@@ -209,9 +209,9 @@ vehículos necesitan sus propios aprobadores, y mantenga una política sin categ
 
 ### Enajenaciones creadas por usted {#matching-automatic}
 
-Las enajenaciones que Asset Insider [propone o crea por sí mismo](ai_disposal.md#automatic) solo miran la ubicación del activo: una
-política de enajenación de esa ubicación y, si no la hay, una global. La categoría no se compara. Si tiene políticas de enajenación por
-categoría, revise la política de una enajenación así antes de enviarla.
+Las enajenaciones que Asset Insider [propone o crea por sí mismo](ai_disposal.md#automatic) reciben su política según la ubicación
+y la categoría del activo, en el orden habitual: local para la categoría, local, global para la categoría, global. Nunca se usa una
+política de otra categoría.
 
 La política solo se rellena. Alguien tiene que revisar la enajenación y enviarla para aprobación.
 

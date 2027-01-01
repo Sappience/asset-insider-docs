@@ -3,7 +3,7 @@ title: Enajenaciones
 keys: [ai_disposal]
 area: disposals
 order: 10
-source-hash: 0582a639e5e0
+source-hash: 39eb5e32bce9
 ---
 
 Una enajenación retira un activo del uso. Abra las enajenaciones desde **Tareas → Enajenaciones**.
@@ -185,8 +185,8 @@ Una enajenación cancelada no se puede volver a usar: cree una nueva.
 ### Sujeto de aprobación y Política de aprobación {#policy}
 
 Asset Insider busca una [política de aprobación](ai_approvalpolicy.md) activa para enajenaciones. Una política para la ubicación del
-activo va antes que una general, y una para su categoría antes que una sin categoría. En las enajenaciones propuestas y automáticas
-solo decide la ubicación.
+activo va antes que una general, y una para su categoría antes que una sin categoría. Las enajenaciones propuestas y automáticas
+reciben su política de la misma manera.
 
 Cuando se encuentra una política, **Sujeto de aprobación** es *Sí* y se rellena la política. Sin ella, la enajenación no necesita
 aprobación.

@@ -178,8 +178,8 @@ A canceled disposal can't be used again: create a new one.
 ### Subject of Approval and Approval Policy {#policy}
 
 Asset Insider looks for an active [approval policy](ai_approvalpolicy.md) for disposals. A policy for the asset's location
-comes before a general one, and one for its category before one without a category. For proposed and automatic disposals, only
-the location decides.
+comes before a general one, and one for its category before one without a category. Proposed and automatic disposals
+get their policy in the same way.
 
 When a policy is found, **Subject of Approval** is *Yes* and the policy is filled in. Without one, the disposal needs no
 approval.

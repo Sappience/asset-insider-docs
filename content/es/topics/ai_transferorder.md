@@ -3,7 +3,7 @@ title: Órdenes de transferencia
 keys: [ai_transferorder, ai_transferorderline, new_transferorder]
 area: transfer-orders
 order: 10
-source-hash: 2f0e33cbbfad
+source-hash: bdbd0e10df16
 ---
 
 Una orden de transferencia envía activos y artículos de una ubicación a otra, con una aprobación opcional y pasos separados de envío
@@ -44,7 +44,8 @@ recibido todo.
 - **A mano** – usted elige **Ubicación Desde**, **Ubicación a** y **Responsable destino**, y añade los activos y los **Artículos
   salientes**. Paso a paso: [Crear una orden de transferencia](../guides/transfer-orders/index.md#create).
 - **Desde una solicitud de activo** – cuando se envía una [solicitud de activo](ai_assetrequest.md), crea una orden por ubicación
-  de origen para sus líneas *Desde inventario*. La orden ya está aprobada y lista para el envío.
+  de origen para sus líneas *Desde inventario*. La orden ya está aprobada y lista para el envío, y su
+  **Responsable destino** es la persona principal de Ubicación a.
 
 ### Las etapas {#stages}
 
@@ -61,7 +62,8 @@ Una etapa no se puede devolver atrás. Sin política de aprobación, la orden si
 
 Las políticas de aprobación de la ubicación de envío y de la ubicación de recepción se eligen solas; cuando todos los activos son de
 una misma categoría, gana una política para esa categoría. Si se aplica alguna, active **Enviar para aprobación**. Cuando todos han
-aprobado, la orden pasa a *Preparado*. Una orden rechazada o con tiempo agotado se cancela, y sus activos vuelven a estar libres.
+aprobado, la orden pasa a *Preparado*. Una orden rechazada o con tiempo agotado se cancela, sus activos vuelven a estar
+libres y sus artículos ya no están reservados suavemente.
 
 ### Envío {#ship}
 
@@ -83,7 +85,7 @@ orden pasa a *Recibida*. Una línea enviada o recibida no se puede devolver atr�
 | Se marcan como *Enviado* o se confirman | – | la cantidad sale del inventario disponible y queda en reserva firme |
 | Toda la orden está en *Enviado* | *En tránsito* | fuera de Ubicación Desde; en tránsito a Ubicación a, donde se crea el artículo si hace falta |
 | Se reciben | en Ubicación a, *Listo para usar* y libres | se suman al inventario disponible de Ubicación a |
-| La orden se rechaza o se agota el tiempo | *Listo para usar* y libres, en Ubicación Desde | – |
+| La orden se rechaza o se agota el tiempo | *Listo para usar* y libres, en Ubicación Desde | los movimientos de artículos quedan en *Cancelada*; la cantidad ya no está reservada suavemente |
 
 Un activo recibido toma:
 

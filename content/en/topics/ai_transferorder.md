@@ -42,7 +42,8 @@ everything is received.
 - **By hand** – you choose **Location From**, **Location To** and **Assignee To**, and add the assets and the **Outbound
   Items**. Step by step: [Create a transfer order](../guides/transfer-orders/index.md#create).
 - **From an asset request** – when an [asset request](ai_assetrequest.md) is submitted, it creates one order per source location
-  for its *From Stock* lines. The order is already approved and ready for shipping.
+  for its *From Stock* lines. The order is already approved and ready for shipping, and its **Assignee To** is
+  the primary person of Location To.
 
 ### The stages {#stages}
 
@@ -59,7 +60,8 @@ A stage can't be moved back. Without an approval policy the order stays *Request
 
 Approval policies for the shipping location and for the receiving location are picked automatically; when all assets are in one
 category, a policy for that category wins. If either applies, set **Send for Approval**. When everyone has approved, the order
-is *Prepared*. A rejected or timed-out order is canceled, and its assets are free again.
+is *Prepared*. A rejected or timed-out order is canceled, its assets are free again and its items are no longer soft
+reserved.
 
 ### Shipping {#ship}
 
@@ -81,7 +83,7 @@ can't be set back once shipped or received.
 | Marked *Shipped* or confirmed | – | the quantity leaves the available stock and is hard reserved |
 | The whole order is *Shipped* | *In Transit* | gone from Location From; in transit to Location To, where the item is created if needed |
 | Received | at Location To, *Ready for Use* and free | added to the available stock of Location To |
-| Order rejected or timed out | *Ready for Use* and free, at Location From | – |
+| Order rejected or timed out | *Ready for Use* and free, at Location From | the item movements are *Canceled*; the quantity is no longer soft reserved |
 
 A received asset gets:
 

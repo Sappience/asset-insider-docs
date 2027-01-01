@@ -3,7 +3,7 @@ title: Solicitudes de activos
 keys: [ai_assetrequest, ai_assetrequestline, ai_bpf_assetrequest]
 area: asset-requests
 order: 10
-source-hash: e54f3346fe36
+source-hash: 7b0a5d1ae3b3
 ---
 
 Una solicitud de activo pide activos nuevos o de reemplazo para una ubicación. Abra las solicitudes de activos desde **Suministro →
@@ -97,7 +97,7 @@ todas las líneas, la solicitud se completa y se cierra. Nadie tiene que cerrarl
 | Se envía la solicitud | se crean las órdenes de compra, las órdenes de transferencia y las enajenaciones |
 | Se recibe un activo | la línea muestra el activo y se completa; su línea presupuestaria pasa a *Completado* |
 | Se completan todas las líneas | la solicitud pasa a *Completado* y es de solo lectura |
-| Se rechaza o se agota el tiempo | la solicitud queda *Cancelada* y es de solo lectura; sus líneas presupuestarias vuelven a *Creado* y se pueden solicitar otra vez |
+| Se rechaza o se agota el tiempo | la solicitud queda *Cancelada* y es de solo lectura; sus líneas presupuestarias vuelven a *Creado* y se pueden solicitar otra vez; el activo que iba a reemplazar vuelve a estar libre, salvo que lo use otra solicitud abierta o una enajenación abierta |
 
 El coste de compra de una solicitud presupuestada va a su línea presupuestaria, así el presupuesto compara el gasto planificado y el
 real. Vea [Planificado y real](ai_budget.md#actual).

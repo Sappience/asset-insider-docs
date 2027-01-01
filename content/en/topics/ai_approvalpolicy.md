@@ -203,9 +203,9 @@ approvers, and keep a policy without a category for the mixed ones.
 
 ### Disposals created for you {#matching-automatic}
 
-Disposals that Asset Insider [proposes or creates by itself](ai_disposal.md#automatic) look only at the asset's location: a
-disposal policy of that location, else a global one. The category isn't compared. If you have disposal policies per category,
-check the policy on such a disposal before you send it.
+Disposals that Asset Insider [proposes or creates by itself](ai_disposal.md#automatic) get their policy from the asset's
+location and category, in the usual order: a local policy for the category, then a local policy, then a global policy for the
+category, then a global policy. A policy for another category is never used.
 
 The policy is only filled in. Someone still has to check the disposal and send it for approval.
 
