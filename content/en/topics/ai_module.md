@@ -21,7 +21,7 @@ belongs to the application as a whole: the licence, the environment variables an
 - **A year that starts in July** – the *Budgeting* module sets the first month, so a new budget runs from July to June.
 - **A guide next to the work** – the *Buttons - How To Guides* module links your guide to the table it is about.
 
-For who may do what, see [Users and access](systemuser.md). For your own help texts, see [Help administration](help-admin.md).
+For who may do what, see [Users and access](systemuser.md). For your own help texts, see [Manage help](help-admin.md).
 
 How to do it, step by step: [Administration guide](../guides/administration/index.md#modules).
 
@@ -85,7 +85,7 @@ choices on the [map](asset-insider-map.md#filter) itself.
 
 Links how-to guides to tables. Each setting names a **Table** and the guide in **Value**; both are required. Use it for guides of
 your own that belong to one kind of record. To add links and texts to the Help pane, use
-[Help administration](help-admin.md#links) instead.
+[Manage help](help-admin.md#topics) instead.
 
 ### Microsoft Intune Integration {#intune}
 

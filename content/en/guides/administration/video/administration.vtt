@@ -1,11 +1,11 @@
 WEBVTT
 
 1
-00:00:05.280 --> 00:00:11.320
+00:00:05.280 --> 00:00:11.360
 Administration is in the Settings area: switch the area at the bottom of the left menu.
 
 2
-00:00:11.320 --> 00:00:17.040
+00:00:11.360 --> 00:00:17.080
 Modules switch on optional features: maps, how-to guides, Intune, budgeting and the image gallery.
 
 3
@@ -13,21 +13,25 @@ Modules switch on optional features: maps, how-to guides, Intune, budgeting and 
 In a new module, choose the Module Type. The form then shows the fields of that type.
 
 4
-00:00:33.960 --> 00:00:40.080
+00:00:33.920 --> 00:00:40.040
 Budgeting, for example, holds the first month of the fiscal year: new budgets start their 12 months there.
 
 5
-00:00:40.080 --> 00:00:44.400
+00:00:40.040 --> 00:00:44.360
 To switch a feature off, deactivate its module. Its settings are kept.
 
 6
-00:00:47.200 --> 00:00:55.160
-On Help administration you add your organisation's own help.
+00:00:50.720 --> 00:00:56.320
+In the Help Center, switch to Edit to adapt a help page to your organisation.
 
 7
-00:00:55.160 --> 00:01:07.680
-A row is a link, a note above a topic, a topic of your own, or a hidden topic – shown where its help keys say.
+00:00:56.320 --> 00:01:04.040
+Add a note or a link, write your own text, or hide the page.
 
 8
-00:01:07.680 --> 00:01:12.760
-The Topics tab lists every help key, with its topic and what your organisation added.
+00:01:04.040 --> 00:01:12.000
+You write on the page as people will see it. Everyone sees the change as soon as you save.
+
+9
+00:01:12.000 --> 00:01:16.720
+Manage help lists all your changes, and after an upgrade what needs attention.

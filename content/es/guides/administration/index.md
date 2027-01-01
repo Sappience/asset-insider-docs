@@ -2,16 +2,16 @@
 title: Guía de administración
 area: administration
 order: 10
-source-hash: 156d767599d0
+source-hash: 458eea241a7e
 ---
 
 Esta guía es para el administrador que configura Asset Insider para la organización: dónde están los ajustes, cómo activar y
-desactivar funciones opcionales con [módulos](../../topics/ai_module.md) y cómo adaptar la ayuda a su organización en la página
-[Administración de la ayuda](../../topics/help-admin.md).
+desactivar funciones opcionales con [módulos](../../topics/ai_module.md) y cómo adaptar [la ayuda](../../topics/help-admin.md) a su
+organización.
 
 ## Antes de empezar {#before}
 
-- Necesita acceso al área **Configuración**. La página **Administración de la ayuda** es para los gestores de Asset Insider.
+- Necesita acceso al área **Configuración**. La ayuda la cambian los gestores de Asset Insider.
 - Algunos módulos necesitan antes datos de su equipo de TI: una clave de mapa para **Azure Maps**, el sitio de SharePoint o el
   almacenamiento de Azure Blob para **Galería de imágenes**, y acceso a Intune para **Integración con Microsoft Intune**.
 - Los usuarios, las unidades de negocio, los equipos y los roles de seguridad se explican en
@@ -92,51 +92,64 @@ módulo.
 
 ## Adaptar la ayuda {#help}
 
-En **Administración de la ayuda** añade la ayuda propia de su organización y cambia los temas de ayuda de Asset Insider. Todos
-ven el resultado en el panel de Ayuda y en el **Centro de ayuda**.
+Usted añade la ayuda propia de su organización y cambia las páginas de ayuda de Asset Insider en el Centro de ayuda, en la propia
+página. Todos ven el resultado allí y en el panel de Ayuda, con el icono de un edificio y el nombre de su organización.
 
-1. Cambie al área **Ayuda y soporte** y abra **Administración de la ayuda**.
-2. La pestaña **Vínculos** muestra las filas de ayuda de su organización junto a los vínculos de Asset Insider. **Origen** indica
-   de quién es una fila: *Su organización* o *Asset Insider*.
+1. Cambie al área **Ayuda y soporte** y abra **Centro de ayuda**.
+2. Abra la página que quiere cambiar, por ejemplo **Órdenes de trabajo**.
+3. Arriba a la derecha, pase de **Leer** a **Editar**. La tarjeta **Editar esta página** muestra lo que puede hacer.
 
-   ![La pestaña Vínculos de Administración de la ayuda](img/help-admin-links.png)
+   ![Una página del Centro de ayuda con la edición activada](img/help-edit.png)
+
+Para cambiar la ayuda de la pantalla en la que está, elija allí **Ayuda** y después el lápiz **Editar la ayuda** del panel.
+
+### Agregar una nota {#help-note}
+
+Una nota está encima de la página, y la página sigue recibiendo actualizaciones. Úsela para una regla breve de su organización.
+
+1. En **Editar esta página**, elija **Agregar una nota**.
+2. Escriba el **Título** y el **Texto**. La barra de herramientas tiene estilos, listas, vínculos, imágenes y tablas.
+
+   ![El editor de una nota](img/help-note.png)
+
+3. Seleccione **Guardar**.
 
 ### Añadir un vínculo de ayuda {#help-link}
 
-1. En la pestaña **Vínculos**, seleccione **Nuevo**.
-2. En **Nuevo vínculo de ayuda**, elija la **Clase**:
-   - *Enlace* – un vínculo adicional, por ejemplo un procedimiento propio o un vídeo de formación; **Tipo de enlace** define su
-     icono;
-   - *Nota de tema* – su texto encima del tema de Asset Insider;
-   - *Sustitución de tema* – su texto en lugar del tema de Asset Insider;
-   - *Ocultar tema* – el tema de Asset Insider no se muestra.
-3. Rellene el **Título**, la **URL** de un enlace y las **Claves de ayuda**: las tablas o páginas en las que aparece la fila,
-   separadas por comas, por ejemplo `ai_workorder, maintenance-plan`.
-4. Si quiere, limítela con **Idioma**, **Destinatarios** y **Orden**.
-5. Seleccione **Guardar**.
+1. En **Editar esta página**, elija **Agregar un vínculo**.
+2. Rellene el **Título** y la **Dirección web**, y elija en **Se muestra como** qué es, por ejemplo un vídeo o un documento.
+3. Para limitarlo, elija un **Idioma**, o abra **Más opciones** y elija **Quién la ve**.
+4. Seleccione **Guardar**. El vínculo es un botón en el panel de Ayuda.
 
-![El panel Nuevo vínculo de ayuda](img/help-admin-new-link.png)
-
-Para sustituir un vínculo de Asset Insider por uno propio, selecciónelo y elija **Reemplazar**; marque
-**Mostrar también la estándar** para mostrar ambos. **Desactivar** oculta una fila a los usuarios; desde esta página nunca se
-eliminan filas. Más en [Administración de la ayuda](../../topics/help-admin.md#links).
+Para poner un vínculo propio en lugar de una guía estándar, elija el lápiz que está junto a ella en **Vínculos**. Marque
+**Mostrar también el vínculo estándar** para mostrar ambos. Más en
+[Agregar un vínculo](../../topics/help-admin.md#add-link).
 
 ### Cambiar un tema de ayuda {#help-topic}
 
-1. Abra la pestaña **Temas**. Muestra cada clave de ayuda con su tema de Asset Insider y lo que su organización le ha añadido.
+1. En **Editar esta página**, elija **Cambiar el texto**. El editor se abre con el texto actual de la página.
+2. Cambie el texto.
+3. Seleccione **Guardar**. Las personas ven su texto en lugar de la página de Asset Insider, y todavía pueden abrir la estándar.
 
-   ![La pestaña Temas de Administración de la ayuda](img/help-admin-topics.png)
+Los cambios que Asset Insider hace más tarde no aparecen en su texto. Para un añadido breve, agregue mejor una nota.
 
-2. Seleccione un tema y elija **Editar una copia**. El editor se abre con el texto actual del tema.
-3. Cambie el texto. **Vista previa** muestra cómo lo verán los usuarios; **Insertar imagen** añade una imagen.
-4. Seleccione **Guardar**. Su copia se muestra en lugar de la página de Asset Insider.
+**Volver a la estándar** quita sus cambios de la página. **Ocultar esta página** saca de la ayuda una página estándar.
+Más en [Cambiar una página](../../topics/help-admin.md#topics).
 
-**Restablecer** vuelve a mostrar la página estándar. Para una tabla sin tema de Asset Insider, elija **Nuevo tema** y escriba el suyo:
-consulte [Escribir un tema propio](../../topics/help-admin.md#new-topic). Más en [Administración de la ayuda](../../topics/help-admin.md#topics).
+### Escribir una página propia {#help-page}
+
+1. Con **Editar** activado, elija **Nueva página** encima del contenido.
+2. Escriba el **Título** y el **Texto**.
+3. Elija el **Área**. La página aparece entonces en ella, y el panel de Ayuda la ofrece en todas las páginas de esa área. Sin área
+   aparece bajo el nombre de su organización.
+4. Si la página es la ayuda de una tabla propia, elija la tabla en **Ayuda de la tabla**.
+5. Seleccione **Guardar**.
+
+Las áreas vienen con Asset Insider; no puede añadir propias. Más en [Áreas](../../topics/help-admin.md#areas).
 
 ### Informar de una versión de su propia solución {#help-release}
 
-1. Abra la pestaña **Notas de versión** y elija **Nuevo**.
+1. En el Centro de ayuda abra **Novedades**, pase a **Editar** y elija **Nueva nota de versión**.
 2. Elija la **Solución**, compruebe la **Versión** e indique la **Fecha de la versión**.
 3. Escriba un **Resumen** breve y agregue cada cambio con su **Tipo** y un texto con las palabras de los usuarios.
 4. Seleccione **Guardar**. Los usuarios ven la nota en **Centro de ayuda → Novedades** cuando la versión está instalada.
@@ -145,14 +158,18 @@ Más en [Notas de versión](../../topics/help-admin.md#releases).
 
 ### Revisar la ayuda después de una actualización {#help-warnings}
 
-La pestaña **Advertencias** muestra lo que hay que revisar, por ejemplo **Copia desactualizada** cuando la página de Asset
-Insider cambió después de hacer su copia, o **Campo sin ayuda** cuando una columna de un formulario no tiene descripción. Abra la
-advertencia y siga su consejo. La pestaña **Documentación** muestra de qué sitio de documentación y de qué versión viene la
-ayuda.
+1. En el Centro de ayuda, elija **Gestionar la ayuda**. El número junto al nombre indica cuántos cambios requieren atención.
+2. Recorra la pestaña **Requiere atención**. **Comparar** muestra su texto junto a la página estándar que ha cambiado; **Decidir**
+   pregunta si conservar un cambio cuya página estándar ya no existe.
 
-![La pestaña Advertencias de Administración de la ayuda](img/help-admin-warnings.png)
+   ![La pestaña Requiere atención de Gestionar la ayuda](img/help-manage-attention.png)
 
-Para llevar su ayuda a otro entorno, use **Exportar** e **Importar** en la pestaña **Vínculos**; vea
+3. La pestaña **Sus cambios** muestra todo lo que su organización ha añadido o cambiado. **Quitar** saca un cambio de la ayuda y
+   **Restaurar** lo vuelve a mostrar.
+
+   ![La pestaña Sus cambios de Gestionar la ayuda](img/help-manage-changes.png)
+
+Para llevar su ayuda a otro entorno, use **Exportar** e **Importar** en **Gestionar la ayuda**; vea
 [Llevar la ayuda a otro entorno](../../topics/help-admin.md#export-import).
 
 ## Cuando algo sale mal {#troubleshooting}
@@ -163,5 +180,5 @@ Para llevar su ayuda a otro entorno, use **Exportar** e **Importar** en la pesta
 | Los usuarios no ven el mapa | Compruebe que el módulo *Azure Maps* está activo y que los usuarios están en el equipo *Azure Maps*. |
 | Faltan los campos de un módulo en su formulario | El formulario muestra solo los campos de su **Tipo de módulo**. Compruebe que está elegido el tipo correcto. |
 | Todos ven una advertencia de licencia | Se usan más usuarios o activos de los que permite la licencia. Póngase en contacto con Asset Insider para ampliar la licencia. |
-| **Administración de la ayuda** muestra **Sin acceso** | Su rol de seguridad no puede leer los vínculos de ayuda. Pida el rol *AI - Asset Insider Manager*. |
-| Un vínculo de ayuda no aparece | Revise sus **Claves de ayuda**, **Idioma** y **Destinatarios**, y que esté activo. |
+| **Gestionar la ayuda** muestra **Sin acceso** | Su rol de seguridad no puede leer los vínculos de ayuda. Pida el rol *AI - Asset Insider Manager*. |
+| Un vínculo de ayuda no aparece | Revise su **Idioma** y **Quién la ve**, y que en **Gestionar la ayuda → Sus cambios** esté *Visible*. |

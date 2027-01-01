@@ -3,7 +3,7 @@ title: Módulos y ajustes
 keys: [ai_module, ai_setting, ai_licenseinformation, environmentvariabledefinition, environmentvariablevalue, ai_flowrequest]
 area: administration
 order: 10
-source-hash: a168ed8f9204
+source-hash: 1d86c016c85a
 ---
 
 Los administradores activan funciones e integraciones opcionales con **módulos**, en **Configuración → Configuraciones de la aplicación →
@@ -26,7 +26,7 @@ cola de trabajos en segundo plano.
 - **Una guía junto al trabajo** – el módulo *Botones – Guías prácticas* vincula su guía con la tabla de la que trata.
 
 Para saber quién puede hacer qué, vea [Usuarios y acceso](systemuser.md). Para sus propios textos de ayuda, vea
-[Administración de la ayuda](help-admin.md).
+[Gestionar la ayuda](help-admin.md).
 
 Cómo hacerlo, paso a paso: [Guía de administración](../guides/administration/index.md#modules).
 
@@ -88,8 +88,8 @@ opciones del propio [mapa](asset-insider-map.md#filter).
 ### Botones – Guías prácticas {#how-to}
 
 Vincula guías prácticas a tablas. Cada ajuste nombra una **Tabla** y la guía en **Valor**; ambos son obligatorios. Úselo para guías propias
-que pertenecen a un tipo de registro. Para añadir vínculos y textos al panel de Ayuda, use en su lugar la
-[Administración de la ayuda](help-admin.md#links).
+que pertenecen a un tipo de registro. Para añadir vínculos y textos al panel de Ayuda, use en su lugar
+[Gestionar la ayuda](help-admin.md#topics).
 
 ### Integración con Microsoft Intune {#intune}
 

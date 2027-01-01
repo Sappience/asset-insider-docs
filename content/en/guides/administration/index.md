@@ -5,12 +5,12 @@ order: 10
 ---
 
 This guide is for the administrator who sets up Asset Insider for the organisation: where the settings are, how to switch
-optional features on and off with [modules](../../topics/ai_module.md), and how to adapt the help to your organisation on the
-[Help administration](../../topics/help-admin.md) page.
+optional features on and off with [modules](../../topics/ai_module.md), and how to adapt
+[the help](../../topics/help-admin.md) to your organisation.
 
 ## Before you start {#before}
 
-- You need access to the **Settings** area. The **Help administration** page is for Asset Insider managers.
+- You need access to the **Settings** area. Changing the help is for Asset Insider managers.
 - Some modules need details from your IT team first: a map key for **Maps**, the SharePoint site or Azure Blob storage for
   **Image Gallery**, access to Intune for **Microsoft Intune Integration**.
 - Users, business units, teams and security roles are covered in [Users and access](../../topics/systemuser.md).
@@ -87,50 +87,63 @@ open the **Inactive Modules** view, select the module and **Activate** it. Deact
 
 ## Adapt the help {#help}
 
-On **Help administration** you add your organisation's own help and change Asset Insider's help topics. Everyone sees the
-result in the Help pane and the Help Center.
+You add your organisation's own help and change Asset Insider's help pages in the Help Center, on the page itself. Everyone
+sees the result there and in the Help panel, with a building icon and the name of your organisation.
 
-1. Switch the area to **Help and Support** and open **Help administration**.
-2. The **Links** tab lists your organisation's help rows next to the Asset Insider links. **Source** shows whose a row is:
-   *Your organisation* or *Asset Insider*.
+1. Switch the area to **Help and Support** and open **Help Center**.
+2. Open the page you want to change, for example **Work orders**.
+3. At the top right, switch from **Read** to **Edit**. The card **Edit this page** shows what you can do.
 
-   ![The Links tab of Help administration](img/help-admin-links.png)
+   ![A page of the Help Center with Edit on](img/help-edit.png)
+
+To change the help of the screen you are on, choose **Help** there and then the pencil **Edit help** in the panel.
+
+### Add a note {#help-note}
+
+A note stands above the page, and the page keeps getting updates. Use it for a short rule of your own.
+
+1. In **Edit this page**, choose **Add a note**.
+2. Write the **Title** and the **Text**. The toolbar has styles, lists, links, pictures and tables.
+
+   ![The editor of a note](img/help-note.png)
+
+3. Select **Save**.
 
 ### Add a help link {#help-link}
 
-1. On the **Links** tab, select **New**.
-2. In **New help link**, choose the **Kind**:
-   - *Link* – an extra link, for example your own procedure or a training video; **Link Type** sets its icon;
-   - *Topic note* – your text above the Asset Insider topic;
-   - *Topic replacement* – your text instead of the Asset Insider topic;
-   - *Hide topic* – the Asset Insider topic is not shown.
-3. Fill in the **Title**, the **URL** for a link, and the **Help Keys**: the tables or pages where the row shows, comma
-   separated, for example `ai_workorder, maintenance-plan`.
-4. Optionally narrow it down with **Language**, **Audience** and **Order**.
-5. Select **Save**.
+1. In **Edit this page**, choose **Add a link**.
+2. Fill in the **Title** and the **Web address**, and choose under **Shown as** what it is, for example a video or a document.
+3. To narrow it down, choose a **Language**, or open **More options** and choose **Who sees it**.
+4. Select **Save**. The link is a button in the Help panel.
 
-![The New help link panel](img/help-admin-new-link.png)
-
-To replace an Asset Insider link with your own, select it and choose **Override**; tick **Also Show Standard** to show both.
-**Deactivate** hides a row from users; rows are never deleted from this page.
-More in [Help administration](../../topics/help-admin.md#links).
+To put your own link in place of a standard guide, choose the pencil beside the guide under **Links**. Tick
+**Also show the standard link** to show both. More in [Add a link](../../topics/help-admin.md#add-link).
 
 ### Change a help topic {#help-topic}
 
-1. Open the **Topics** tab. It lists every help key with its Asset Insider topic and what your organisation added to it.
+1. In **Edit this page**, choose **Change the text**. The editor opens with the current text of the page.
+2. Change the text.
+3. Select **Save**. People see your text instead of the Asset Insider page, and can still open the standard one.
 
-   ![The Topics tab of Help administration](img/help-admin-topics.png)
+Changes that Asset Insider makes later don't appear in your text. For a short addition, add a note instead.
 
-2. Select a topic and choose **Edit a copy**. The editor opens with the topic's current text.
-3. Change the text. **Preview** shows how users will see it; **Insert picture** adds a picture.
-4. Select **Save**. Your copy is shown instead of the Asset Insider page.
+**Back to standard** removes your changes from the page. **Hide this page** takes a standard page out of the help.
+More in [Changing a page](../../topics/help-admin.md#topics).
 
-**Reset** shows the standard page again. For a table that has no Asset Insider topic, choose **New topic** and write your own – see
-[Write your own topic](../../topics/help-admin.md#new-topic). More in [Help administration](../../topics/help-admin.md#topics).
+### Write a page of your own {#help-page}
+
+1. With **Edit** on, choose **New page** above the contents.
+2. Write the **Title** and the **Text**.
+3. Choose the **Area**. The page is then listed there, and the Help panel offers it on every page of that area. Without an area
+   it is listed under the name of your organisation.
+4. If the page is the help of a table of your own, choose the table in **Help of the table**.
+5. Select **Save**.
+
+The areas come with Asset Insider; you can't add your own. More in [Areas](../../topics/help-admin.md#areas).
 
 ### Tell users about a version of your own solution {#help-release}
 
-1. Open the **Release notes** tab and choose **New**.
+1. In the Help Center open **What's new**, switch to **Edit** and choose **New release note**.
 2. Choose the **Solution**, check the **Version** and set the **Release date**.
 3. Write a short **Summary**, then add each change with its **Type** and a text in the users' words.
 4. Select **Save**. Users see the note in **Help Center → What's new** once the version is installed.
@@ -139,13 +152,18 @@ More in [Release notes](../../topics/help-admin.md#releases).
 
 ### Check the help after an upgrade {#help-warnings}
 
-The **Warnings** tab lists what needs a look, for example **Copy out of date** when the Asset Insider page changed after your
-copy was made, or **Field without help** when a form column has no description. Open a warning and follow its advice.
-The **Docs** tab shows which docs site and release the help comes from.
+1. In the Help Center, choose **Manage help**. The number beside it says how many changes need attention.
+2. Go through the **Needs attention** tab. **Compare** shows your text beside the standard page that has changed; **Decide** asks
+   whether to keep a change whose standard page is gone.
 
-![The Warnings tab of Help administration](img/help-admin-warnings.png)
+   ![The Needs attention tab of Manage help](img/help-manage-attention.png)
 
-To move your help to another environment, use **Export** and **Import** on the **Links** tab – see
+3. The **Your changes** tab lists everything your organisation added or changed. **Remove** takes a change out of the help,
+   **Bring back** shows it again.
+
+   ![The Your changes tab of Manage help](img/help-manage-changes.png)
+
+To move your help to another environment, use **Export** and **Import** on **Manage help** – see
 [Move help to another environment](../../topics/help-admin.md#export-import).
 
 ## When something goes wrong {#troubleshooting}
@@ -156,5 +174,5 @@ To move your help to another environment, use **Export** and **Import** on the *
 | Users don't see the map | Check that the *Maps* module is active and that the users are in the *Azure Maps* team. |
 | The fields of a module are missing on its form | The form shows only the fields of its **Module Type**. Check that the right type is chosen. |
 | Everyone sees a licence warning | More users or assets are in use than the licence allows. Contact Asset Insider to extend the licence. |
-| **Help administration** shows **No access** | Your security role can't read the help links. Ask for the *AI - Asset Insider Manager* role. |
-| A help link doesn't show | Check its **Help Keys**, **Language** and **Audience**, and that it is active. |
+| **Manage help** shows **No access** | Your security role can't read the help links. Ask for the *AI - Asset Insider Manager* role. |
+| A help link doesn't show | Check its **Language** and **Who sees it**, and on **Manage help → Your changes** that it is *Shown*. |
