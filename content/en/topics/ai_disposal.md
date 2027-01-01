@@ -130,6 +130,9 @@ asset request. Use it to tell planned replacements from losses and breakdowns in
 The [budget](ai_budget.md) line or [asset request](ai_assetrequest.md) line the disposal comes from. They show only when they
 are filled in, and can't be changed.
 
+A budget line you dispose of from the budget follows its disposal: *In Progress*, then *Completed* – or *Created* again when the
+disposal is canceled, rejected or times out. See [Line Status](ai_budget.md#line-status).
+
 ## In detail: disposals created for you {#automatic}
 
 ### Daily proposals {#proposals}

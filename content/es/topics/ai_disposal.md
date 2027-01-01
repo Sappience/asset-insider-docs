@@ -3,7 +3,7 @@ title: Enajenaciones
 keys: [ai_disposal]
 area: disposals
 order: 10
-source-hash: 6bf9325e49a9
+source-hash: 0582a639e5e0
 ---
 
 Una enajenación retira un activo del uso. Abra las enajenaciones desde **Tareas → Enajenaciones**.
@@ -135,6 +135,9 @@ activo presupuestada. Úsela para distinguir en sus informes los reemplazos plan
 
 La línea del [presupuesto](ai_budget.md) o de la [solicitud de activo](ai_assetrequest.md) de la que viene la enajenación. Se muestran
 solo cuando están rellenadas, y no se pueden cambiar.
+
+Una línea presupuestaria que enajena desde el presupuesto sigue a su enajenación: *En progreso* y después *Completado*, o de nuevo
+*Creado* si la enajenación se cancela, se rechaza o agota el tiempo. Vea [Estado de línea](ai_budget.md#line-status).
 
 ## En detalle: enajenaciones creadas automáticamente {#automatic}
 

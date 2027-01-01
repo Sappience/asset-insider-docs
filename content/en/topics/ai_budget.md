@@ -231,15 +231,17 @@ the budget and the month.
 
 | Line Status | Meaning |
 |---|---|
-| *Created* | planned; nothing requested yet |
-| *In Progress* | an asset request was created from it |
-| *Completed* | the requested asset is delivered |
+| *Created* | planned; no open request or disposal |
+| *In Progress* | an asset request or a disposal was created from it |
+| *Completed* | the requested asset is delivered, or the disposal is completed |
 
-When a budgeted asset request line is delivered, its budget line is completed. Two things to know:
+The status follows the request or disposal by itself. The line becomes *Created* again, and you can request or dispose of it once
+more, when:
 
-- If the asset request is rejected or canceled, the line stays *In Progress*.
-- A disposal created from a line doesn't change the status. The line stays *Created* and in the disposal catalog, so check the
-  existing disposals before you select **Disposal** again.
+- the asset request is rejected, times out or is canceled before it is submitted;
+- the disposal is rejected, times out or is canceled.
+
+A *Replacement* line follows its asset request, not the disposal of the replaced asset.
 
 ## In detail: how a cost finds its line {#matching}
 

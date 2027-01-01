@@ -112,13 +112,13 @@ capital type are offered.
 
 ![A budgeted asset request made from a budget line](img/budgeted-request.png)
 
-**Line Status** on the budget line follows the request:
+**Line Status** on the budget line follows the request or disposal:
 
 | Line Status | Means |
 |---|---|
-| **Created** | still a plan |
-| **In Progress** | an asset request line was created from it |
-| **Completed** | the requested asset was delivered |
+| **Created** | still a plan; also again after its request or disposal was rejected, timed out or canceled |
+| **In Progress** | an asset request line or a disposal was created from it |
+| **Completed** | the requested asset was delivered, or the disposal was completed |
 
 ## Follow spending {#actual}
 

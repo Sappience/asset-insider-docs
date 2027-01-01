@@ -3,7 +3,7 @@ title: Presupuestos
 keys: [ai_budget, ai_budgetline, ai_budgetunit]
 area: budgets
 order: 10
-source-hash: dcdada92a8e2
+source-hash: 03b98206b3ce
 ---
 
 Un presupuesto planifica los gastos e ingresos del año en activos (activos nuevos, reemplazos y enajenaciones) mes a mes, y compara
@@ -238,15 +238,17 @@ ese activo; usted elige el presupuesto y el mes.
 
 | Estado de línea | Significado |
 |---|---|
-| *Creado* | planificada; aún no se ha solicitado nada |
-| *En progreso* | se creó una solicitud de activo a partir de ella |
-| *Completado* | se entregó el activo solicitado |
+| *Creado* | planificada; sin solicitud ni enajenación abierta |
+| *En progreso* | se creó una solicitud de activo o una enajenación a partir de ella |
+| *Completado* | se entregó el activo solicitado, o se completó la enajenación |
 
-Cuando se entrega una línea de solicitud de activo presupuestada, su línea presupuestaria se completa. Dos cosas que conviene saber:
+El estado sigue por sí solo a la solicitud o a la enajenación. La línea vuelve a *Creado*, y puede solicitarla o enajenarla otra vez,
+cuando:
 
-- Si la solicitud de activo se rechaza o se cancela, la línea sigue en *En progreso*.
-- Una enajenación creada desde una línea no cambia el estado. La línea sigue en *Creado* y en el catálogo de enajenaciones, así que revise
-  las enajenaciones existentes antes de volver a seleccionar **Enajenación**.
+- la solicitud de activo se rechaza, agota el tiempo o se cancela antes de enviarse;
+- la enajenación se rechaza, agota el tiempo o se cancela.
+
+Una línea de *Reemplazo* sigue a su solicitud de activo, no a la enajenación del activo reemplazado.
 
 ## En detalle: cómo encuentra un coste su línea {#matching}
 

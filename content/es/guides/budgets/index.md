@@ -2,7 +2,7 @@
 title: Guía de presupuestos
 area: budgets
 order: 10
-source-hash: f1fbbf1291bd
+source-hash: 799c3371956a
 ---
 
 Esta guía muestra cómo planificar el gasto de un año en activos y seguirlo: crea un [presupuesto](../../topics/ai_budget.md),
@@ -121,13 +121,13 @@ También puede añadir a mano una línea presupuestaria a una solicitud: cree un
 
 ![Una solicitud de activo presupuestada creada a partir de una línea presupuestaria](img/budgeted-request.png)
 
-**Estado de línea** en la línea presupuestaria sigue a la solicitud:
+**Estado de línea** en la línea presupuestaria sigue a la solicitud o a la enajenación:
 
 | Estado de línea | Significa |
 |---|---|
-| **Creado** | todavía es un plan |
-| **En progreso** | se creó a partir de ella una línea de solicitud de activo |
-| **Completado** | se entregó el activo solicitado |
+| **Creado** | todavía es un plan; también de nuevo cuando su solicitud o enajenación se rechazó, agotó el tiempo o se canceló |
+| **En progreso** | se creó a partir de ella una línea de solicitud de activo o una enajenación |
+| **Completado** | se entregó el activo solicitado, o se completó la enajenación |
 
 ## Seguir el gasto {#actual}
 

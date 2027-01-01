@@ -92,7 +92,7 @@ the request is completed and closed. Nobody has to close it.
 | The request is submitted | purchase orders, transfer orders and disposals are created |
 | An asset is received | the line shows the asset and is completed; its budget line is *Completed* |
 | All lines are completed | the request is *Completed* and read-only |
-| Rejected or timed out | the request is *Canceled* and read-only |
+| Rejected or timed out | the request is *Canceled* and read-only; its budget lines are *Created* again and can be requested once more |
 
 The purchase cost of a budgeted request goes to its budget line, so the budget compares planned and actual spending. See
 [Planned and actual](ai_budget.md#actual).
