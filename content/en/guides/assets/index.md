@@ -65,10 +65,10 @@ The other tabs:
 | **Failure Reports**, **PPM**, **Maintenance** | failures, maintenance plans and work orders – see [below](#maintenance) |
 | **Budget**, **Costs** | budget lines and the [costs and revenues](../../topics/ai_cost.md) booked on the asset |
 | **Timeline** | the asset's history – see [below](#timeline) |
+| **Gallery** | the asset's pictures – see [below](#gallery) |
 | **Notes and Docs** | notes and files |
 
-**Intune Managed Device** appears only when the asset is linked to a device managed in Microsoft Intune. To see the asset's
-pictures, select **Show Gallery** in the command bar.
+**Intune Managed Device** appears only when the asset is linked to a device managed in Microsoft Intune. 
 
 ## Create an asset {#create}
 
@@ -179,6 +179,44 @@ value to which, and the order that made the change – for example a quick actio
 The timeline only shows history: you can't change it. For the history of all assets, open **Overview → Timeline**. More in
 [Timeline](../../topics/asset-timeline.md).
 
+## Keep pictures in the gallery {#gallery}
+
+The **Gallery** tab holds the asset's pictures, also those added on its work orders, inventory checks, service requests, failure
+reports and disposals. The same steps work on the **Gallery** tab of those records.
+
+![The Gallery tab of an asset, grouped by source](img/asset-gallery.png)
+
+### Add pictures {#gallery-add}
+
+1. Open the **Gallery** tab and select **Add images**, or drop the files on the gallery. JPG, PNG, GIF and BMP pictures of up to 10 MB
+   can be added.
+2. Write a **Description** for each picture, or one **Description for all images**. This is optional, but it helps to find them later.
+
+3. Select **Add**.
+
+On an inventory check, open the line of the asset first and add the picture there.
+
+### Find and open a picture {#gallery-open}
+
+- Search by file name or description, or choose one **Source**.
+- With **Group by**, arrange the pictures by *Source* or *Month*, or choose *None*.
+- Select a picture to open it in full size. There you can also download it or open it in a new tab.
+
+![An opened picture with its details and commands](img/gallery-picture.png)
+
+### Change a picture {#gallery-change}
+
+Select **More commands** (⋮) on a picture:
+
+- **Edit description** – say what the picture shows.
+- **Set as asset photo** – use it as the **Asset Photo**. The earlier photo is kept in the gallery.
+- **Replace** – put another file in its place.
+- **Delete** – delete it for good, in every gallery where it shows.
+
+To delete several, point at the pictures, mark their check boxes and select **Delete** at the top.
+
+Pictures of a completed or canceled record can't be changed any more. More in [Images Gallery](../../topics/images-gallery.md).
+
 ## When something goes wrong {#troubleshooting}
 
 | You see | What to do |
@@ -188,4 +226,5 @@ The timeline only shows history: you can't change it. For the history of all ass
 | The **Group** you need isn't offered | Choose the right **Category** first: only its groups are offered. A missing group is added by an administrator, see [Categories and groups](../../topics/ai_group.md). |
 | *The Asset is reserved for another transaction.* | A transfer order, work order or other transaction holds the asset. **Reservation Status** shows which kind; finish or cancel that transaction first. |
 | An asset is missing from the list | It may be inactive, or in a business unit you can't see. Switch the view to *Inactive Assets*, or ask your administrator. |
+| **Add images** is grey | The asset is inactive, or you may not change it. Point at the command to see why. |
 | **Parameters** shows required values without a value | Fill them in on the **Parameters** tab. See [Enter values](../../topics/ai_parameter.md#values). |

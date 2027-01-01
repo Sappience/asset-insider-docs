@@ -2,7 +2,7 @@
 title: Guía de activos
 area: assets
 order: 10
-source-hash: c251b0632b68
+source-hash: 91304a58e49d
 ---
 
 Esta guía muestra el trabajo diario con los activos: encuentra un activo, lee su formulario, crea o edita uno, ve dónde está en
@@ -65,10 +65,11 @@ Las otras pestañas:
 | **Informes de fallos**, **MPP**, **Mantenimiento** | fallos, planes de mantenimiento y órdenes de trabajo – vea [más abajo](#maintenance) |
 | **Presupuesto**, **Costes** | líneas de presupuesto y los [costes e ingresos](../../topics/ai_cost.md) registrados en el activo |
 | **Cronología** | el historial del activo – vea [más abajo](#timeline) |
+| **Galería** | las imágenes del activo – vea [más abajo](#gallery) |
 | **Notas y documentos** | notas y archivos |
 
 **Dispositivo administrado por Intune** solo aparece cuando el activo está vinculado a un dispositivo administrado en Microsoft
-Intune. Para ver las imágenes del activo, seleccione **Show Gallery** en la barra de comandos.
+Intune.
 
 ## Crear un activo {#create}
 
@@ -184,6 +185,45 @@ una acción rápida o una orden de transferencia) o *Manualmente*.
 La cronología solo muestra el historial: no se puede cambiar. Para el historial de todos los activos, abra
 **Resumen → Cronología de activos**. Más en [Cronología de activos](../../topics/asset-timeline.md).
 
+## Guardar imágenes en la galería {#gallery}
+
+La pestaña **Galería** contiene las imágenes del activo, también las agregadas en sus órdenes de trabajo, verificaciones de inventario,
+solicitudes de servicio, informes de fallos y enajenaciones. Los mismos pasos sirven en la pestaña **Galería** de esos registros.
+
+![La pestaña Galería de un activo, agrupada por origen](img/asset-gallery.png)
+
+### Agregar imágenes {#gallery-add}
+
+1. Abra la pestaña **Galería** y seleccione **Agregar imágenes**, o suelte los archivos sobre la galería. Se pueden agregar imágenes JPG,
+   PNG, GIF y BMP de hasta 10 MB.
+2. Escriba una **Descripción** para cada imagen, o una **Descripción para todas las imágenes**. Es opcional, pero ayuda a encontrarlas
+   después.
+3. Seleccione **Agregar**.
+
+En una verificación de inventario, abra primero la línea del activo y agregue allí la imagen.
+
+### Encontrar y abrir una imagen {#gallery-open}
+
+- Busque por nombre de archivo o descripción, o elija un **Origen**.
+- Con **Agrupar por**, ordene las imágenes por *Origen* o *Mes*, o elija *Sin agrupar*.
+- Seleccione una imagen para abrirla a tamaño completo. Allí también puede descargarla o abrirla en una pestaña nueva.
+
+![Una imagen abierta con sus datos y comandos](img/gallery-picture.png)
+
+### Cambiar una imagen {#gallery-change}
+
+Seleccione **Más comandos** (⋮) en la imagen:
+
+- **Editar descripción** – diga qué muestra la imagen.
+- **Establecer como foto del activo** – la usa como **Foto del activo**. La foto anterior se conserva en la galería.
+- **Reemplazar** – pone otro archivo en su lugar.
+- **Eliminar** – la elimina definitivamente, en todas las galerías donde se muestra.
+
+Para eliminar varias, apunte a las imágenes, marque sus casillas y seleccione **Eliminar** arriba.
+
+Las imágenes de un registro completado o cancelado ya no se pueden cambiar. Más en
+[Galería de imágenes](../../topics/images-gallery.md).
+
 ## Cuando algo sale mal {#troubleshooting}
 
 | Ve | Qué hacer |
@@ -193,4 +233,5 @@ La cronología solo muestra el historial: no se puede cambiar. Para el historial
 | No se ofrece el **Grupo** que necesita | Elija primero la **Categoría** correcta: solo se ofrecen sus grupos. Un grupo que falta lo añade un administrador, vea [Categorías y grupos](../../topics/ai_group.md). |
 | *El activo está reservado para otra transacción.* | Una orden de transferencia, una orden de trabajo u otra transacción retiene el activo. **Estado de la reserva** muestra de qué tipo; termine o cancele primero esa transacción. |
 | Falta un activo en la lista | Puede estar inactivo o en una unidad de negocio que usted no ve. Cambie la vista a *Activos inactivos* o pregunte a su administrador. |
+| **Agregar imágenes** está en gris | El activo está inactivo o no puede cambiarlo. Apunte al comando para ver por qué. |
 | **Parámetros** muestra valores obligatorios sin valor | Rellénelos en la pestaña **Parámetros**. Vea [Introducir valores](../../topics/ai_parameter.md#values). |

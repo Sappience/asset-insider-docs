@@ -3,7 +3,7 @@ title: Verificaciones de inventario
 keys: [ai_inventorycheck, ai_inventoryline, ai_inventorycheckparametervalue, new_inventorycheck]
 area: inventory-checks
 order: 10
-source-hash: 81c4e10617ed
+source-hash: e3c02f09a45e
 ---
 
 Una verificación de inventario cuenta los activos y artículos de una ubicación, encuentra lo que falta o está mal ubicado y, de
@@ -167,7 +167,14 @@ activo *No reparable* recibe una [enajenación](ai_disposal.md#origin).
 
 ### Notas y Foto del activo {#notes-photo}
 
-Las notas se quedan en la línea. Una foto nueva sustituye a la foto del activo cuando la verificación se completa.
+Las notas se quedan en la línea. Una foto nueva sustituye a la foto del activo cuando la verificación se completa. La foto
+anterior se conserva en la galería del activo.
+
+### Galería {#gallery}
+
+Más imágenes de lo que encontró. Agréguelas en la pestaña **Galería** de la línea mientras la verificación está *En progreso*. La pestaña
+**Galería** de la verificación muestra las imágenes de todas sus líneas, que también se ven en la galería de cada activo. Más en
+[Galería de imágenes](images-gallery.md).
 
 ### Un activo que no está en la lista {#additional}
 

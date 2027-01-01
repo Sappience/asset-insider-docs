@@ -3,7 +3,7 @@ title: Módulos y ajustes
 keys: [ai_module, ai_setting, ai_licenseinformation, environmentvariabledefinition, environmentvariablevalue, ai_flowrequest]
 area: administration
 order: 10
-source-hash: 40d341eb2484
+source-hash: 2ff2599947f4
 ---
 
 Los administradores activan funciones e integraciones opcionales con **módulos**, en **Configuración → Configuraciones de la aplicación →
@@ -56,14 +56,14 @@ tiene una sola guía, y un campo de Intune rellena un solo parámetro. Pasos:
 | *Integración con Microsoft Intune* | los activos muestran su pestaña **Dispositivo administrado por Intune**, y sus [parámetros](ai_parameter.md#other-sources) se rellenan a partir del dispositivo |
 | *Presupuestación* | los [presupuestos](ai_budget.md#create) nuevos empiezan en el mes que defina; los existentes conservan sus meses |
 | *Botones – Guías prácticas* | una guía queda vinculada a una tabla |
-| *Galería de imágenes* | el lugar donde se guardan las fotos de los activos |
+| *Galería de imágenes* | las imágenes nuevas de la [galería](images-gallery.md) se guardan en el lugar que elija; sin el módulo, en Dataverse |
 
 ## Quién hace qué {#roles}
 
 | Quién | Hace |
 |---|---|
 | **AI - Asset Insider Manager** | crea y cambia los módulos y sus ajustes |
-| Administrador del sistema | además, ve, introduce y cambia las claves del mapa |
+| Administrador del sistema | además, ve, introduce y cambia las claves del mapa; configura, prueba y prepara el [almacenamiento de imágenes](#image-gallery) |
 | Miembros del equipo *Azure Maps* | ven las pestañas del mapa |
 | Administrador de Power Platform | cambia las variables de entorno |
 | Todos los demás con un rol de Asset Insider | leen los módulos y la información de licencia |
@@ -119,13 +119,46 @@ se crea un presupuesto, y uno que ya existe no cambia.
 
 ### Galería de imágenes {#image-gallery}
 
-Dónde se guardan las fotos de los activos: SharePoint o Azure Blob Storage. **Almacenamiento de destino** indica cuál, y el formulario pide
-entonces la dirección:
+Dónde se guardan las imágenes de la [Galería de imágenes](images-gallery.md). **Almacenamiento de destino** indica adónde van las nuevas:
 
-- SharePoint – **Host del sitio de SharePoint** e **Id. de lista de SharePoint**;
-- Azure Blob Storage – **Cuenta de Azure Blob Storage** y **Contenedor de Azure Blob**.
+| Almacenamiento de destino | Elíjalo cuando | También se requiere |
+|---|---|---|
+| *Dataverse* | no quiere configurar nada; también se usa cuando no hay módulo | – |
+| *SharePoint* | tiene muchas imágenes y las quiere en su propio sitio de SharePoint | **Host del sitio de SharePoint**, **Id. de lista de SharePoint** |
+| *Azure Blob Storage* | tiene muchas imágenes y usa Azure | **Cuenta de Azure Blob Storage**, **Contenedor de Azure Blob** |
+| *Amazon S3* | su empresa guarda sus archivos en AWS; hable antes con el soporte de Asset Insider | **Bucket de Amazon S3**, **Región de Amazon S3**, **ARN del rol de AWS** |
 
-Decídalo antes de guardar: el almacenamiento no se puede cambiar después.
+Las personas no notan la diferencia: agregan y abren las imágenes de la misma manera. Los pasos:
+[Configurar el almacenamiento de imágenes](../guides/administration/index.md#image-storage).
+
+#### La aplicación de imágenes {#storage-app}
+
+Fuera de Dataverse, Asset Insider abre el almacenamiento con un registro de aplicación de su propia organización, la aplicación de imágenes.
+**Id. de la aplicación de almacenamiento** e **Id. de inquilino del almacenamiento** la identifican. Su secreto de cliente se introduce con
+**Establecer secreto de la aplicación**, que lo comprueba en Microsoft Entra. Se guarda protegido y no se vuelve a mostrar. **Caducidad del
+secreto de la aplicación** es la fecha que introduce con él; el módulo le avisa 30 días antes. Después de esa fecha, las imágenes del
+almacenamiento no se pueden abrir hasta que haya un secreto nuevo.
+
+**Probar conexión** carga un archivo pequeño en cada almacenamiento rellenado, lo lee y lo elimina. Funciona antes de cambiar, para que pueda
+estar seguro de antemano.
+
+#### Cambiar a otro almacenamiento {#storage-switch}
+
+Puede cambiar **Almacenamiento de destino** en cualquier momento. Las imágenes nuevas van al nuevo almacenamiento. Las existentes se quedan
+donde están y se pueden seguir abriendo, reemplazando y eliminando; una imagen reemplazada pasa al nuevo almacenamiento. Por eso, conserve
+los campos del almacenamiento anterior mientras haya imágenes en él: el módulo avisa cuando los cambia.
+
+#### Imágenes de la galería anterior {#storage-existing}
+
+Las imágenes agregadas en SharePoint o Azure Blob Storage antes de que existiera la pestaña **Galería** se muestran sin miniatura y al
+principio no se pueden reemplazar ni eliminar. **Preparar imágenes existentes** crea las miniaturas y marca las imágenes como pertenecientes
+a este entorno. Los archivos no cambian. Se puede detener y continuar más tarde.
+
+#### Copias de un entorno {#storage-copy}
+
+Cada entorno necesita su propio sitio, contenedor o bucket y su propio secreto. Una copia muestra las imágenes del original, pero no puede
+agregar, reemplazar ni eliminar ninguna fuera de Dataverse hasta que el almacenamiento se configure en ella. **Entorno del almacenamiento** contiene el
+entorno en el que se configuró el almacenamiento.
 
 ## En detalle: información de licencia {#licence}
 

@@ -1,6 +1,6 @@
 ---
 title: Assets
-keys: [ai_asset, ai_assetevent, ai_attachedtool, ai_equipment, ai_image, ai_manageddevice, ai_document, ai_assetpin]
+keys: [ai_asset, ai_assetevent, ai_attachedtool, ai_equipment, ai_manageddevice, ai_document, ai_assetpin]
 area: assets
 order: 10
 ---
@@ -130,7 +130,7 @@ and its use.
 **Description** says more. For an asset from a purchase order, it is the **OEM Description** of its group.
 
 **Asset Photo** is shown on the form, on the [map](asset-insider-map.md) and in the hierarchy. An asset without its own photo gets
-its group's photo when it is received from a purchase order, or when the group's photo changes.
+its group's photo when it is received from a purchase order, or when the group's photo changes. Any picture of the [gallery](images-gallery.md#set-photo) can become the photo, and the earlier photo is kept there.
 
 ### Internal Number {#internal-number}
 
@@ -415,8 +415,9 @@ Notes and files of the asset, for example its manual or acceptance report.
 
 ### Images {#images}
 
-More pictures than the one **Asset Photo**, for example of damage or of the type plate. **Show Gallery** opens them. A picture can
-be up to 10 MB.
+The **Gallery** tab holds more pictures than the one **Asset Photo**, for example of damage or of the type plate. It also shows the
+pictures added on the asset's work orders, inventory checks, service requests, failure reports and disposals. A picture can be up to
+10 MB. More in [Images Gallery](images-gallery.md).
 
 ### Intune Managed Device {#intune}
 
@@ -436,7 +437,6 @@ Labels on the asset's 3D model, for example on a valve or a filter. They are sho
 
 - **Quick Action** – starts a [quick action](ai_quickaction.md) for this asset, with its location filled in.
 - **Hierarchy** – opens the asset in the [Hierarchy Explorer](hierarchy-explorer.md).
-- **Show Gallery** – opens the asset's images.
 
 ### Views {#views}
 

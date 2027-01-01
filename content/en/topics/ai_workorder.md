@@ -345,6 +345,12 @@ A failure report has a **Failure Type**, a **Failure Cause** and a **Failure Act
 the causes of the chosen type and the actions of the chosen cause are offered. A failure type can also start an event
 [maintenance plan](maintenance-plan.md).
 
+### Gallery {#gallery}
+
+Pictures of the work, for example before and after the repair. They show in the gallery of the asset too. The tab appears once the work
+order has an **Asset**; when the order is completed or canceled, its pictures can't be changed any more. More in
+[Images Gallery](images-gallery.md).
+
 ### Follow-up orders {#follow-up}
 
 An order created with *With New Follow-Up Order* names the earlier one in **Associated Work Order**. The earlier order lists

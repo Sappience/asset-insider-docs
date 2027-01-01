@@ -197,6 +197,12 @@ approval.
 The **Costs** tab lists what belongs to the disposal: the revenue of a sale, booked for you as *Sold*, and other costs you
 add, for example the fee for taking the asset away.
 
+### Gallery {#gallery}
+
+Pictures that show the state of the asset when it left. They show in the gallery of the asset too. The tab appears once the disposal has
+an asset; when the disposal is completed or canceled, its pictures can't be changed any more. More in
+[Images Gallery](images-gallery.md).
+
 ## Guides {#guides}
 
 - [Disposals guide](../guides/disposals/index.md){#ai-disposal-disposals-guide}

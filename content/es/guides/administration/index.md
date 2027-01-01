@@ -2,7 +2,7 @@
 title: Guía de administración
 area: administration
 order: 10
-source-hash: 458eea241a7e
+source-hash: c707feafe919
 ---
 
 Esta guía es para el administrador que configura Asset Insider para la organización: dónde están los ajustes, cómo activar y
@@ -13,7 +13,7 @@ organización.
 
 - Necesita acceso al área **Configuración**. La ayuda la cambian los gestores de Asset Insider.
 - Algunos módulos necesitan antes datos de su equipo de TI: una clave de mapa para **Azure Maps**, el sitio de SharePoint o el
-  almacenamiento de Azure Blob para **Galería de imágenes**, y acceso a Intune para **Integración con Microsoft Intune**.
+  almacenamiento de Azure Blob y la aplicación de imágenes para **Galería de imágenes**, y acceso a Intune para **Integración con Microsoft Intune**.
 - Los usuarios, las unidades de negocio, los equipos y los roles de seguridad se explican en
   [Usuarios y acceso](../../topics/systemuser.md).
 
@@ -47,7 +47,7 @@ Un módulo activa una función o una integración opcional. Hay un módulo por c
    - *Botones – Guías prácticas* – guías prácticas vinculadas a tablas;
    - *Integración con Microsoft Intune* – los dispositivos administrados desde Intune;
    - *Presupuestación* – el año fiscal de los presupuestos;
-   - *Galería de imágenes* – dónde se guardan las fotos de los activos.
+   - *Galería de imágenes* – dónde se guardan las fotos de los activos, vea [más abajo](#image-storage).
 
    ![Un módulo nuevo: las opciones de Tipo de módulo](img/new-module.png)
 
@@ -71,6 +71,74 @@ Dos módulos tienen filas de **Configuración del módulo** debajo de sus campos
 
 Seleccione **+** (Nuevo) en **Configuración del módulo** para añadir una fila. El nombre de cada ajuste debe ser único. Más en
 [Módulos y ajustes](../../topics/ai_module.md#settings).
+
+## Configurar el almacenamiento de imágenes {#image-storage}
+
+Las imágenes de la [Galería de imágenes](../../topics/images-gallery.md) se guardan en Dataverse, y no tiene que hacer nada para ello. Siga
+este capítulo para guardar las imágenes nuevas en SharePoint o Azure Blob Storage. Necesita el rol **System Administrator**, y un
+administrador de Microsoft Entra y del almacenamiento. Qué significa cada campo está en
+[Módulos y ajustes](../../topics/ai_module.md#image-gallery).
+
+### Crear la aplicación de imágenes {#picture-app}
+
+Una vez para su organización. Una sola aplicación sirve para todos sus entornos.
+
+1. En el centro de administración de Microsoft Entra, abra **App registrations** y seleccione **New registration**. Póngale un nombre, por
+   ejemplo *Asset Insider Image Storage*, solo para esta organización y sin dirección de redirección.
+2. Anote el **Application (client) ID** y el **Directory (tenant) ID**.
+3. Para SharePoint, agregue el permiso de aplicación **Sites.Selected** de Microsoft Graph y conceda el consentimiento de administrador. No
+   necesita ningún otro permiso.
+
+### Preparar el almacenamiento {#prepare-storage}
+
+Una vez para cada entorno. Un entorno de pruebas nunca debe usar el almacenamiento de producción.
+
+**SharePoint**
+
+1. Cree un sitio para las imágenes con una biblioteca de documentos. Anote la dirección del sitio y el id. de lista de la biblioteca.
+2. Dé a la aplicación de imágenes el rol *write* solo en ese sitio, con Microsoft Graph.
+
+**Azure Blob Storage**
+
+1. Cree una cuenta de almacenamiento con un contenedor privado.
+2. Dé a la aplicación de imágenes el rol *Storage Blob Data Contributor* en el contenedor y *Storage Blob Delegator* en la cuenta. Los roles
+   nuevos pueden tardar unos minutos.
+3. Agregue una regla CORS al servicio Blob: la dirección de su entorno como origen, los métodos GET, HEAD, PUT y OPTIONS, y los encabezados
+   `content-type` y `x-ms-*`.
+
+### Conectar y cambiar {#connect-storage}
+
+1. En **Configuración → Módulos**, abra el módulo **Galería de imágenes**. Si no hay ninguno, [créelo](#modules) con **Almacenamiento de
+   destino** *Dataverse*.
+2. Rellene los campos del nuevo almacenamiento y seleccione **Guardar**. De momento, deje **Almacenamiento de destino** como está.
+3. En la aplicación de imágenes, cree un secreto de cliente para este entorno y copie su valor (**Value**).
+4. En el módulo, seleccione **Establecer secreto de la aplicación**. Introduzca el id. de la aplicación, el id. de inquilino, el secreto y
+   la fecha en que caduca, y guarde.
+5. Seleccione **Probar conexión**. Los cuatro pasos deben salir bien. Si alguno falla, el mensaje dice qué comprobar.
+6. Cambie **Almacenamiento de destino** al nuevo almacenamiento y seleccione **Guardar**. A partir de ahora, las imágenes nuevas van allí.
+7. Agregue, abra, reemplace y elimine una imagen en un activo para ver que funciona.
+
+### Preparar las imágenes existentes {#prepare-pictures}
+
+Solo cuando su organización ya tenía imágenes en SharePoint o Azure Blob Storage antes de que existiera la pestaña **Galería**.
+
+1. Siga los pasos anteriores con el mismo sitio o contenedor que antes.
+2. Abra el módulo en el entorno donde se agregaron las imágenes, nunca en una copia, y seleccione **Preparar imágenes existentes**.
+3. Confirme que este es el entorno original y empiece. Mantenga la ventana abierta. Puede detenerse y continuar más tarde.
+4. Compruebe las imágenes que se nombran como no preparadas. Su archivo se eliminó, o el módulo indica otro sitio o contenedor que antes.
+
+### Renovar el secreto {#renew-secret}
+
+El módulo le avisa 30 días antes de que caduque el secreto. Cree uno nuevo en la aplicación de imágenes, introdúzcalo con **Establecer
+secreto de la aplicación** y seleccione **Probar conexión**. Después elimine el anterior en Microsoft Entra.
+
+### Después de copiar un entorno {#copied-environment}
+
+La copia también contiene el secreto del original, así que quienes tienen acceso a la copia pueden abrir las imágenes del original.
+
+1. Dé a la copia su propio sitio o contenedor. Para Azure Blob Storage, agregue también la regla CORS con la dirección de la copia.
+2. En el módulo de la copia, introdúzcalo para cada almacenamiento que esté rellenado.
+3. Seleccione **Establecer secreto de la aplicación** con un secreto propio y después **Probar conexión**.
 
 ## Desactivar un módulo {#deactivate}
 

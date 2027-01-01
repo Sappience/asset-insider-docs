@@ -160,6 +160,12 @@ more than describe the problem:
 **Description** says in your own words what you see, where and since when. It becomes the **Work Order Description**. **Photo** shows
 the problem, so the team can bring the right parts. The photo stays on the request.
 
+### Gallery {#gallery}
+
+More pictures of the problem. They show in the gallery of the asset and of the request's failure report too. The tab appears once the
+request has an **Asset**; when the request is completed or canceled, its pictures can't be changed any more. More in
+[Images Gallery](images-gallery.md).
+
 ### Failure Report {#failure-report}
 
 The failure report created on submit. It shows only when there is one. The cause and the action are added there once they are known

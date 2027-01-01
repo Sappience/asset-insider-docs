@@ -11,8 +11,8 @@ optional features on and off with [modules](../../topics/ai_module.md), and how 
 ## Before you start {#before}
 
 - You need access to the **Settings** area. Changing the help is for Asset Insider managers.
-- Some modules need details from your IT team first: a map key for **Maps**, the SharePoint site or Azure Blob storage for
-  **Image Gallery**, access to Intune for **Microsoft Intune Integration**.
+- Some modules need details from your IT team first: a map key for **Maps**, the SharePoint site or Azure Blob storage and the
+  picture app for **Image Gallery**, access to Intune for **Microsoft Intune Integration**.
 - Users, business units, teams and security roles are covered in [Users and access](../../topics/systemuser.md).
 
 ## Find the settings {#settings-area}
@@ -45,7 +45,7 @@ A module switches on an optional feature or integration. There is one module per
    - *Buttons - How To Guides* – how-to guides linked to tables;
    - *Microsoft Intune Integration* – managed devices from Intune;
    - *Budgeting* – the fiscal year of budgets;
-   - *Image Gallery* – where asset pictures are stored.
+   - *Image Gallery* – where asset pictures are stored, see [below](#image-storage).
 
    ![A new module: the Module Type choices](img/new-module.png)
 
@@ -69,6 +69,74 @@ Two modules have **Module Settings** rows below their fields:
 
 Select **+** (New) in **Module Settings** to add a row. Each setting's name must be unique. More in
 [Modules and settings](../../topics/ai_module.md#settings).
+
+## Set up the image storage {#image-storage}
+
+The pictures of the [Images Gallery](../../topics/images-gallery.md) are stored in Dataverse, and you don't have to do anything for it.
+Follow this chapter to store new pictures in SharePoint or Azure Blob Storage instead. You need the **System Administrator** role, and
+an administrator of Microsoft Entra and of the storage. What each field means is in
+[Modules and settings](../../topics/ai_module.md#image-gallery).
+
+### Create the picture app {#picture-app}
+
+Once for your organisation. One app serves all your environments.
+
+1. In the Microsoft Entra admin center, open **App registrations** and select **New registration**. Give it a name, for example
+   *Asset Insider Image Storage*, for this organisation only and without a redirect address.
+2. Note the **Application (client) ID** and the **Directory (tenant) ID**.
+3. For SharePoint, add the Microsoft Graph application permission **Sites.Selected** and grant admin consent. It needs no other
+   permission.
+
+### Prepare the storage {#prepare-storage}
+
+Once for each environment. Never let a test environment use the storage of production.
+
+**SharePoint**
+
+1. Create a site for the pictures with a document library. Note the address of the site and the list ID of the library.
+2. Give the picture app the *write* role on this one site, with Microsoft Graph.
+
+**Azure Blob Storage**
+
+1. Create a storage account with a private container.
+2. Give the picture app the role *Storage Blob Data Contributor* on the container and *Storage Blob Delegator* on the account. New roles
+   can need a few minutes.
+3. Add a CORS rule to the Blob service: the address of your environment as origin, the methods GET, HEAD, PUT and OPTIONS, and the headers
+   `content-type` and `x-ms-*`.
+
+### Connect and switch {#connect-storage}
+
+1. In **Settings → Modules**, open the **Image Gallery** module. If there is none, [create it](#modules) with **Target Storage**
+   *Dataverse*.
+2. Fill in the fields of the new storage and select **Save**. Leave **Target Storage** as it is for now.
+
+3. In the picture app, create a client secret for this environment and copy its **Value**.
+4. On the module, select **Set app secret**. Enter the app ID, the tenant ID, the secret and the date it expires, then save.
+5. Select **Test connection**. All four steps must pass. If one doesn't, the message says what to check.
+6. Change **Target Storage** to the new storage and select **Save**. New pictures go there from now on.
+7. Add, open, replace and delete a picture on an asset to see that it works.
+
+### Prepare existing pictures {#prepare-pictures}
+
+Only when your organisation already had pictures in SharePoint or Azure Blob Storage before the **Gallery** tab existed.
+
+1. Do the steps above with the same site or container as before.
+2. Open the module in the environment where the pictures were added, never in a copy of it, and select **Prepare existing pictures**.
+3. Confirm that this is the original environment, and start. Keep the window open. You can stop and continue later.
+4. Check the pictures named as not prepared. Their file was deleted, or the module names another site or container than before.
+
+### Renew the secret {#renew-secret}
+
+The module warns you 30 days before the secret expires. Create a new one in the picture app, enter it with **Set app secret**, and select
+**Test connection**. Then delete the old one in Microsoft Entra.
+
+### After copying an environment {#copied-environment}
+
+The copy also holds the secret of the original, so people with access to the copy can open the original's pictures.
+
+1. Give the copy its own site or container. For Azure Blob Storage, also add the CORS rule with the address of the copy.
+2. On the module in the copy, enter it for every storage that is filled in.
+3. Select **Set app secret** with a secret of its own, then **Test connection**.
 
 ## Switch a module off {#deactivate}
 

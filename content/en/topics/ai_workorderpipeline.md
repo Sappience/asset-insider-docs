@@ -135,6 +135,11 @@ Cost**, the sum of their confirmed costs. Canceled and missed work orders are le
 | *Missed* | all are closed; none was completed, and at least one was missed |
 | *Canceled* | all are canceled, or the pipeline stayed empty |
 
+### Gallery {#gallery}
+
+The pictures of the whole job: those added on the pipeline and those of all its work orders. Once the pipeline is completed or canceled,
+its own pictures can't be changed any more. More in [Images Gallery](images-gallery.md).
+
 ### Origin {#origin}
 
 Where the pipeline came from: the **Maintenance Plan**, the **Enrollment Line** – the planned action – and the **Pipeline Template**.

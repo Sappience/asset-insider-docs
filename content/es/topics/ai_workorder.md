@@ -3,7 +3,7 @@ title: Órdenes de trabajo
 keys: [ai_workorder, ai_task, ai_assignee, ai_failurereport, ai_workorderline, ai_bpf_workorder, work-orders, ai-dialogs]
 area: maintenance
 order: 10
-source-hash: c153c1f439e2
+source-hash: f22f6dba958d
 ---
 
 Una orden de trabajo registra el trabajo que hay que hacer en un activo. Se abren desde **Mantenimiento → Órdenes de trabajo**.
@@ -349,6 +349,12 @@ encontrados; al completar la orden, sus informes de fallo se vinculan al activo.
 Un informe de fallo tiene un **Tipo de fallo**, una **Causa de fallo** y una **Acción de fallo**. Cada uno depende del anterior: solo
 se ofrecen las causas del tipo elegido y las acciones de la causa elegida. Un tipo de fallo también puede poner en marcha un
 [plan de mantenimiento](maintenance-plan.md) por evento.
+
+### Galería {#gallery}
+
+Imágenes del trabajo, por ejemplo antes y después de la reparación. También se muestran en la galería del activo. La pestaña aparece cuando
+la orden de trabajo tiene un **Activo**; una vez completada o cancelada, sus imágenes ya no se pueden cambiar. Más en
+[Galería de imágenes](images-gallery.md).
 
 ### Órdenes de seguimiento {#follow-up}
 

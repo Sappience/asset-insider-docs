@@ -52,14 +52,14 @@ guide, and an Intune field fills one parameter. Steps:
 | *Microsoft Intune Integration* | assets show their **Intune Managed Device** tab, and their [parameters](ai_parameter.md#other-sources) are filled from the device |
 | *Budgeting* | new [budgets](ai_budget.md#create) start in the month you set; existing budgets keep their months |
 | *Buttons - How To Guides* | a guide is linked to a table |
-| *Image Gallery* | the place where asset pictures are stored |
+| *Image Gallery* | new pictures of the [gallery](images-gallery.md) are stored in the place you choose; without the module, in Dataverse |
 
 ## Who does what {#roles}
 
 | Who | Does |
 |---|---|
 | **AI - Asset Insider Manager** | creates and changes modules and their settings |
-| System administrator | also sees, enters and changes the map keys |
+| System administrator | also sees, enters and changes the map keys; sets up, tests and prepares the [image storage](#image-gallery) |
 | Members of the *Azure Maps* team | see the map tabs |
 | Power Platform administrator | changes environment variables |
 | Everyone else with an Asset Insider role | reads modules and the licence information |
@@ -116,12 +116,45 @@ is created, and a budget that exists doesn't change.
 
 ### Image Gallery {#image-gallery}
 
-Where asset pictures are stored: SharePoint or Azure Blob storage. **Target Storage** says which, and the form then asks for the address:
+Where the pictures of the [Images Gallery](images-gallery.md) are stored. **Target Storage** says where new pictures go:
 
-- SharePoint – **SharePoint Site Host** and **SharePoint List Id**;
-- Azure Blob Storage – **Azure Blob Storage Account** and **Azure Blob Container**.
+| Target Storage | Choose it when | Also required |
+|---|---|---|
+| *Dataverse* | you want nothing to set up; also used when there is no module | – |
+| *SharePoint* | you have many pictures and want them in your own SharePoint site | **SharePoint Site Host**, **SharePoint List Id** |
+| *Azure Blob Storage* | you have many pictures and use Azure | **Azure Blob Storage Account**, **Azure Blob Container** |
+| *Amazon S3* | your company keeps its files in AWS; talk to Asset Insider support first | **Amazon S3 Bucket**, **Amazon S3 Region**, **AWS Role ARN** |
 
-Decide before you save: the storage can't be changed afterwards.
+People don't notice the difference: they add and open pictures in the same way. Steps:
+[Set up the image storage](../guides/administration/index.md#image-storage).
+
+#### The picture app {#storage-app}
+
+Outside Dataverse, Asset Insider opens the storage with an app registration of your own organisation, the picture app. **Storage App
+ID** and **Storage Tenant ID** name it. Its client secret is entered with **Set app secret**, which checks it with Microsoft Entra. It
+is stored protected and never shown again. **App Secret Expires** is the date you enter with it; the module warns you 30 days
+before. After that date pictures in the storage can't be opened until there is a new secret.
+
+**Test connection** uploads a small file to each storage that is filled in, reads it and deletes it. It works before you switch, so you can
+be sure first.
+
+#### Switch to another storage {#storage-switch}
+
+You can change **Target Storage** at any time. New pictures go to the new storage. Existing ones stay where they are and can still be
+opened, replaced and deleted; a replaced picture moves to the new storage. So keep the fields of the earlier storage as long as
+pictures are in it: the module warns when you change them.
+
+#### Pictures of the earlier gallery {#storage-existing}
+
+Pictures added in SharePoint or Azure Blob Storage before the **Gallery** tab existed show without a preview and can't be replaced or
+deleted at first. **Prepare existing pictures** makes the previews and marks the pictures as belonging to this environment. The files
+don't change. It can be stopped and continued later.
+
+#### Copies of an environment {#storage-copy}
+
+Each environment needs its own site, container or bucket and its own secret. A copy shows the pictures of the original, but can't add,
+replace or delete any outside Dataverse until the storage is set up there. **Storage Environment** holds the environment the storage
+was set up in.
 
 ## In detail: licence information {#licence}
 

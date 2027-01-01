@@ -3,7 +3,7 @@ title: Pipelines
 keys: [ai_workorderpipeline]
 area: maintenance
 order: 20
-source-hash: b93b7385a304
+source-hash: 3df694806be5
 ---
 
 Un pipeline agrupa las órdenes de trabajo de un trabajo mayor – por ejemplo todas las revisiones del servicio anual de una
@@ -142,6 +142,11 @@ porque no se hizo ningún trabajo.
 | *Completado* | todas están cerradas, y al menos una se completó |
 | *No realizado* | todas están cerradas; ninguna se completó, y al menos una no se realizó |
 | *Cancelado* | todas están canceladas, o el pipeline se quedó vacío |
+
+### Galería {#gallery}
+
+Las imágenes de todo el trabajo: las agregadas en el pipeline y las de todas sus órdenes de trabajo. Una vez completado o cancelado el
+pipeline, sus propias imágenes ya no se pueden cambiar. Más en [Galería de imágenes](images-gallery.md).
 
 ### Origen {#origin}
 

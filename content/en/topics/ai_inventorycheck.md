@@ -160,7 +160,13 @@ end, so mark every asset you see.
 
 ### Notes and Asset Photo {#notes-photo}
 
-Notes stay with the line. A new photo replaces the asset's photo when the check is completed.
+Notes stay with the line. A new photo replaces the asset's photo when the check is completed. The earlier photo is kept in the asset's
+gallery.
+
+### Gallery {#gallery}
+
+More pictures of what you found. Add them on the **Gallery** tab of the line while the check is *In Progress*. The **Gallery** tab of the
+check shows the pictures of all its lines, and they show in the gallery of each asset. More in [Images Gallery](images-gallery.md).
 
 ### An asset that isn't on the list {#additional}
 

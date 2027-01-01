@@ -3,7 +3,7 @@ title: Solicitudes de servicio
 keys: [ai_servicerequest, ai_bpf_servicerequest, ai_servicecategory, ai_problemtype]
 area: service-requests
 order: 10
-source-hash: 93fc945ba6b0
+source-hash: 5f659390a1a7
 ---
 
 Una solicitud de servicio informa de un problema o pide un servicio, normalmente para un activo. Abra las solicitudes de servicio
@@ -164,6 +164,12 @@ Hace más que describir el problema:
 
 **Descripción** dice con sus propias palabras qué ve, dónde y desde cuándo. Pasa a ser la **Descripción de la orden de trabajo**.
 **Foto** muestra el problema, para que el equipo pueda llevar las piezas adecuadas. La foto se queda en la solicitud.
+
+### Galería {#gallery}
+
+Más imágenes del problema. También se muestran en la galería del activo y del informe de fallo de la solicitud. La pestaña aparece cuando
+la solicitud tiene un **Activo**; una vez completada o cancelada, sus imágenes ya no se pueden cambiar. Más en
+[Galería de imágenes](images-gallery.md).
 
 ### Informe de fallo {#failure-report}
 

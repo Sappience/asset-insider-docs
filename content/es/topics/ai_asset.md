@@ -1,9 +1,9 @@
 ---
 title: Activos
-keys: [ai_asset, ai_assetevent, ai_attachedtool, ai_equipment, ai_image, ai_manageddevice, ai_document, ai_assetpin]
+keys: [ai_asset, ai_assetevent, ai_attachedtool, ai_equipment, ai_manageddevice, ai_document, ai_assetpin]
 area: assets
 order: 10
-source-hash: 7e3a4a7f71b0
+source-hash: 9912ab4798c5
 ---
 
 Un activo es todo lo que usted controla: una máquina, un vehículo, un portátil, una parte de un edificio. Abra los activos desde
@@ -138,7 +138,8 @@ y su uso.
 **Descripción** dice más. En un activo de una orden de compra, es la **Descripción OEM** de su grupo.
 
 **Foto del activo** se muestra en el formulario, en el [mapa](asset-insider-map.md) y en la jerarquía. Un activo sin foto propia
-recibe la de su grupo cuando se recibe de una orden de compra, o cuando cambia la foto del grupo.
+recibe la de su grupo cuando se recibe de una orden de compra, o cuando cambia la foto del grupo. Cualquier imagen de la
+[galería](images-gallery.md#set-photo) puede ser la foto del activo, y la anterior se conserva allí.
 
 ### Número interno {#internal-number}
 
@@ -437,8 +438,9 @@ Notas y archivos del activo, por ejemplo su manual o su acta de recepción.
 
 ### Imágenes {#images}
 
-Más imágenes además de la **Foto del activo**, por ejemplo de un daño o de la placa de características. **Mostrar galería** las
-abre. Una imagen puede ocupar hasta 10 MB.
+La pestaña **Galería** contiene más imágenes además de la **Foto del activo**, por ejemplo de un daño o de la placa de características.
+También muestra las imágenes agregadas en las órdenes de trabajo, verificaciones de inventario, solicitudes de servicio, informes de fallos
+y enajenaciones del activo. Una imagen puede ocupar hasta 10 MB. Más en [Galería de imágenes](images-gallery.md).
 
 ### Dispositivo administrado por Intune {#intune}
 
@@ -458,7 +460,6 @@ Etiquetas en el modelo 3D del activo, por ejemplo en una válvula o un filtro. S
 
 - **Acción rápida** – inicia una [acción rápida](ai_quickaction.md) para este activo, con su ubicación rellenada.
 - **Jerarquía** – abre el activo en el [Explorador de jerarquías](hierarchy-explorer.md).
-- **Mostrar galería** – abre las imágenes del activo.
 
 ### Vistas {#views}
 

@@ -3,7 +3,7 @@ title: Enajenaciones
 keys: [ai_disposal]
 area: disposals
 order: 10
-source-hash: 39eb5e32bce9
+source-hash: ec2e7b371915
 ---
 
 Una enajenación retira un activo del uso. Abra las enajenaciones desde **Tareas → Enajenaciones**.
@@ -203,6 +203,12 @@ aprobación.
 
 La pestaña **Costes** muestra lo que pertenece a la enajenación: el ingreso de una venta, registrado automáticamente como *Sold*, y
 otros costes que usted añade, por ejemplo la tarifa por retirar el activo.
+
+### Galería {#gallery}
+
+Imágenes que muestran el estado del activo cuando salió. También se muestran en la galería del activo. La pestaña aparece cuando la
+enajenación tiene un activo; una vez completada o cancelada, sus imágenes ya no se pueden cambiar. Más en
+[Galería de imágenes](images-gallery.md).
 
 ## Guías {#guides}
 
