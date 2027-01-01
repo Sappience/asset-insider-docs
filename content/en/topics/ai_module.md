@@ -59,6 +59,7 @@ guide, and an Intune field fills one parameter. Steps:
 | Who | Does |
 |---|---|
 | **AI - Asset Insider Manager** | creates and changes modules and their settings |
+| System administrator | also sees, enters and changes the map keys |
 | Members of the *Azure Maps* team | see the map tabs |
 | Power Platform administrator | changes environment variables |
 | Everyone else with an Asset Insider role | reads modules and the licence information |
@@ -74,9 +75,12 @@ Shows assets and locations on a map. It needs the map provider and its key:
 | *Azure Maps* (also used when you choose none) | **Subscription Key** |
 | *Google Maps* | **Google Maps API Key** and **Google Map Id** |
 
+**Only system administrators can see, enter and change the two keys.** For everyone else who opens the module, also with the
+**AI - Asset Insider Manager** role, the key is hidden; they can still change and save the other fields. The map works for its users
+without them seeing the key on the module.
+
 Saving creates the *Azure Maps* team, when it doesn't exist yet; users in it see the map tabs. The team carries the name also when you
 use Google Maps. System administrators and people with the **AI - Asset Insider Manager** role see the map tabs without being in it.
-<!-- CHECK: that the new team really gets the map role; the flow that gives it looks for the role under another name. -->
 
 The colours of the pins are not set here: they come from the [criticality rating](criticality-matrix.md#rating) or the other
 choices on the [map](asset-insider-map.md#filter) itself.

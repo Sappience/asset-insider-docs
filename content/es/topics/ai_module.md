@@ -3,7 +3,7 @@ title: Módulos y ajustes
 keys: [ai_module, ai_setting, ai_licenseinformation, environmentvariabledefinition, environmentvariablevalue, ai_flowrequest]
 area: administration
 order: 10
-source-hash: 1d86c016c85a
+source-hash: 40d341eb2484
 ---
 
 Los administradores activan funciones e integraciones opcionales con **módulos**, en **Configuración → Configuraciones de la aplicación →
@@ -63,6 +63,7 @@ tiene una sola guía, y un campo de Intune rellena un solo parámetro. Pasos:
 | Quién | Hace |
 |---|---|
 | **AI - Asset Insider Manager** | crea y cambia los módulos y sus ajustes |
+| Administrador del sistema | además, ve, introduce y cambia las claves del mapa |
 | Miembros del equipo *Azure Maps* | ven las pestañas del mapa |
 | Administrador de Power Platform | cambia las variables de entorno |
 | Todos los demás con un rol de Asset Insider | leen los módulos y la información de licencia |
@@ -77,6 +78,10 @@ Muestra los activos y las ubicaciones en un mapa. Necesita el proveedor del mapa
 |---|---|
 | *Azure Maps* (se usa también cuando no elige ninguno) | **Clave de suscripción** |
 | *Google Maps* | **Clave de API de Google Maps** e **Id. de Google Map** |
+
+**Solo los administradores del sistema pueden ver, introducir y cambiar las dos claves.** Para los demás que abren el módulo, también con
+el rol **AI - Asset Insider Manager**, la clave está oculta; aun así pueden cambiar y guardar los demás campos. El mapa funciona para sus
+usuarios sin que vean la clave en el módulo.
 
 Al guardar se crea el equipo *Azure Maps*, si aún no existe; sus usuarios ven las pestañas del mapa. El equipo lleva ese nombre también
 cuando usa Google Maps. Los administradores del sistema y las personas con el rol **AI - Asset Insider Manager** ven las pestañas del mapa
