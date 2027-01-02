@@ -129,8 +129,9 @@ there to compare with: the lines of the unit may add up to more, and the app doe
 The units show the totals: **Total Budgeted Amount** and **Total Actual Amount**, for cost and for revenue. Budgeted is the sum of
 all lines of the unit. Actual is the sum of the net amounts of the transactions on those lines.
 
-The totals of a unit are refreshed in the background, so a new line or cost can take a few hours to show. Use the refresh icon next
-to a total to recalculate it at once.
+When a transaction gets its budget line, the totals of the line and its unit are recalculated at once. After other changes, such as a
+new line or a changed amount, they are refreshed in the background, which can take a few hours. Use the refresh icon next to a total
+to recalculate it at once.
 
 ## In detail: budget lines {#lines}
 
@@ -201,7 +202,7 @@ fields appear on a new line once the **Asset Group** is chosen:
 
 - **Quantity** – for *Growth* lines, from 1 to 10. With 5, saving adds four more lines to the same month.
 - **Replicate until EOY** – copies the line into every later month of the budget. With a quantity of 5, each of those months gets
-  five lines.
+  five lines. A line without a quantity, for example an imported one, counts as one.
 
 Units that are missing in the later months are created with the allocated amounts of the first unit, so check them for a top-down
 budget. The copies are independent lines: changing the first one doesn't change them.
@@ -260,12 +261,12 @@ The app looks for a *Value* line that has the same:
 
 - business unit as the asset,
 - P&L center and transaction type,
-- month, in the budget whose **Year** is the calendar year of the transaction's date.
+- month and year: the budget month of the transaction's date, also when your fiscal year doesn't start in January.
 
 It takes the first it finds: a line for the asset, else for the asset's group, else for its category. Only the asset's own category
 counts, not the categories above it.
 
-Because the calendar year is used, check the budget lines of the months after New Year when your fiscal year doesn't start in January.
+A transaction without a **Date** gets no budget line until the date is filled in.
 
 ### When a cost has no budget line {#unbudgeted}
 

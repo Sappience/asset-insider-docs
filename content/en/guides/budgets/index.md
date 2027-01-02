@@ -129,7 +129,8 @@ Costs find their budget line by themselves, as **Budget Line** on the [transacti
   unit with the same **P&L Center**, **Transaction Type** and month: the asset's own line, else its group's, else its category's.
 
 **Total Actual Amount (Cost)** and **(Revenue)** on the line and on the unit then show what was spent next to what was planned.
-They are refreshed in the background; select the refresh icon next to a total to recalculate it at once.
+They are recalculated when a cost gets its budget line. After other changes they are refreshed in the background; select the refresh
+icon next to a total to recalculate it at once.
 
 A cost that finds no line stays without **Budget Line**: it is unbudgeted. More in
 [Planned and actual](../../topics/ai_budget.md#actual).

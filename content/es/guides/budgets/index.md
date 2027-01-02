@@ -2,7 +2,7 @@
 title: Guía de presupuestos
 area: budgets
 order: 10
-source-hash: 799c3371956a
+source-hash: 088072f0320a
 ---
 
 Esta guía muestra cómo planificar el gasto de un año en activos y seguirlo: crea un [presupuesto](../../topics/ai_budget.md),
@@ -140,7 +140,8 @@ Los costes encuentran solos su línea presupuestaria, como **Línea presupuestar
   línea propia del activo, si no la de su grupo, y si no la de su categoría.
 
 **Importe total real (coste)** e **(ingresos)** en la línea y en la unidad muestran entonces lo gastado junto a lo planificado. Se
-actualizan en segundo plano; seleccione el icono de actualizar junto a un total para recalcularlo enseguida.
+recalculan cuando un coste recibe su línea presupuestaria. Tras otros cambios se actualizan en segundo plano; seleccione el icono de
+actualizar junto a un total para recalcularlo enseguida.
 
 Un coste que no encuentra línea se queda sin **Línea presupuestaria**: no está presupuestado. Más en
 [Planificado y real](../../topics/ai_budget.md#actual).

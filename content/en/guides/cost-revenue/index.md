@@ -19,7 +19,7 @@ lease/rent contracts and sales. You add the others by hand. More in [Costs and r
 ## See all transactions {#list}
 
 1. Switch the area to **Settings** and open **Cost & Profit Management → Transactions**.
-2. The **Active Transactions** view lists every transaction, the newest first: **Subject**, **Asset**, **P&L Center**,
+2. The **All Transactions** view lists every transaction, the newest first: **Subject**, **Asset**, **P&L Center**,
    **Transaction Type**, **Cash Flow Type**, **Date**, **Net Amount** and **Origin**.
 
    ![The Transactions list in Settings](img/transactions-list.png)
@@ -68,7 +68,7 @@ Add costs and revenue the processes don't book – for example a repair at an ou
 out. Transfer orders, service orders and warranties also take their costs by hand.
 
 1. Open the asset and select the **Costs** tab. For a cost of an order, open the order's **Costs** or **Expenses** tab instead.
-2. Select **New Cost** above the grid. The quick create form opens with the asset or the order filled in.
+2. Select **New Transaction** above the grid. The quick create form opens with the asset or the order filled in.
 
    ![The quick create form for a new transaction](img/new-transaction.png)
 
@@ -81,7 +81,8 @@ out. Transfer orders, service orders and warranties also take their costs by han
    - **Transaction Type**, for example *Maintenance & Repair*.
 4. Select **Save and Close**.
 
-The asset's business unit is set on the transaction, and the budget line is found when one matches.
+The asset's business unit is set on the transaction, and the budget line is found when one matches. **Cost Origin** becomes
+*Manual* when the transaction doesn't come from an order.
 
 ![A transaction added by hand](img/transaction-manual.png)
 

@@ -91,7 +91,7 @@ to that category. When the one you need is missing, the [link](#setup) is missin
 
 ### Cost Origin {#origin}
 
-The process the amount came from, for example *Work Order* (the **Origin** column in the **Active Transactions** view). It is filled
+The process the amount came from, for example *Work Order* (the **Origin** column in the **All Transactions** view). It is filled
 in for you and can't be changed:
 
 | Cost Origin | The amount comes from |
@@ -102,8 +102,9 @@ in for you and can't be changed:
 | *Consumption* | items consumed on an asset without a work order |
 | *Disposal* | the sale of an asset, or a cost added on the [disposal](ai_disposal.md) |
 | *Transfer Order*, *Service Order*, *Warranty* | a cost added by hand on that order |
+| *Manual* | a transaction entered by hand without an order, for example on the asset |
 
-A transaction added directly on the asset has no origin.
+Older transactions entered by hand can have no origin.
 
 ### Order and Item Movement {#links}
 

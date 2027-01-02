@@ -2,7 +2,7 @@
 title: Guía de costes e ingresos
 area: cost-revenue
 order: 10
-source-hash: d5cc2af5b84e
+source-hash: 3e22c7c24575
 ---
 
 Esta guía muestra cómo se registran el dinero gastado en un activo y el dinero que aporta, y dónde se siguen. Cada coste o ingreso
@@ -21,7 +21,7 @@ trabajo, contratos de arrendamiento/alquiler y ventas. Las demás las añade ust
 ## Ver todas las transacciones {#list}
 
 1. Cambie al área **Configuración** y abra **Gestión de costes y beneficios → Transacciones**.
-2. La vista **Costes activos** muestra todas las transacciones, primero las más recientes: **Tema**, **Activo**,
+2. La vista **Todas las transacciones** muestra todas las transacciones, primero las más recientes: **Tema**, **Activo**,
    **Centro de costes**, **Tipo de transacción**, **Tipo de flujo de caja**, **Fecha**, **Importe neto** y **Origen**.
 
    ![La lista Transacciones en Configuración](img/transactions-list.png)
@@ -74,7 +74,7 @@ costes a mano.
 
 1. Abra el activo y seleccione la pestaña **Costes**. Para un coste de una orden, abra en su lugar la pestaña **Costes** o
    **Gastos** de la orden.
-2. Seleccione **Nuevo Coste** encima de la cuadrícula. Se abre el formulario de creación rápida con el activo o la orden ya
+2. Seleccione **Crear Transacción** encima de la cuadrícula. Se abre el formulario de creación rápida con el activo o la orden ya
    rellenados.
 
    ![El formulario de creación rápida de una nueva transacción](img/new-transaction.png)
@@ -89,6 +89,7 @@ costes a mano.
 4. Seleccione **Guardar y cerrar**.
 
 La unidad de negocio del activo se registra en la transacción, y la línea presupuestaria se busca cuando hay una que coincide.
+**Origen del coste** pasa a ser *Manual* cuando la transacción no procede de una orden.
 
 ![Una transacción añadida a mano](img/transaction-manual.png)
 

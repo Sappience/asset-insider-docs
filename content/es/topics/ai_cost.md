@@ -3,7 +3,7 @@ title: Costes e ingresos
 keys: [ai_cost, ai_costcenter, ai_costtype, ai_costsetup]
 area: cost-revenue
 order: 10
-source-hash: 4cbd59eb2380
+source-hash: 9d164cf7d68f
 ---
 
 Cada coste o ingreso de un activo es una **transacción**: su compra, reparaciones, trabajos, artículos consumidos, pagos de
@@ -94,7 +94,7 @@ transacción vinculados a esa categoría. Cuando falta el que necesita, falta el
 
 ### Origen del coste {#origin}
 
-El proceso del que procede el importe, por ejemplo *Orden de trabajo* (la columna **Origen** de la vista **Costes activos**). Se rellena
+El proceso del que procede el importe, por ejemplo *Orden de trabajo* (la columna **Origen** de la vista **Todas las transacciones**). Se rellena
 por usted y no se puede cambiar:
 
 | Origen del coste | El importe procede de |
@@ -105,8 +105,9 @@ por usted y no se puede cambiar:
 | *Consumo* | artículos consumidos en un activo sin orden de trabajo |
 | *Enajenación* | la venta de un activo, o un coste añadido en la [enajenación](ai_disposal.md) |
 | *Orden de transferencia*, *Orden de servicio*, *Garantía* | un coste añadido a mano en esa orden |
+| *Manual* | una transacción introducida a mano sin orden, por ejemplo en el activo |
 
-Una transacción añadida directamente en el activo no tiene origen.
+Las transacciones más antiguas introducidas a mano pueden no tener origen.
 
 ### Orden y Movimiento de artículos {#links}
 

@@ -3,7 +3,7 @@ title: Presupuestos
 keys: [ai_budget, ai_budgetline, ai_budgetunit]
 area: budgets
 order: 10
-source-hash: 03b98206b3ce
+source-hash: eb7741b9da20
 ---
 
 Un presupuesto planifica los gastos e ingresos del año en activos (activos nuevos, reemplazos y enajenaciones) mes a mes, y compara
@@ -134,8 +134,9 @@ espere ninguno. Sirven para comparar: las líneas de la unidad pueden sumar más
 Las unidades muestran los totales: **Importe total presupuestado** e **Importe total real**, de coste y de ingresos. El presupuestado es
 la suma de todas las líneas de la unidad. El real es la suma de los importes netos de las transacciones de esas líneas.
 
-Los totales de una unidad se actualizan en segundo plano, así que una línea o un coste nuevo puede tardar unas horas en verse. Use el
-icono de actualizar junto a un total para recalcularlo enseguida.
+Cuando una transacción recibe su línea presupuestaria, los totales de la línea y de su unidad se recalculan enseguida. Tras otros
+cambios, como una línea nueva o un importe cambiado, se actualizan en segundo plano, lo que puede tardar unas horas. Use el icono de
+actualizar junto a un total para recalcularlo enseguida.
 
 ## En detalle: líneas presupuestarias {#lines}
 
@@ -208,7 +209,7 @@ campos aparecen en una línea nueva una vez elegido el **Grupo de activos**:
 
 - **Cantidad** – para líneas de *Crecimiento*, de 1 a 10. Con 5, al guardar se añaden cuatro líneas más al mismo mes.
 - **Replicar hasta fin de año** – copia la línea en todos los meses siguientes del presupuesto. Con una cantidad de 5, cada uno de esos
-  meses recibe cinco líneas.
+  meses recibe cinco líneas. Una línea sin cantidad, por ejemplo una importada, cuenta como una.
 
 Las unidades que faltan en los meses siguientes se crean con los importes asignados de la primera unidad, así que revíselas en un
 presupuesto de arriba hacia abajo. Las copias son líneas independientes: cambiar la primera no las cambia.
@@ -267,13 +268,12 @@ La aplicación busca una línea de *Valor* que tenga lo mismo:
 
 - la unidad de negocio del activo,
 - el centro de costes y el tipo de transacción,
-- el mes, en el presupuesto cuyo **Año** es el año natural de la fecha de la transacción.
+- el mes y el año: el mes presupuestario de la fecha de la transacción, también cuando su año fiscal no empieza en enero.
 
 Toma la primera que encuentra: una línea para el activo, si no para el grupo del activo, y si no para su categoría. Solo cuenta la
 categoría propia del activo, no las categorías superiores.
 
-Como se usa el año natural, revise las líneas presupuestarias de los meses posteriores a Año Nuevo cuando su año fiscal no empieza en
-enero.
+Una transacción sin **Fecha** no recibe línea presupuestaria hasta que se rellena la fecha.
 
 ### Cuando un coste no tiene línea presupuestaria {#unbudgeted}
 
