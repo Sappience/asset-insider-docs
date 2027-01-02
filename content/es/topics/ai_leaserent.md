@@ -244,7 +244,7 @@ de ellas.
 
 ### Tipo de arrendamiento y Tasa de interés {#lease-terms}
 
-**Tipo de arrendamiento** es *Abierto* o *Cerrar fin*, según lo acordado en el contrato: si al final se liquida una diferencia de valor
+**Tipo de arrendamiento** es *Abierto* o *Cerrado*, según lo acordado en el contrato: si al final se liquida una diferencia de valor
 o simplemente se devuelve el activo. **Tasa de interés** es informativa. Ninguno de los dos cambia los pagos.
 
 ### Estado del contrato {#contract-status}
@@ -263,7 +263,7 @@ El contrato suma los importes de todas las líneas: anticipo, pago, precio del a
 
 ### Vistas {#views}
 
-- **Arrendamiento/Alquiler activo** (*En*) y **Arrendamiento/Alquiler activo** (*Fuera*) – lo que usted arrienda o alquila de otros, y
+- **Arrendamiento/Alquiler activo (entrada)** y **Arrendamiento/Alquiler activo (salida)** – lo que usted arrienda o alquila de otros, y
   lo que los clientes tienen de usted.
 - **Finalización del contrato en los próximos 3 meses** – contratos que prolongar o terminar. Revísela cada mes y planifique la
   devolución de los activos.

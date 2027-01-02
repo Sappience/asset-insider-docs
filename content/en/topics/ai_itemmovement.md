@@ -217,7 +217,7 @@ app asks you to confirm, and the movement is deleted, not kept as *Canceled*. Th
 Created, Planned or Scheduled; a System Administrator, **AI - Asset Insider Manager** or **AI - Maintenance Manager** until it
 is closed.
 
-The movements of a canceled quick move get the status *Canceled*.
+The movements of a canceled quick move get the status *Canceled*, and their quantity is available again.
 
 ## In detail: views {#views}
 

@@ -3,7 +3,7 @@ title: Cronología de activos
 keys: [asset-timeline]
 area: assets
 order: 20
-source-hash: 29dfc771dd20
+source-hash: f7059a028c00
 ---
 
 La cronología muestra el historial de los activos como una lista de eventos, del más reciente al más antiguo. Ábrala desde
@@ -108,7 +108,7 @@ corrección lo sigue.
 ### Qué hizo el cambio {#source}
 
 Cada evento nombra su origen: el tipo de transacción, como *Orden de transferencia*, *Orden de trabajo* o *Verificación de inventario*, con
-un vínculo a la orden. Un arrendamiento/alquiler se nombra sin vínculo. *Manualmente* significa que alguien cambió el activo directamente.
+un vínculo a la orden. *Manualmente* significa que alguien cambió el activo directamente.
 Muchos eventos *Manualmente* en un mismo activo son señal de que las personas se saltan el proceso normal.
 
 ### Valores anteriores y posteriores {#changes}

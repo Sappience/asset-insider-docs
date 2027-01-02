@@ -3,7 +3,7 @@ title: Explorador de jerarquías
 keys: [hierarchy-explorer, asset-hierarchy-explorer]
 area: assets
 order: 40
-source-hash: 5861c05dc982
+source-hash: 5d3eaf2c7b62
 ---
 
 El Explorador de jerarquías muestra un registro con todo lo que tiene por encima y por debajo, como árbol o como diagrama.
@@ -201,6 +201,7 @@ Mire aquí antes de cerrar un emplazamiento o retirar una máquina del uso: mues
 La búsqueda no ofrece el propio registro ni nada de lo que tiene debajo, así que no puede aparecer un bucle. **Convertirlo en un
 registro de nivel superior** quita el padre. Soltar un registro en el diagrama abre la misma ventana con el nuevo padre rellenado;
 nada cambia hasta que confirma. Suelte un registro sobre la tarjeta superior para convertirlo en un registro de nivel superior.
+Un grupo siempre pertenece a una categoría, así que solo puede moverse a otra categoría.
 
 Si no tiene permiso para cambiar el registro o vincularlo al nuevo padre, un mensaje lo indica.
 

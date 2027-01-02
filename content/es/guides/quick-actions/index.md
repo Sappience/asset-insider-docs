@@ -2,7 +2,7 @@
 title: Guía de acciones rápidas
 area: quick-actions
 order: 10
-source-hash: c9f54fbb0b11
+source-hash: 5051fb87c504
 ---
 
 Esta guía muestra cómo hacer cambios sencillos en los activos sin una orden. Una **acción rápida** cambia una sola cosa en un
@@ -135,9 +135,10 @@ create sets type Outbound and status Confirmed; the mapping from the quick move 
 Ponga el **Estado de la transferencia rápida** y guarde:
 
 - *Completado* – cada activo toma como responsable la persona de **Responsable destino**, como ubicación la de **Ubicación a** y la
-  empresa del responsable. Queda *Listo para usar* y libre de nuevo. Los artículos llegan a **Ubicación a**: el movimiento de
+  empresa del responsable. Queda libre de nuevo, con la disponibilidad que tenía antes, por ejemplo *En uso*. Los artículos llegan a **Ubicación a**: el movimiento de
   salida se completa y allí se recibe en el acto un movimiento de entrada.
-- *Cancelada* – los activos quedan *Listo para usar* y libres de nuevo, y los movimientos de artículos se cancelan.
+- *Cancelada* – los activos quedan libres de nuevo, con la disponibilidad que tenían antes. Los movimientos de artículos se cancelan y
+  sus cantidades vuelven a estar disponibles en **Ubicación Desde**.
 
 Después, la transferencia rápida pasa a inactiva y de solo lectura.
 

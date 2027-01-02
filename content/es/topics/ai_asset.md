@@ -3,7 +3,7 @@ title: Activos
 keys: [ai_asset, ai_assetevent, ai_attachedtool, ai_equipment, ai_manageddevice, ai_document, ai_assetpin]
 area: assets
 order: 10
-source-hash: 9912ab4798c5
+source-hash: 4a2fd06f45f2
 ---
 
 Un activo es todo lo que usted controla: una máquina, un vehículo, un portátil, una parte de un edificio. Abra los activos desde
@@ -108,15 +108,15 @@ reorganizar todo el árbol, use [Jerarquía](hierarchy-explorer.md).
 | Transacción | Mientras está abierta | Cuando termina |
 |---|---|---|
 | Orden de transferencia | *Reservado*; *En tránsito* una vez enviado | nueva ubicación, con su empresa y sus coordenadas, y nuevo responsable; *Listo para usar* |
-| Transferencia rápida | *Reservado* | nueva ubicación y nuevo responsable, la empresa del responsable; *Listo para usar* |
+| Transferencia rápida | *Reservado* | nueva ubicación y nuevo responsable, la empresa del responsable; la disponibilidad que tenía antes |
 | Orden de trabajo que reserva el activo | *Reservado* mientras está en curso | *Listo para usar*, con la condición de la orden de trabajo |
 | Orden de servicio | *Reservado*; una vez enviado, *En tránsito*, en el proveedor de servicios | depende del resultado – vea [Después de una reparación](#after-repair) |
 | Verificación de inventario | *Reservado* para el recuento | vea [Después de una verificación de inventario](#after-inventory) |
 | Enajenación | reservado para la enajenación | *Enajenado* e inactivo |
 | Alquiler a otros | *Reservado*; *En tránsito* una vez firmado el contrato | *Listo para usar* en la ubicación del arrendatario |
 
-Cuando se cancela una orden de transferencia, una transferencia rápida o una orden de trabajo, el activo vuelve a estar
-*Listo para usar* y *Libre*.
+Cuando se cancela una orden de transferencia o una orden de trabajo, el activo vuelve a estar *Listo para usar* y *Libre*. Después de
+una transferencia rápida cancelada queda *Libre*, con la disponibilidad que tenía antes.
 
 ## Quién hace qué {#roles}
 

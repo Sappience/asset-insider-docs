@@ -3,7 +3,7 @@ title: Transferencias rápidas
 keys: [ai_quickmove, ai_quickmoveline]
 area: transfer-orders
 order: 20
-source-hash: 7d6829a66fdd
+source-hash: 9781d3a4e88e
 ---
 
 Una transferencia rápida pasa activos y artículos de una persona a otra, y de una ubicación a otra, en un solo paso, sin
@@ -52,8 +52,9 @@ Paso a paso: [Crear la transferencia rápida](../guides/quick-actions/index.md#q
 La transferencia rápida se cierra con **Estado de la transferencia rápida**:
 
 - **Completado** – cada activo toma como responsable la persona de Responsable destino, como ubicación la de Ubicación a y la
-  empresa del nuevo responsable, y vuelve a estar *Listo para usar* y libre. Los artículos se mueven.
-- **Cancelada** – los activos vuelven a estar libres y los movimientos de artículos se cancelan.
+  empresa del nuevo responsable, y vuelve a estar libre, con la disponibilidad que tenía antes. Los artículos se mueven.
+- **Cancelada** – los activos vuelven a estar libres, con la disponibilidad que tenían antes. Los movimientos de artículos se cancelan
+  y sus cantidades vuelven a estar disponibles.
 
 Una transferencia rápida completada o cancelada pasa a ser de solo lectura.
 
@@ -64,8 +65,8 @@ Paso a paso: [Completar o cancelar](../guides/quick-actions/index.md#qm-complete
 | Cuándo | En los activos | En el inventario |
 |---|---|---|
 | usted añade una línea | *Reservado*, con la reserva *Transferencia rápida* | la cantidad ya no está disponible en Ubicación Desde |
-| *Completado* | nuevo responsable, ubicación y empresa; *Listo para usar* y libre | la cantidad se recibe en el acto en Ubicación a |
-| *Cancelada* | *Listo para usar* y libre; el responsable y la ubicación no cambian | la cantidad vuelve a estar disponible en Ubicación Desde |
+| *Completado* | nuevo responsable, ubicación y empresa; libre, con la disponibilidad que tenía antes | la cantidad se recibe en el acto en Ubicación a |
+| *Cancelada* | libre, con la disponibilidad que tenía antes; el responsable y la ubicación no cambian | la cantidad vuelve a estar disponible en Ubicación Desde |
 
 - Cada activo movido recibe en su [cronología](asset-timeline.md#events) un evento *Cambio rápido de propiedad*, hecho por
   *Transferencia rápida*.
@@ -127,9 +128,10 @@ Una transferencia rápida completada no se puede revertir. Para devolver la merc
 
 ### Disponibilidad después de una transferencia rápida {#availability}
 
-Después de la transferencia rápida, un activo queda *Listo para usar*, tanto si se completó como si se canceló, y tuviera antes la
-disponibilidad que tuviera. Si el nuevo responsable empieza a trabajar con él enseguida, póngalo en *En uso* con una [acción
-rápida](ai_quickaction.md#availability).
+Después de la transferencia rápida, completada o cancelada, un activo tiene la disponibilidad que tenía antes de añadirlo: un activo que
+estaba *En uso* vuelve a estar *En uso*, con el nuevo responsable si la transferencia se completó. Lo mismo ocurre al cancelar una sola
+línea. Si el activo estaba *Listo para usar* y el nuevo responsable empieza a trabajar con él enseguida, póngalo en *En uso* con una
+[acción rápida](ai_quickaction.md#availability).
 
 ### Notas y documentos {#documents}
 

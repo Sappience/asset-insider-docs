@@ -52,8 +52,9 @@ Step by step: [Create the quick move](../guides/quick-actions/index.md#qm-create
 You close the quick move with **Quick Move Status**:
 
 - **Completed** – each asset gets Assignee To as assignee, Location To as location and the assignee's company, and is
-  *Ready for Use* and free again. The items are moved.
-- **Canceled** – the assets are free again and the item movements are canceled.
+  free again with the availability it had before. The items are moved.
+- **Canceled** – the assets are free again with the availability they had before. The item movements are canceled and their
+  stock is available again.
 
 A completed or canceled quick move becomes read-only.
 
@@ -64,8 +65,8 @@ Step by step: [Complete or cancel](../guides/quick-actions/index.md#qm-complete)
 | When | On the assets | On the stock |
 |---|---|---|
 | you add a line | *Reserved*, with the reservation *Quick Move* | the quantity is no longer available at Location From |
-| *Completed* | new assignee, location and company; *Ready for Use* and free | the quantity is received at Location To at once |
-| *Canceled* | *Ready for Use* and free; assignee and location stay | the quantity is available at Location From again |
+| *Completed* | new assignee, location and company; free, with the availability it had before | the quantity is received at Location To at once |
+| *Canceled* | free, with the availability it had before; assignee and location stay | the quantity is available at Location From again |
 
 - Each moved asset gets a *Quick Ownership Change* event, made by *Quick Move*, on its [timeline](asset-timeline.md#events).
 - When the two locations belong to different business units, the receiving business unit can see the completed quick move.
@@ -125,8 +126,9 @@ A completed quick move can't be reversed. To give the goods back, create another
 
 ### Availability after a quick move {#availability}
 
-An asset is *Ready for Use* after the quick move, whether it was completed or canceled, and whatever availability it had before.
-If the new assignee starts working with it straight away, set it to *In Use* with a [quick
+After the quick move, completed or canceled, an asset has the availability it had before it was added: an asset that was *In Use* is
+*In Use* again, at the new assignee after a completed move. The same applies when you cancel a single line. If an asset was *Ready for
+Use* and the new assignee starts working with it straight away, set it to *In Use* with a [quick
 action](ai_quickaction.md#availability).
 
 ### Notes and Docs {#documents}

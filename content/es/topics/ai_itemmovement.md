@@ -3,7 +3,7 @@ title: Movimientos de artículos
 keys: [ai_itemmovement]
 area: items
 order: 20
-source-hash: 2a8c0568174f
+source-hash: eee213b761ad
 ---
 
 Un movimiento de artículo registra la entrada o salida de inventario de un [artículo](ai_item.md) en una ubicación. Ábralos desde
@@ -131,7 +131,7 @@ de costes de la categoría del activo.
 | *Ajustes* | la diferencia que encontró un recuento |
 | *Consumo* | artículos usados directamente en un activo |
 | *Equipo* | artículos entregados a una persona, o devueltos |
-| *Adjunto* | una herramienta acoplada a un activo, o quitada de él |
+| *Herramienta adjunta* | una herramienta acoplada a un activo, o quitada de él |
 
 ### Cantidad solicitada, completada y en tránsito {#quantities}
 
@@ -223,7 +223,7 @@ disponible. La aplicación le pide confirmación, y el movimiento se elimina, no
 cancelar mientras la orden de trabajo está Creada, Planificada o Programada; un administrador del sistema,
 **AI - Asset Insider Manager** o **AI - Maintenance Manager**, hasta que se cierra.
 
-Los movimientos de una transferencia rápida cancelada reciben el estado *Cancelada*.
+Los movimientos de una transferencia rápida cancelada reciben el estado *Cancelada*, y su cantidad vuelve a estar disponible.
 
 ## En detalle: vistas {#views}
 

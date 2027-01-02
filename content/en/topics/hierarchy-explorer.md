@@ -193,7 +193,7 @@ Look here before you close a site or take a machine out of use: it shows what is
 
 The search doesn't offer the record itself or anything below it, so no loop can appear. **Make it a top-level record** removes the
 parent. A drop in the chart opens the same window with the new parent filled in; nothing changes until you confirm. Drop a record on
-the top card to make it a top-level record.
+the top card to make it a top-level record. A group always belongs to a category, so it can only move to another category.
 
 If you may not change the record or link it to the new parent, a message says so.
 

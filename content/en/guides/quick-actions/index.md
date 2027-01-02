@@ -128,9 +128,10 @@ create sets type Outbound and status Confirmed; the mapping from the quick move 
 Set **Quick Move Status** and save:
 
 - *Completed* – each asset gets **Assignee To** as assignee, **Location To** as location and the assignee's company. It is
-  *Ready for Use* and free again. The items arrive at **Location To**: the outbound movement is completed and an inbound
+  free again with the availability it had before, for example *In Use*. The items arrive at **Location To**: the outbound movement is completed and an inbound
   movement there is received at once.
-- *Canceled* – the assets are *Ready for Use* and free again, and the item movements are canceled.
+- *Canceled* – the assets are free again with the availability they had before. The item movements are canceled and their stock is
+  available again at **Location From**.
 
 The quick move then becomes inactive and read-only.
 

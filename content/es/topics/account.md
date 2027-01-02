@@ -63,7 +63,7 @@ lugar de un segundo.
 
 ### Calificación de cuenta {#rating}
 
-Su propia opinión sobre la empresa, de *Valor predeterminado* (1, la más baja) a *5 – Excelente*. Acuerden qué significan los
+Su propia opinión sobre la empresa, de *1 – Deficiente* a *5 – Excelente*. Acuerden qué significan los
 valores, por ejemplo entrega a tiempo y calidad, para que la calificación ayude al próximo comprador.
 
 ### Empresa Matriz {#parent}

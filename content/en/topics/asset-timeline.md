@@ -105,7 +105,7 @@ correction follows it.
 ### What made the change {#source}
 
 Each event names its source: the kind of transaction, such as *Transfer Order*, *Work Order* or *Inventory Check*, with a link
-to the order. A lease/rent is named without a link. *Manually* means that someone changed the asset directly. Many *Manually*
+to the order. *Manually* means that someone changed the asset directly. Many *Manually*
 events for the same asset are a sign that people go around the normal process.
 
 ### Values before and after {#changes}

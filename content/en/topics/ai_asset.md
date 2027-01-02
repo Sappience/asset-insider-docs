@@ -101,14 +101,15 @@ the assets below. A child keeps its own location and company. To see or rearrang
 | Transaction | While it is open | When it is finished |
 |---|---|---|
 | Transfer order | *Reserved*; *In Transit* once shipped | new location, its company and coordinates, and new assignee; *Ready for Use* |
-| Quick move | *Reserved* | new location and assignee, the assignee's company; *Ready for Use* |
+| Quick move | *Reserved* | new location and assignee, the assignee's company; the availability it had before |
 | Work order that reserves the asset | *Reserved* while in progress | *Ready for Use*, with the condition from the work order |
 | Service order | *Reserved*; once sent *In Transit*, at the service provider | depends on the result – see [After a repair](#after-repair) |
 | Inventory check | *Reserved* for the count | see [After an inventory check](#after-inventory) |
 | Disposal | reserved for the disposal | *Disposed* and inactive |
 | Rent out | *Reserved*; *In Transit* once the contract is signed | *Ready for Use* at the renter's location |
 
-When a transfer order, quick move or work order is canceled, the asset is *Ready for Use* and *Free* again.
+When a transfer order or work order is canceled, the asset is *Ready for Use* and *Free* again. After a canceled quick move it is
+*Free*, with the availability it had before.
 
 ## Who does what {#roles}
 
