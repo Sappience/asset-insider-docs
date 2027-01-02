@@ -53,7 +53,8 @@ const marked = new Marked({
 function videos(html, { lang, hasFile }) {
   return html.replace(/<p><img src="([^"]+\.(?:webm|mp4))" alt="([^"]*)"[^>]*><\/p>/g, (_, src, alt) => {
     const vtt = src.replace(/\.(webm|mp4)$/, '.vtt');
-    const track = hasFile(vtt) ? `<track kind="captions" src="${vtt}" srclang="${lang}" label="${esc(ui(lang).captions)}" default>` : '';
+    // off until the reader turns it on: the captions are already in the picture, both at once show them twice
+    const track = hasFile(vtt) ? `<track kind="captions" src="${vtt}" srclang="${lang}" label="${esc(ui(lang).captions)}">` : '';
     return `<figure class="video"><video controls preload="metadata" playsinline src="${src}" aria-label="${alt}">${track}</video><figcaption><span class="badge">${esc(ui(lang).video)}</span> ${alt}<span class="dur"></span></figcaption></figure>`;
   });
 }
