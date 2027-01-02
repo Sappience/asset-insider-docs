@@ -2,7 +2,7 @@
 title: Guía de planes de mantenimiento
 area: maintenance-plans
 order: 10
-source-hash: 41514bd781f6
+source-hash: aba1d2c2e8e0
 ---
 
 Esta guía muestra cómo planificar el mantenimiento preventivo: crea un plan de mantenimiento, indica cuándo se ejecuta y qué
@@ -13,6 +13,8 @@ rack los días 1 y 15 de cada mes. Cada campo se explica en [Planes de mantenimi
 ## Véalo en dos minutos {#video}
 
 ![Los planes de mantenimiento en dos minutos: la lista de planes, un plan nuevo, disparador, acciones, configuración de inscripción y los activos inscritos](video/maintenance-plans.webm)
+
+*Voz: generada por ordenador.*
 
 ## Antes de empezar {#before}
 

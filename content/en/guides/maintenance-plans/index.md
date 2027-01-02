@@ -13,6 +13,8 @@ already running. The examples use a scheduled plan for assets: an outlet and bre
 
 ![Maintenance plans in two minutes: the plan list, a new plan, trigger, actions, enrollment setup and the enrolled assets](video/maintenance-plans.webm)
 
+*Voice: computer-generated.*
+
 ## Before you start {#before}
 
 - Plans are in **Maintenance → Maintenance Plans**. You need the right to create and change maintenance plans.
