@@ -3,7 +3,7 @@ title: Заявки за активи
 keys: [ai_assetrequest, ai_assetrequestline, ai_bpf_assetrequest]
 area: asset-requests
 order: 10
-source-hash: 7b0a5d1ae3b3
+source-hash: 9d050e0e13a6
 ---
 
 Заявката за актив иска нови активи или активи за замяна за едно местоположение. Отворете заявките за активи от **Снабдяване →
@@ -71,7 +71,7 @@ source-hash: 7b0a5d1ae3b3
 
 ### Изпълнение {#fulfillment}
 
-За всеки ред упълномощено лице (Asset Manager, Supply Chain Manager, Warehouse Manager) избира **Метод на изпълнение**:
+За всеки ред упълномощено лице (Asset Manager, Supply Chain Manager) избира **Метод на изпълнение**:
 
 - **Нова покупка** – с **Доставчик**, от когото да се купи;
 - **От наличност** – със съществуващия актив, който да се премести.
@@ -108,7 +108,7 @@ source-hash: 7b0a5d1ae3b3
 |---|---|
 | Всеки потребител (**AI - Asset Insider Baseline User**) | създава заявки и променя своите |
 | **AI - Asset Manager**, **AI - Supply Chain Manager**, **AI - Purchasing Agent**, **AI - Asset Insider Manager** | създават и променят заявки |
-| **AI - Asset Manager**, **AI - Supply Chain Manager**, **AI - Warehouse Manager**, System Administrator | избират метода на изпълнение |
+| **AI - Asset Manager**, **AI - Supply Chain Manager**, System Administrator | избират метода на изпълнение |
 | Одобряващите | одобряват или отхвърлят, когато го изисква политика за одобрение |
 | **AI - Financial Manager**, **AI - Read-only** | виждат заявките |
 

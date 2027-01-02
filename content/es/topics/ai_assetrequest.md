@@ -3,7 +3,7 @@ title: Solicitudes de activos
 keys: [ai_assetrequest, ai_assetrequestline, ai_bpf_assetrequest]
 area: asset-requests
 order: 10
-source-hash: 7b0a5d1ae3b3
+source-hash: 9d050e0e13a6
 ---
 
 Una solicitud de activo pide activos nuevos o de reemplazo para una ubicación. Abra las solicitudes de activos desde **Suministro →
@@ -71,7 +71,7 @@ Ya no se pueden añadir líneas una vez enviada la solicitud. Sin política, la 
 
 ### Cumplimiento {#fulfillment}
 
-Para cada línea, una persona autorizada (Asset Manager, Supply Chain Manager, Warehouse Manager) elige el
+Para cada línea, una persona autorizada (Asset Manager, Supply Chain Manager) elige el
 **Método de cumplimiento**:
 
 - **Nueva compra** – con el **Proveedor** al que se compra;
@@ -108,7 +108,7 @@ real. Vea [Planificado y real](ai_budget.md#actual).
 |---|---|
 | Todos los usuarios (**AI - Asset Insider Baseline User**) | crean solicitudes y cambian las suyas |
 | **AI - Asset Manager**, **AI - Supply Chain Manager**, **AI - Purchasing Agent**, **AI - Asset Insider Manager** | crean y cambian solicitudes |
-| **AI - Asset Manager**, **AI - Supply Chain Manager**, **AI - Warehouse Manager**, administrador del sistema | eligen el método de cumplimiento |
+| **AI - Asset Manager**, **AI - Supply Chain Manager**, administrador del sistema | eligen el método de cumplimiento |
 | Aprobadores | aprueban o rechazan, cuando una política de aprobación lo pide |
 | **AI - Financial Manager**, **AI - Read-only** | ven las solicitudes |
 

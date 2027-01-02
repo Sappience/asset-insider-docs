@@ -67,7 +67,7 @@ Lines can no longer be added once the request is sent. Without a policy, the req
 
 ### Fulfillment {#fulfillment}
 
-For each line, an authorised person (Asset Manager, Supply Chain Manager, Warehouse Manager) chooses the **Fulfillment Method**:
+For each line, an authorised person (Asset Manager, Supply Chain Manager) chooses the **Fulfillment Method**:
 
 - **New Purchase** – with the **Vendor** to buy from;
 - **From Stock** – with the existing asset to move.
@@ -103,7 +103,7 @@ The purchase cost of a budgeted request goes to its budget line, so the budget c
 |---|---|
 | Every user (**AI - Asset Insider Baseline User**) | creates requests and changes their own |
 | **AI - Asset Manager**, **AI - Supply Chain Manager**, **AI - Purchasing Agent**, **AI - Asset Insider Manager** | create and change requests |
-| **AI - Asset Manager**, **AI - Supply Chain Manager**, **AI - Warehouse Manager**, System Administrator | choose the fulfillment method |
+| **AI - Asset Manager**, **AI - Supply Chain Manager**, System Administrator | choose the fulfillment method |
 | Approvers | approve or reject, when an approval policy asks for it |
 | **AI - Financial Manager**, **AI - Read-only** | see requests |
 

@@ -187,7 +187,7 @@ back. See [Tools and equipment](ai_asset.md#tools).
 | Created, Planned | *Created* | soft reserved |
 | Scheduled, In Progress | *Confirmed* | set aside: no longer available to others |
 | Back from Scheduled to Planned | *Created* again | the quantity is available again |
-| Completed | *Completed* | the used quantity is gone, the rest is available again |
+| Completed | *Completed* | the used quantity is gone, the rest is available again; if no used quantity was entered, the requested quantity counts as used |
 | Canceled | removed | everything set aside is available again |
 
 While the movement is *Created*, the list shows whether the location has enough stock. Items added to a work order that is

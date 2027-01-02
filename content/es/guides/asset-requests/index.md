@@ -2,7 +2,7 @@
 title: Guía de solicitudes de activos
 area: asset-requests
 order: 10
-source-hash: 16205f3fbbfa
+source-hash: f8f55e0def34
 ---
 
 Esta guía muestra cómo pedir activos nuevos o de reemplazo para una ubicación: crea una
@@ -18,8 +18,7 @@ elige cómo se cumple cada línea y la sigue hasta que llegan los activos. Despu
 - Si la solicitud está cubierta por un [presupuesto](../../topics/ai_budget.md), tenga el presupuesto a mano: las líneas se eligen
   entonces de sus líneas presupuestarias. Un presupuesto también puede crear las solicitudes por usted; vea
   [Solicitar y enajenar desde el presupuesto](../../topics/ai_budget.md#actions).
-- Para elegir cómo se cumple una línea necesita el rol *AI - Asset Manager*, *AI - Supply Chain Manager* o
-  *AI - Warehouse Manager*.
+- Para elegir cómo se cumple una línea necesita el rol *AI - Asset Manager* o *AI - Supply Chain Manager*.
 - Que la solicitud deba aprobarse depende de las [políticas de aprobación](../../topics/ai_approvalpolicy.md) para el proceso
   *Solicitud de activos*. Configúrelas como en la [Guía de aprobaciones](../approvals/index.md#policy).
 

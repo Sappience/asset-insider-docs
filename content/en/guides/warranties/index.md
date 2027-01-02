@@ -45,7 +45,7 @@ Create a warranty yourself for assets you didn't buy through a purchase order, o
 3. Under **Documents**, upload the certificate to **Warranty Document**, or put its link in **Warranty Document URL**.
 4. Select **Save**. The warranty gets its number (*AIWD-…*). Provider, type and duration can't be changed afterwards.
 
-**Description** holds up to 100 characters: say in a few words what is covered, and keep the full terms in the document.
+**Description** holds up to 2,000 characters: say what is covered, and keep the full terms in the document.
 
 ## Link assets and locations {#coverage}
 
@@ -144,5 +144,5 @@ of the repair go on its **Costs** tab.
 | The asset isn't offered on the service order line | It must be free (not reserved by another order), *For Warranty Repair*, and have **Warranty Days Left**. Check its availability and the warranty dates on its **Warranty** tab. |
 | An asset with a warranty shows no **Warranty End** or **Warranty Days Left** | Its **Warranty Start** or **Warranty Duration (in months)** is empty. Fill them in on the asset's **Warranty** tab. |
 | The warranty has the wrong provider, type or duration | They can't be changed after saving. Create a new warranty with the right values, link the assets, and deactivate the wrong one. |
-| **Description** doesn't take the full terms | It holds 100 characters. Put the terms in **Warranty Document** or **Warranty Document URL**. |
+| **Description** doesn't take the full terms | It holds 2,000 characters. Put the terms in **Warranty Document** or **Warranty Document URL**. |
 | The provider rejected the warranty | The line's **Service Resolution** *Warranty Rejected* makes the asset *For Out Of Warranty Repair*. Send it on a service order of type *Out Of Warranty Repair*. |

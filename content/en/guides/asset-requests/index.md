@@ -16,8 +16,7 @@ line is fulfilled and follow it until the assets arrive. The app then creates th
 - Know why you ask: *Growth* for additional assets, or *Replacement* for assets that replace existing ones.
 - If the request is covered by a [budget](../../topics/ai_budget.md), have the budget ready: the lines are then chosen from its
   budget lines. A budget can also create the requests for you – see [Request from the budget](../../topics/ai_budget.md#actions).
-- Choosing how a line is fulfilled needs the role *AI - Asset Manager*, *AI - Supply Chain Manager* or
-  *AI - Warehouse Manager*.
+- Choosing how a line is fulfilled needs the role *AI - Asset Manager* or *AI - Supply Chain Manager*.
 - Whether the request must be approved depends on the [approval policies](../../topics/ai_approvalpolicy.md) for the process
   *Asset Requesting*. Set them up as in the [Approvals guide](../approvals/index.md#policy).
 

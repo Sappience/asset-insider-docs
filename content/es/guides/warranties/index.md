@@ -2,7 +2,7 @@
 title: Guía de garantías
 area: warranties
 order: 10
-source-hash: 7c685c968a30
+source-hash: e656ed51e60e
 ---
 
 Esta guía muestra cómo funcionan las garantías en Asset Insider: cómo se crea una garantía (al recibir una orden de compra o a
@@ -50,7 +50,7 @@ Cree usted mismo una garantía para activos que no compró con una orden de comp
 4. Seleccione **Guardar**. La garantía recibe su número (*AIWD-…*). El proveedor, el tipo y la duración ya no se pueden cambiar
    después.
 
-**Descripción** admite hasta 100 caracteres: diga en pocas palabras qué se cubre y guarde las condiciones completas en el
+**Descripción** admite hasta 2000 caracteres: diga qué se cubre y guarde las condiciones completas en el
 documento.
 
 ## Vincular activos y ubicaciones {#coverage}
@@ -149,5 +149,5 @@ han devuelto, la orden de servicio queda *Completado*. Los costes de la reparaci
 | El activo no se ofrece en la línea de la orden de servicio | Debe estar libre (no reservado por otra orden), *Para reparación en garantía* y tener **Días de garantía restantes**. Revise su disponibilidad y las fechas de garantía en su pestaña **Garantía**. |
 | Un activo con garantía no muestra **Fin de garantía** ni **Días de garantía restantes** | Su **Inicio de garantía** o su **Duración de la garantía (en meses)** está vacío. Rellénelos en la pestaña **Garantía** del activo. |
 | La garantía tiene un proveedor, un tipo o una duración incorrectos | No se pueden cambiar después de guardar. Cree una garantía nueva con los valores correctos, vincule los activos y desactive la incorrecta. |
-| **Descripción** no admite las condiciones completas | Admite 100 caracteres. Ponga las condiciones en **Documento de garantía** o en **URL del documento de garantía**. |
+| **Descripción** no admite las condiciones completas | Admite 2000 caracteres. Ponga las condiciones en **Documento de garantía** o en **URL del documento de garantía**. |
 | El proveedor rechazó la garantía | La **Resolución del servicio** *Garantía rechazada* de la línea pone el activo en *Para reparación fuera de garantía*. Envíelo con una orden de servicio de tipo *Reparación fuera de garantía*. |

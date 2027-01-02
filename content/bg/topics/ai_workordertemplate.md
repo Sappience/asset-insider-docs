@@ -3,7 +3,7 @@ title: Шаблони за работни карти
 keys: [ai_workordertemplate, ai_tasktemplate, ai_assigneetemplate, ai_itemtemplate, ai_pipelinetemplate]
 area: maintenance
 order: 40
-source-hash: e904d2d4d137
+source-hash: 86508933a058
 ---
 
 Шаблонът описва една стандартна работа веднъж, така че всяка работна карта за нея започва еднакво: типът, хората, артикулите и
@@ -101,7 +101,7 @@ source-hash: e904d2d4d137
 |---|---|
 | **AI - Maintenance Manager**, **AI - Asset Insider Manager**, **AI - Master Data Manager** | създават и променят шаблоните за работни карти със задачите, назначените лица и артикулите им |
 | **AI - Asset Manager**, **AI - Maintenance Agent**, **AI - Read-only** | виждат шаблоните |
-| Системен администратор | създава и променя пайплайн шаблоните; ролите по-горе могат да ги виждат |
+| **AI - Maintenance Manager**, **AI - Asset Insider Manager**, системен администратор | създават и променят пайплайн шаблоните; останалите роли по-горе могат да ги виждат |
 | Asset Insider | копира шаблона в работната карта и изчислява разходите |
 
 ## Подробно: шаблонът за работна карта {#details}

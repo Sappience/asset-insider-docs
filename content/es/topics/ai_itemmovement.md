@@ -3,7 +3,7 @@ title: Movimientos de artículos
 keys: [ai_itemmovement]
 area: items
 order: 20
-source-hash: eee213b761ad
+source-hash: 7f8381002e6c
 ---
 
 Un movimiento de artículo registra la entrada o salida de inventario de un [artículo](ai_item.md) en una ubicación. Ábralos desde
@@ -192,7 +192,7 @@ desacoplarlos los repone. Vea [Herramientas y equipos](ai_asset.md#tools).
 | Creada, Planificada | *Creado* | reservado suavemente |
 | Programada, En progreso | *Confirmado* | apartado: ya no está disponible para otros |
 | De Programada otra vez a Planificada | otra vez *Creado* | la cantidad vuelve a estar disponible |
-| Completada | *Completado* | la cantidad usada desaparece, el resto vuelve a estar disponible |
+| Completada | *Completado* | la cantidad usada desaparece, el resto vuelve a estar disponible; si no se indicó una cantidad usada, cuenta como usada la solicitada |
 | Cancelada | eliminado | todo lo apartado vuelve a estar disponible |
 
 Mientras el movimiento está *Creado*, la lista muestra si la ubicación tiene inventario suficiente. Los artículos añadidos a una orden

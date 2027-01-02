@@ -95,7 +95,7 @@ The **Total Cost** of the template is the estimate of planned actions that have 
 |---|---|
 | **AI - Maintenance Manager**, **AI - Asset Insider Manager**, **AI - Master Data Manager** | create and change the work order templates with their tasks, assignees and items |
 | **AI - Asset Manager**, **AI - Maintenance Agent**, **AI - Read-only** | see the templates |
-| A System Administrator | creates and changes the pipeline templates; the roles above can see them |
+| **AI - Maintenance Manager**, **AI - Asset Insider Manager**, a System Administrator | create and change the pipeline templates; the other roles above can see them |
 | Asset Insider | copies the template to the work order, and calculates the costs |
 
 ## In detail: the work order template {#details}

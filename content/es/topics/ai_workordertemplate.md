@@ -3,7 +3,7 @@ title: Plantillas de órdenes de trabajo
 keys: [ai_workordertemplate, ai_tasktemplate, ai_assigneetemplate, ai_itemtemplate, ai_pipelinetemplate]
 area: maintenance
 order: 40
-source-hash: e904d2d4d137
+source-hash: 86508933a058
 ---
 
 Una plantilla describe un trabajo estándar una sola vez, para que cada orden de trabajo de ese trabajo empiece igual: el tipo, las
@@ -102,7 +102,7 @@ previsión en el [Programa de MPP](enrollments.md#forecast).
 |---|---|
 | **AI - Maintenance Manager**, **AI - Asset Insider Manager**, **AI - Master Data Manager** | crean y cambian las plantillas de órdenes de trabajo con sus tareas, asignados y artículos |
 | **AI - Asset Manager**, **AI - Maintenance Agent**, **AI - Read-only** | ven las plantillas |
-| Un administrador del sistema | crea y cambia las plantillas de pipeline; los roles de arriba pueden verlas |
+| **AI - Maintenance Manager**, **AI - Asset Insider Manager**, un administrador del sistema | crean y cambian las plantillas de pipeline; los demás roles de arriba pueden verlas |
 | Asset Insider | copia la plantilla a la orden de trabajo y calcula los costes |
 
 ## En detalle: la plantilla de la orden de trabajo {#details}
