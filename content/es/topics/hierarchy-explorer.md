@@ -3,7 +3,7 @@ title: Explorador de jerarquías
 keys: [hierarchy-explorer, asset-hierarchy-explorer]
 area: assets
 order: 40
-source-hash: 34e6232a7861
+source-hash: 5861c05dc982
 ---
 
 El Explorador de jerarquías muestra un registro con todo lo que tiene por encima y por debajo, como árbol o como diagrama.
@@ -53,7 +53,6 @@ demás jerarquías se cambia de una a otra con el primer botón.
 - Seleccione un registro para ver sus detalles y recuentos en el panel lateral.
 - Las pestañas listan lo que pertenece al registro seleccionado: **Activos**, **Herramientas**, **Transacciones**, **Artículos**,
   **Personas**, **Usuarios** o **Ubicaciones**, según la jerarquía. Exporte una pestaña a Excel.
-- **Historial** abre la [cronología](asset-timeline.md) del activo.
 
 ### Números propios y totales {#counts}
 

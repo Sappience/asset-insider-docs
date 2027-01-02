@@ -50,7 +50,6 @@ switch between them with the first button.
 - Select a record to see its details and counts in the side panel.
 - The tabs list what belongs to the selected record – **Assets**, **Tools**, **Transactions**, **Items**, **People**, **Users** or
   **Locations**, depending on the hierarchy. Export a tab to Excel.
-- **History** opens the asset's [timeline](asset-timeline.md).
 
 ### Own and total numbers {#counts}
 
